@@ -23,11 +23,12 @@
     {
       "type": "pdf",
       "file": "/uploads/cms-test.pdf",
-      "download": false,
+      "hide_download": false,
       "caption": "<p></p>"
     },
     {
       "type": "audio",
+      "file": "/uploads/cms-test-audio.m4a",
       "caption": "<p></p>"
     }
   ]
