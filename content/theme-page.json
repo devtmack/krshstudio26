@@ -1,27 +1,12 @@
 {
-  "intro": "<p>[A sentence on the look you chose for the portfolio.]</p>",
-  "fonts": "<p>[Fonts used and why: e.g. DM Serif Display for headings because…, Karla for body text because…]</p>",
+  "intro": "<p>The KRSH Studio portfolio aims for a calm, editorial look, closer to a magazine than a template, so the ads stay the focus.</p>",
+  "fonts": "<p>Headings use <strong>DM Serif Display</strong>, a high-contrast serif made for large sizes. Its thick and thin strokes give each project title the feel of a magazine headline, which suits a portfolio of print, radio, TV and social ads.</p><p>Body text uses <strong>Karla</strong>, a simple sans serif that stays easy to read at small sizes and on a phone. Pairing one serif with one sans serif makes it clear at a glance what is a heading and what is reading text. Both fonts are free from <em>Google Fonts</em>, so they look the same on every device.</p>",
   "schemes": [
-    {
-      "name": "[Color scheme option 1]",
-      "image": ""
-    },
-    {
-      "name": "[Color scheme option 2]",
-      "image": ""
-    },
-    {
-      "name": "[Color scheme option 3]",
-      "image": ""
-    },
-    {
-      "name": "[Color scheme option 4]",
-      "image": ""
-    },
-    {
-      "name": "[Color scheme option 5]",
-      "image": ""
-    }
+    { "name": "Option 1: Navy & Green (final choice)", "image": "/uploads/theme/option-1-navy-green.png" },
+    { "name": "Option 2: JMU Purple & Gold", "image": "/uploads/theme/option-2-jmu-purple-gold.png" },
+    { "name": "Option 3: Forest & Cream", "image": "/uploads/theme/option-3-forest-cream.png" },
+    { "name": "Option 4: Terracotta & Sand", "image": "/uploads/theme/option-4-terracotta-sand.png" },
+    { "name": "Option 5: Charcoal & Gold", "image": "/uploads/theme/option-5-charcoal-gold.png" }
   ],
-  "color_rationale": "<p>[Why these colors, in your own words. For example: navy and its color psychology (trust, a professional feel), how the blue-grays keep the pages calm, and how green adds contrast to highlight the most important things.]</p>"
+  "color_rationale": "<p>The final scheme is navy and green. Navy (#1F3A5F) is the main color, on buttons, links and subheadings, and a deeper navy (#14233B) carries the headings, header and footer. Navy reads as steady and trustworthy, which is the impression a portfolio should leave with an employer or a client.</p><p>Green (#2F7D4F) is the only bright color on the site. It is kept for small accents, such as the \"Project 1 of 8\" labels and the line that changes color when a project tile is hovered, so it pulls the eye without competing with the work. The pages sit on an off-white (#F5F7FA) instead of pure white, which is softer over a long read.</p><p>Every pairing was checked for contrast. Body text on the background measures 15.3:1, white text on the navy buttons 11.5:1, and even the green measures 4.7:1. All three clear the 4.5:1 minimum for normal text in the <em>Web Content Accessibility Guidelines (WCAG) 2.2</em>.</p><p>Four other schemes were considered (shown below). JMU purple and gold tied the portfolio to the university more than to the clients. Forest and cream felt like an outdoor brand, terracotta and sand looked warm but too casual next to the ad work, and charcoal and gold felt heavy on a phone screen. Navy and green was the one option that looked professional and still had a single color with some energy.</p>"
 }
