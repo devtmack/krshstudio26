@@ -39,16 +39,28 @@ If deploys fail with an auth error, the token expired or was revoked. Make a new
 ## Project layout
 
 ```
-public/                 Everything served as the website
-  index.html            Home
+public/                 Everything served as the website (clean URLs: /about serves about.html)
+  index.html            Home: header photo, welcome, project grid
+  about.html            Studio intro, team bios, flow chart, color scheme
+  contact.html          Contact form (not wired to a service yet)
+  portfolio/*.html      One page per assignment (7), same layout each
   404.html              Not-found page
-  assets/style.css      Site styles
+  assets/site.js        Shared header, nav, footer, project grid, prev/next links.
+                        STUDIO_NAME and the PROJECTS list live here: edit once, every page updates.
+  assets/style.css      Site styles (currently gray-box wireframe styles)
   assets/img/           Header photo, headshots, ad images
   assets/pdf/           Creative briefs, scripts, storyboards
   assets/audio/         Radio jingle
+scripts/preview.mjs     Local preview server: `npm run preview` → http://localhost:8788
 cloudflare.config.ts    Worker name, custom domain, asset handling
 .github/workflows/      Auto-deploy on push to main
 ```
+
+Skeleton conventions (while in the review phase):
+- Gray dashed boxes (`.ph`, `.ph-text`) are placeholders for content Ryan will supply.
+- Yellow boxes (`.note`) are questions for Ryan. Remove each one once she answers it.
+- The black banner at the top (in `site.js`) marks the site as a draft. Remove it before submission.
+- If a project is added, removed or renamed, update `PROJECTS` in `site.js` AND the flow chart in `about.html`.
 
 ## What the site needs (from the reference example; confirm against her rubric)
 
@@ -76,6 +88,8 @@ All text and work on the site must be hers. Never copy wording from the example 
 ## Status
 
 - [x] Hosting, domain, private repo, auto-deploy pipeline
+- [x] Gray-box skeleton of every page live for Ryan's review (2026-11-25)
+- [ ] Ryan's answers to the yellow notes on each page
 - [ ] Studio name confirmed ("KRSH Studio" is a guess from the subdomain)
 - [ ] Her design direction (colors, fonts, header photo, mockups)
 - [ ] SMAD 252 rubric or assignment sheet

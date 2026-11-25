@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "deploy": "find public -name .DS_Store -delete && cf deploy ./public"
+    "deploy": "find public -name .DS_Store -delete && cf deploy ./public",
+    "preview": "node scripts/preview.mjs"
   },
   "devDependencies": {
     "cf": "^1.0.0-rc.6"
