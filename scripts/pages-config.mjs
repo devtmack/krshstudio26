@@ -72,8 +72,10 @@ for (const p of projects) {
   y += `          - name: work
             label: The work
             type: object
-            description: For each item, upload the file (PDF, picture, MP3 or video) OR type the text. Click Save when you're done.
-            list: { min: ${p.work.length}, max: ${p.work.length} }
+            list:
+              min: ${p.work.length}
+              max: ${p.work.length}
+              collapsible: { collapsed: false, summary: "{label}" }
             fields:
               - name: label
                 label: Item
@@ -85,6 +87,7 @@ for (const p of projects) {
               - name: file
                 label: Upload the file
                 type: file
+                description: A PDF, picture (JPG/PNG), audio (MP3/M4A) or video (MP4). Or skip this and type text below.
                 options:
                   path: public/uploads/${p.slug}
                   extensions: [pdf, jpg, jpeg, png, gif, webp, mp3, m4a, wav, mp4, mov]
@@ -94,7 +97,10 @@ for (const p of projects) {
     y += `          - name: rationale
             label: Rationale
             type: object
-            list: { min: ${p.rationale.length}, max: ${p.rationale.length} }
+            list:
+              min: ${p.rationale.length}
+              max: ${p.rationale.length}
+              collapsible: { collapsed: false, summary: "{heading}" }
             fields:
               - name: heading
                 label: Topic
