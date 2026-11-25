@@ -1,0 +1,42 @@
+name: Deploy to Cloudflare
+
+# Every push to main publishes public/ to https://krshstudio26.mackdesk.com.
+# Pull requests only run a dry-run check. Each deploy is tagged in Cloudflare
+# with the Git commit, so Cloudflare's version history lines up with GitHub's.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CF_SEND_TELEMETRY: "false"
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Check the build (dry run)
+        run: npx cf deploy ./public --dry-run
+      - name: Deploy
+        if: github.event_name != 'pull_request'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::error::Repository secret CLOUDFLARE_API_TOKEN is not set. See CLAUDE.md > Deploys."
+            exit 1
+          fi
+          MSG="$(printf '%s' "${COMMIT_MESSAGE:-manual deploy}" | head -n1 | cut -c1-100)"
+          npx cf deploy ./public --tag "${GITHUB_SHA::7}" --message "$MSG"

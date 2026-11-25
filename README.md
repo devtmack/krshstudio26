@@ -20,6 +20,5 @@ cloudflare.config.ts   Worker name + custom domain
 
 ## Deploy
 
-```bash
-npm run deploy
-```
+Push to `main`. GitHub Actions publishes `public/` to Cloudflare and tags the version with the commit.
+See `CLAUDE.md` for the full workflow and rules.
