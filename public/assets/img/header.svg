@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" preserveAspectRatio="xMidYMid slice">
-  <!-- Placeholder header: stylized valley ridgelines. Replace with Ryan's own photo (assets/img/header.jpg). -->
+  <!-- Placeholder header: stylized valley ridgelines in navy and blue-gray. Replace with Ryan's own photo (assets/img/header.jpg). -->
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#7fb3c4"/>
-      <stop offset=".55" stop-color="#cfe0dc"/>
-      <stop offset="1" stop-color="#f3e6c8"/>
+      <stop offset="0" stop-color="#8fa9c8"/>
+      <stop offset=".55" stop-color="#c9d5e3"/>
+      <stop offset="1" stop-color="#eef2f6"/>
     </linearGradient>
     <radialGradient id="sun" cx="1260" cy="150" r="260" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#fff8e6"/>
-      <stop offset=".18" stop-color="#fff3d1" stop-opacity=".95"/>
-      <stop offset="1" stop-color="#fff3d1" stop-opacity="0"/>
+      <stop offset="0" stop-color="#f7fafc"/>
+      <stop offset=".18" stop-color="#eef3f8" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#eef3f8" stop-opacity="0"/>
     </radialGradient>
   </defs>
   <rect width="1600" height="500" fill="url(#sky)"/>
   <circle cx="1260" cy="150" r="260" fill="url(#sun)"/>
-  <path d="M0 250 C120 220 220 235 330 215 S560 190 680 222 S900 200 1020 212 S1260 190 1380 214 S1530 205 1600 218 V500 H0Z" fill="#9db8b6"/>
-  <path d="M0 290 C140 262 250 280 380 258 S600 240 740 270 S960 245 1100 262 S1340 238 1460 262 S1560 255 1600 262 V500 H0Z" fill="#6f9590"/>
-  <path d="M0 335 C160 310 300 330 440 305 S700 290 840 318 S1080 298 1220 316 S1440 292 1600 312 V500 H0Z" fill="#4f7468"/>
-  <path d="M0 380 C180 360 330 378 480 356 S760 346 920 370 S1180 352 1340 368 S1520 352 1600 360 V500 H0Z" fill="#3e5a3a"/>
-  <path d="M0 430 C200 410 380 428 560 412 S900 404 1080 420 S1400 404 1600 414 V500 H0Z" fill="#2c4029"/>
+  <path d="M0 250 C120 220 220 235 330 215 S560 190 680 222 S900 200 1020 212 S1260 190 1380 214 S1530 205 1600 218 V500 H0Z" fill="#a3b0c2"/>
+  <path d="M0 290 C140 262 250 280 380 258 S600 240 740 270 S960 245 1100 262 S1340 238 1460 262 S1560 255 1600 262 V500 H0Z" fill="#7a8899"/>
+  <path d="M0 335 C160 310 300 330 440 305 S700 290 840 318 S1080 298 1220 316 S1440 292 1600 312 V500 H0Z" fill="#4f5d70"/>
+  <path d="M0 380 C180 360 330 378 480 356 S760 346 920 370 S1180 352 1340 368 S1520 352 1600 360 V500 H0Z" fill="#1f3a5f"/>
+  <path d="M0 430 C200 410 380 428 560 412 S900 404 1080 420 S1400 404 1600 414 V500 H0Z" fill="#14233b"/>
 </svg>

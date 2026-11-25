@@ -60,8 +60,12 @@ Design (modeled on the reference example's look, not its content):
 - Header banner photo on every page with the nav overlaid; taller on Home (`body.home`).
   `assets/img/header.svg` is a stand-in valley illustration. Swap in Ryan's photo by changing
   the `url(...)` in `.site-header` in `style.css`.
-- Palette (also listed on the About page): teal #2A7487 headings, dark green #3E5A3A dividers/footer,
-  cream #EDE4CF accents, ivory #F6F1E4 background, near-black #1B1B19 body text. Dark-mode variants in `:root`.
+- Palette (also listed on the About page): navy and blue-gray with green highlights. Navy #1F3A5F
+  (buttons, links, subheadings), deep navy #14233B (headings, header, footer), blue-gray #4F5D70
+  (captions), light blue-gray #C9D2DD (borders), off-white #F5F7FA (background), green #2F7D4F
+  (highlights only). Rationale: navy for trust and a professional feel, green for contrast.
+  CSS variables in `:root` follow the design system's token names (`--brand`, `--accent`, ...),
+  with dark-mode values. Design system: https://claude.ai/artifact/RnvThu4LGD6vZfakzqDByH
 - Fonts: Rubik (headings, nav, buttons) and Karla (body), from Google Fonts.
 - Content sits in a centered reading column (`.read`, 760px). The project grid uses the full width.
 
@@ -99,6 +103,7 @@ All text and work on the site must be hers. Never copy wording from the example 
 - [x] Hosting, domain, private repo, auto-deploy pipeline
 - [x] Gray-box skeleton of every page live for Ryan's review (2026-11-25)
 - [x] Design applied, based on the reference example's look (2026-11-25)
+- [x] Navy / blue-gray / green palette and design system (2026-11-25)
 - [ ] Ryan's header photo, logo, bios/headshots, and the real work for each project
 - [ ] Contact form wired to a form service
 - [ ] Studio name confirmed ("KRSH Studio" is a guess from the subdomain)
