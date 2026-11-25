@@ -1,0 +1,11 @@
+{
+  "name": "krshstudio26",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "cf deploy ./public"
+  },
+  "devDependencies": {
+    "cf": "^1.0.0-beta.27"
+  }
+}
