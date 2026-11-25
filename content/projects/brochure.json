@@ -1,65 +1,53 @@
 {
   "title": "Brochure",
   "order": 8,
-  "client": "",
-  "tile_image": "",
+  "client": "TEST Client",
   "assignment": "<p>[What this project is: a brochure for the client, from each member's thumbnails to the final piece.]</p>",
   "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
-  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
       "label": "Brochure (revised): outside",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Brochure (revised): inside",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 1 (4 thumbnails)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 2 (4 thumbnails)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 3 (4 thumbnails)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": "",
-      "optional": true
+      "optional": true,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 4 (4 thumbnails)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": "",
-      "optional": true
+      "optional": true,
+      "text": "<p></p>"
     },
     {
       "label": "Brochure as a PDF (optional)",
       "type": "PDF",
-      "file": "",
-      "link": "",
-      "text": "",
-      "optional": true
+      "optional": true,
+      "text": "<p></p>"
     }
   ],
-  "rationale": [],
   "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }
