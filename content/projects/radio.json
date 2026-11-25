@@ -1,16 +1,14 @@
 {
   "title": "Radio Spot & Jingle",
   "order": 5,
-  "client": "",
-  "tile_image": "",
-  "header_photo": "",
+  "client": "Test Client (CMS check)",
   "sections": [
     {
       "type": "heading",
       "text": "The Assignment",
       "size": "Section heading",
-      "align": "Left",
-      "new_section": true
+      "new_section": true,
+      "align": "Left"
     },
     {
       "type": "text",
@@ -28,52 +26,48 @@
       "type": "heading",
       "text": "The Work",
       "size": "Section heading",
-      "align": "Left",
-      "new_section": true
+      "new_section": true,
+      "align": "Left"
     },
     {
       "type": "pdf",
       "title": "Creative brief",
-      "file": "",
       "height": "Tall",
       "download": true,
-      "caption": ""
+      "caption": "<p></p>"
     },
     {
       "type": "pdf",
       "title": "Radio commercial script",
-      "file": "",
       "height": "Tall",
       "download": true,
-      "caption": ""
+      "caption": "<p></p>"
     },
     {
       "type": "pdf",
       "title": "Jingle script / lyrics",
-      "file": "",
       "height": "Tall",
       "download": true,
-      "caption": ""
+      "caption": "<p></p>"
     },
     {
       "type": "audio",
       "title": "Jingle",
-      "file": "",
-      "caption": ""
+      "caption": "<p></p>"
     },
     {
       "type": "heading",
       "text": "Rationale",
       "size": "Section heading",
-      "align": "Left",
-      "new_section": true
+      "new_section": true,
+      "align": "Left"
     },
     {
       "type": "heading",
       "text": "Commercial rationale",
       "size": "Small heading",
-      "align": "Left",
-      "new_section": false
+      "new_section": false,
+      "align": "Left"
     },
     {
       "type": "text",
@@ -85,8 +79,8 @@
       "type": "heading",
       "text": "Jingle rationale",
       "size": "Small heading",
-      "align": "Left",
-      "new_section": false
+      "new_section": false,
+      "align": "Left"
     },
     {
       "type": "text",
@@ -98,8 +92,8 @@
       "type": "heading",
       "text": "Station rationale",
       "size": "Small heading",
-      "align": "Left",
-      "new_section": false
+      "new_section": false,
+      "align": "Left"
     },
     {
       "type": "text",
