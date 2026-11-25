@@ -2,28 +2,18 @@
   "intro": "<p>[One line introducing the team.]</p>",
   "members": [
     {
-      "name": "",
-      "photo": "",
+      "name": "Test Person",
+      "photo": "/uploads/team/zz-test-headshot.png",
       "bio": "<p>[Bio, 3–5 sentences: year and major/concentration, minors, campus involvement, internships or jobs, honors]</p>",
-      "email": "",
-      "linkedin": "",
-      "resume": ""
+      "resume": "/uploads/team/zz-test-resume.pdf",
+      "linkedin": "linkedin.com/in/test-person",
+      "email": "test@example.com"
     },
     {
-      "name": "",
-      "photo": "",
-      "bio": "<p>[Bio]</p>",
-      "email": "",
-      "linkedin": "",
-      "resume": ""
+      "bio": "<p>[Bio]</p>"
     },
     {
-      "name": "",
-      "photo": "",
-      "bio": "<p>[Bio]</p>",
-      "email": "",
-      "linkedin": "",
-      "resume": ""
+      "bio": "<p>[Bio]</p>"
     }
   ]
 }
