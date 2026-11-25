@@ -4,34 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>KRSH Studio</title>
+  <meta name="description" content="KRSH Studio: creative advertising portfolio from JMU SMAD 252.">
   <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:ital,wght@0,400;0,600;1,400&family=Rubik:wght@500;600;700&display=swap">
   <link rel="stylesheet" href="/assets/style.css">
   <script src="/assets/site.js" defer></script>
 </head>
-<body>
-  <main>
-    <div class="ph ph-hero">[Header photo: full-width image across the top]</div>
-
-    <div class="wrap">
-      <div class="note">
-        <strong>Ryan: Home page</strong>
-        <ul>
-          <li>Is the studio name <b>KRSH Studio</b>? What does KRSH stand for, if anything?</li>
-          <li>Do you have a logo, or should the name just be text?</li>
-          <li>Header photo: any idea what it should be (a place, your own photo, something tied to the work)?</li>
-          <li>Should the project grid show the ad itself or the client's logo as the cover image?</li>
-        </ul>
-      </div>
-
+<body class="home">
+  <main class="wrap">
+    <div class="read">
       <h1>KRSH Studio</h1>
-      <p class="ph-text">[Welcome line: 1–2 sentences on who the studio is and what's on the site]</p>
-
-      <section>
-        <h2>Projects</h2>
-        <p class="lede">Click a project to see the full work.</p>
-        <div class="grid grid-3" data-project-grid></div>
-      </section>
+      <p class="lede ph-text">[Welcome line: 1–2 sentences on who the studio is, where it's based, and the dates of the work shown below. End with "Click a project below to see the work."]</p>
     </div>
+
+    <hr class="divider">
+
+    <div class="grid grid-3" data-project-grid aria-label="Projects"></div>
   </main>
 </body>
 </html>

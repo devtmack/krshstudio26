@@ -56,11 +56,20 @@ cloudflare.config.ts    Worker name, custom domain, asset handling
 .github/workflows/      Auto-deploy on push to main
 ```
 
-Skeleton conventions (while in the review phase):
-- Gray dashed boxes (`.ph`, `.ph-text`) are placeholders for content Ryan will supply.
-- Yellow boxes (`.note`) are questions for Ryan. Remove each one once she answers it.
-- The black banner at the top (in `site.js`) marks the site as a draft. Remove it before submission.
+Design (modeled on the reference example's look, not its content):
+- Header banner photo on every page with the nav overlaid; taller on Home (`body.home`).
+  `assets/img/header.svg` is a stand-in valley illustration. Swap in Ryan's photo by changing
+  the `url(...)` in `.site-header` in `style.css`.
+- Palette (also listed on the About page): teal #2A7487 headings, dark green #3E5A3A dividers/footer,
+  cream #EDE4CF accents, ivory #F6F1E4 background, near-black #1B1B19 body text. Dark-mode variants in `:root`.
+- Fonts: Rubik (headings, nav, buttons) and Karla (body), from Google Fonts.
+- Content sits in a centered reading column (`.read`, 760px). The project grid uses the full width.
+
+Content placeholders:
+- Dashed boxes (`.ph`) and italic bracketed lines (`.ph-text`) are content Ryan still has to supply.
+  Replace each one with the real image, PDF or text, and drop the placeholder class.
 - If a project is added, removed or renamed, update `PROJECTS` in `site.js` AND the flow chart in `about.html`.
+- The contact form's Send button is disabled until a form service is chosen.
 
 ## What the site needs (from the reference example; confirm against her rubric)
 
@@ -89,7 +98,9 @@ All text and work on the site must be hers. Never copy wording from the example 
 
 - [x] Hosting, domain, private repo, auto-deploy pipeline
 - [x] Gray-box skeleton of every page live for Ryan's review (2026-11-25)
-- [ ] Ryan's answers to the yellow notes on each page
+- [x] Design applied, based on the reference example's look (2026-11-25)
+- [ ] Ryan's header photo, logo, bios/headshots, and the real work for each project
+- [ ] Contact form wired to a form service
 - [ ] Studio name confirmed ("KRSH Studio" is a guess from the subdomain)
 - [ ] Her design direction (colors, fonts, header photo, mockups)
 - [ ] SMAD 252 rubric or assignment sheet

@@ -22,10 +22,9 @@ const PROJECTS = [
   ).join("");
 
   const header = `
-    <div class="skeleton-banner">Skeleton draft for layout review. Gray boxes are placeholders, and the yellow notes are questions for Ryan.</div>
     <header class="site-header">
-      <div class="wrap">
-        <a class="logo" href="/"><span class="logo-box">LOGO</span>${STUDIO_NAME}</a>
+      <div class="wrap bar">
+        <a class="logo" href="/">${STUDIO_NAME}</a>
         <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
         <nav class="site-nav" id="site-nav" aria-label="Main">
           <ul>
@@ -33,7 +32,7 @@ const PROJECTS = [
             <li><a href="/about"${here("/about")}>About</a></li>
             <li>
               <details>
-                <summary>Portfolio</summary>
+                <summary${path.startsWith("/portfolio/") ? ' class="current"' : ""}>Portfolio</summary>
                 <ul class="dropdown">${projectLinks}</ul>
               </details>
             </li>
@@ -46,8 +45,8 @@ const PROJECTS = [
   const footer = `
     <footer class="site-footer">
       <div class="wrap">
-        <span>&copy; 2026 ${STUDIO_NAME} &middot; SMAD 252, James Madison University</span>
-        <span>[Footer: social links / email?]</span>
+        <span>&copy; 2026 ${STUDIO_NAME}</span>
+        <span>SMAD 252 &middot; James Madison University</span>
       </div>
     </footer>`;
 
@@ -73,9 +72,9 @@ const PROJECTS = [
   const grid = document.querySelector("[data-project-grid]");
   if (grid) {
     grid.innerHTML = PROJECTS.map(
-      (p, i) => `
+      (p) => `
       <a class="tile" href="/portfolio/${p.slug}">
-        <div class="ph ph-img">[Project cover image ${i + 1}]</div>
+        <div class="ph ph-img">[Client logo or ad]</div>
         <div class="tile-body">
           <strong>${p.title}</strong>
           <span>[Client name]</span>
