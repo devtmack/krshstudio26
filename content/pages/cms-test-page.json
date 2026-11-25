@@ -4,6 +4,10 @@
   "order": 1,
   "sections": [
     {
+      "type": "text",
+      "body": "<p>Hello from the editor. <strong>This part is bold.</strong></p>"
+    },
+    {
       "type": "image",
       "image": "/uploads/cms-test-orange.png",
       "caption": "<p></p>"
@@ -25,10 +29,6 @@
     {
       "type": "audio",
       "caption": "<p></p>"
-    },
-    {
-      "type": "text",
-      "body": "<p>Hello from the editor. <strong>This part is bold.</strong></p>"
     }
   ]
 }
