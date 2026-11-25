@@ -35,7 +35,7 @@ jobs:
           COMMIT_MESSAGE: ${{ github.event.head_commit.message }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
-            echo "::error::Repository secret CLOUDFLARE_API_TOKEN is not set. See CLAUDE.md > Deploys."
+            echo "::error::Repository secret CLOUDFLARE_API_TOKEN is not set. See CLAUDE.md > How changes ship."
             exit 1
           fi
           MSG="$(printf '%s' "${COMMIT_MESSAGE:-manual deploy}" | head -n1 | cut -c1-100)"

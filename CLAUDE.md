@@ -31,6 +31,11 @@ Rules:
   `CLOUDFLARE_API_TOKEN`.
 - Use the `cf` CLI (project-pinned via `npx cf`), not Wrangler. There is no Wrangler config here.
 
+Deploy token (one-time setup, done by Tyler): a Cloudflare API token from the "Edit Cloudflare Workers"
+template, scoped to this account and the `mackdesk.com` zone, plus Zone > DNS > Edit. It's stored as
+the repo secret with `gh secret set CLOUDFLARE_API_TOKEN --repo devtmack/krshstudio26`.
+If deploys fail with an auth error, the token expired or was revoked. Make a new one the same way.
+
 ## Project layout
 
 ```
