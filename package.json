@@ -3,9 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "deploy": "cf deploy ./public"
+    "deploy": "find public -name .DS_Store -delete && cf deploy ./public"
   },
   "devDependencies": {
-    "cf": "^1.0.0-beta.27"
+    "cf": "^1.0.0-rc.6"
   }
 }
