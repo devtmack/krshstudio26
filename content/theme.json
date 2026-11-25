@@ -1,5 +1,5 @@
 {
-  "palette": "Navy & Green",
+  "palette": "JMU Purple & Gold",
   "custom_colors": {
     "main": "#1F3A5F",
     "dark": "#14233B",
@@ -7,16 +7,14 @@
     "background": "#F5F7FA",
     "text": "#16202C"
   },
-  "fonts": "DM Serif Display + Karla",
+  "fonts": "Space Grotesk + Inter",
   "heading_case": "Normal",
   "text_size": "Normal",
   "column_width": "Normal",
   "corners": "Soft",
   "buttons": "Outline",
-  "header_photo": "",
   "header_height": "Medium",
   "header_shade": "Medium",
-  "logo": "",
   "grid_columns": "3",
   "tiles": "Card",
   "project_numbers": true,
