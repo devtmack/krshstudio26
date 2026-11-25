@@ -64,8 +64,8 @@ Design (modeled on the reference example's look, not its content):
   (buttons, links, subheadings), deep navy #14233B (headings, header, footer), blue-gray #4F5D70
   (captions), light blue-gray #C9D2DD (borders), off-white #F5F7FA (background), green #2F7D4F
   (highlights only). Rationale: navy for trust and a professional feel, green for contrast.
-  CSS variables in `:root` follow the design system's token names (`--brand`, `--accent`, ...),
-  with dark-mode values. Design system: https://claude.ai/artifact/RnvThu4LGD6vZfakzqDByH
+  CSS variables in `:root` follow the design system's token names (`--brand`, `--accent`, ...).
+  The site is light-only on purpose (`color-scheme: light only`, no dark-mode overrides). Design system: https://claude.ai/artifact/RnvThu4LGD6vZfakzqDByH
 - Fonts: Rubik (headings, nav, buttons) and Karla (body), from Google Fonts.
 - Content sits in a centered reading column (`.read`, 760px). The project grid uses the full width.
 
