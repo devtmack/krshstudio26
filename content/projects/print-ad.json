@@ -3,96 +3,37 @@
   "order": 4,
   "client": "",
   "tile_image": "",
-  "header_photo": "",
-  "sections": [
+  "assignment": "<p>[What the assignment was: designing a print ad for a specific magazine or outlet, with a creative brief, thumbnails and media rationale.]</p>",
+  "audience": "<p>[Target audience chosen: who and why]</p>",
+  "work": [
     {
-      "type": "heading",
-      "text": "The Assignment",
-      "size": "Section heading",
-      "align": "Left",
-      "new_section": true
-    },
-    {
-      "type": "text",
-      "body": "<p>[What the assignment was: designing a print ad for a specific magazine or outlet, with a creative brief, thumbnails and media rationale.]</p>",
-      "style": "Normal",
-      "align": "Left"
-    },
-    {
-      "type": "text",
-      "body": "<p>[Target audience chosen: who and why]</p>",
-      "style": "Normal",
-      "align": "Left"
-    },
-    {
-      "type": "heading",
-      "text": "The Work",
-      "size": "Section heading",
-      "align": "Left",
-      "new_section": true
-    },
-    {
-      "type": "pdf",
-      "title": "Creative brief",
+      "label": "Creative brief",
+      "type": "PDF",
       "file": "",
-      "height": "Tall",
-      "caption": ""
+      "text": ""
     },
     {
-      "type": "image",
-      "title": "Thumbnail sketches",
-      "image": "",
-      "alt": "",
-      "caption": "",
-      "width": "Column",
-      "link": ""
+      "label": "Thumbnail sketches",
+      "type": "Image",
+      "file": "",
+      "text": ""
     },
     {
-      "type": "image",
-      "title": "Final print ad",
-      "image": "",
-      "alt": "",
-      "caption": "",
-      "width": "Column",
-      "link": ""
-    },
-    {
-      "type": "heading",
-      "text": "Rationale",
-      "size": "Section heading",
-      "align": "Left",
-      "new_section": true
-    },
-    {
-      "type": "heading",
-      "text": "Design rationale",
-      "size": "Small heading",
-      "align": "Left",
-      "new_section": false
-    },
-    {
-      "type": "text",
-      "body": "<p>[Design rationale: image, colors, headline, subhead, body copy]</p>",
-      "style": "Normal",
-      "align": "Left"
-    },
-    {
-      "type": "heading",
-      "text": "Media rationale",
-      "size": "Small heading",
-      "align": "Left",
-      "new_section": false
-    },
-    {
-      "type": "text",
-      "body": "<p>[Media rationale: which publications and why]</p>",
-      "style": "Normal",
-      "align": "Left"
-    },
-    {
-      "type": "references",
-      "heading": "References",
-      "body": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+      "label": "Final print ad",
+      "type": "Image",
+      "file": "",
+      "text": ""
     }
-  ]
+  ],
+  "rationale": [
+    {
+      "heading": "Design rationale",
+      "body": "<p>[Design rationale: image, colors, headline, subhead, body copy]</p>"
+    },
+    {
+      "heading": "Media rationale",
+      "body": "<p>[Media rationale: which publications and why]</p>"
+    }
+  ],
+  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
 }

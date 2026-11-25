@@ -5,7 +5,8 @@
   "scripts": {
     "build": "eleventy",
     "preview": "eleventy --serve --port=${PORT:-8788}",
-    "deploy": "eleventy && cf deploy ./dist"
+    "deploy": "eleventy && cf deploy ./dist",
+    "cms-config": "node scripts/pages-config.mjs"
   },
   "devDependencies": {
     "@11ty/eleventy": "3.1.8",

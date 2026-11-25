@@ -3,127 +3,53 @@
   "order": 7,
   "client": "",
   "tile_image": "",
-  "header_photo": "",
-  "sections": [
+  "assignment": "<p>[What the assignment was: 2 Instagram and 2 Facebook ads built from a creative brief, each matched to its platform’s audience.]</p>",
+  "audience": "<p>[Target audience chosen: who and why]</p>",
+  "work": [
     {
-      "type": "heading",
-      "text": "The Assignment",
-      "size": "Section heading",
-      "align": "Left",
-      "new_section": true
-    },
-    {
-      "type": "text",
-      "body": "<p>[What the assignment was: 2 Instagram and 2 Facebook ads built from a creative brief, each matched to its platform’s audience.]</p>",
-      "style": "Normal",
-      "align": "Left"
-    },
-    {
-      "type": "text",
-      "body": "<p>[Target audience chosen: who and why]</p>",
-      "style": "Normal",
-      "align": "Left"
-    },
-    {
-      "type": "heading",
-      "text": "The Work",
-      "size": "Section heading",
-      "align": "Left",
-      "new_section": true
-    },
-    {
-      "type": "pdf",
-      "title": "Creative brief",
+      "label": "Creative brief",
+      "type": "PDF",
       "file": "",
-      "height": "Tall",
-      "caption": ""
+      "text": ""
     },
     {
-      "type": "image",
-      "title": "Instagram ad 1",
-      "image": "",
-      "alt": "",
-      "caption": "",
-      "width": "Column",
-      "link": ""
+      "label": "Instagram ad 1",
+      "type": "Image",
+      "file": "",
+      "text": ""
     },
     {
-      "type": "image",
-      "title": "Instagram ad 2",
-      "image": "",
-      "alt": "",
-      "caption": "",
-      "width": "Column",
-      "link": ""
+      "label": "Instagram ad 2",
+      "type": "Image",
+      "file": "",
+      "text": ""
     },
     {
-      "type": "image",
-      "title": "Facebook ad 1",
-      "image": "",
-      "alt": "",
-      "caption": "",
-      "width": "Column",
-      "link": ""
+      "label": "Facebook ad 1",
+      "type": "Image",
+      "file": "",
+      "text": ""
     },
     {
-      "type": "image",
-      "title": "Facebook ad 2",
-      "image": "",
-      "alt": "",
-      "caption": "",
-      "width": "Column",
-      "link": ""
-    },
-    {
-      "type": "heading",
-      "text": "Rationale",
-      "size": "Section heading",
-      "align": "Left",
-      "new_section": true
-    },
-    {
-      "type": "heading",
-      "text": "Design approach and colors",
-      "size": "Small heading",
-      "align": "Left",
-      "new_section": false
-    },
-    {
-      "type": "text",
-      "body": "<p>[Design approach and colors]</p>",
-      "style": "Normal",
-      "align": "Left"
-    },
-    {
-      "type": "heading",
-      "text": "Instagram",
-      "size": "Small heading",
-      "align": "Left",
-      "new_section": false
-    },
-    {
-      "type": "text",
-      "body": "<p>[Instagram: audience and calls to action]</p>",
-      "style": "Normal",
-      "align": "Left"
-    },
-    {
-      "type": "heading",
-      "text": "Facebook",
-      "size": "Small heading",
-      "align": "Left",
-      "new_section": false
-    },
-    {
-      "type": "text",
-      "body": "<p>[Facebook: audience and calls to action]</p>",
-      "style": "Normal",
-      "align": "Left"
-    },
-    {
-      "type": "references",
-      "heading": "References",
-      "body": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+      "label": "Facebook ad 2",
+      "type": "Image",
+      "file": "",
+      "text": ""
     }
-  ]
+  ],
+  "rationale": [
+    {
+      "heading": "Design approach and colors",
+      "body": "<p>[Design approach and colors]</p>"
+    },
+    {
+      "heading": "Instagram",
+      "body": "<p>[Instagram: audience and calls to action]</p>"
+    },
+    {
+      "heading": "Facebook",
+      "body": "<p>[Facebook: audience and calls to action]</p>"
+    }
+  ],
+  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
 }

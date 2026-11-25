@@ -94,6 +94,59 @@ function resolveTheme(t = {}) {
   return { ...t, css, fontsUrl, classes: classes.join(" "), swatches: { main, dark, accent, bg, text } };
 }
 
+// ---------------------------------------------------------------------------
+// Editors fill in simple fixed fields (see .pages.yml). These turn those fields
+// into the page "sections" that site/_includes/blocks.njk knows how to draw.
+// A page can still have a hand-built `sections` list instead (Tyler/Claude only).
+// ---------------------------------------------------------------------------
+const H = (text, size = "Section heading", new_section = true) => ({ type: "heading", text, size, new_section });
+const T = (body, style = "Normal") => ({ type: "text", body, style });
+
+// Pick how to show an uploaded file from its extension.
+const kindOf = (file = "") => {
+  const ext = file.split(".").pop().toLowerCase();
+  if (ext === "pdf") return "pdf";
+  if (["mp3", "m4a", "wav", "aac", "ogg"].includes(ext)) return "audio";
+  if (["mp4", "mov", "m4v", "webm"].includes(ext)) return "video";
+  return "image";
+};
+const EMPTY_KIND = { PDF: "pdf", Image: "image", Audio: "audio", Video: "video" };
+
+function workItem(w) {
+  if (w.file) {
+    const kind = kindOf(w.file);
+    return { type: kind, title: w.label, file: w.file, image: w.file, caption: w.text, width: "Column" };
+  }
+  if (w.type && w.type !== "Text") return { type: EMPTY_KIND[w.type] || "image", title: w.label };
+  return [H(w.label, "Small heading", false), T(w.text || `<p>[${w.label}]</p>`)];
+}
+
+function projectSections(p) {
+  if (p.sections) return p.sections;
+  const s = [H("The Assignment"), T(p.assignment), T(p.audience), H("The Work")];
+  (p.work || []).forEach((w) => s.push(...[].concat(workItem(w))));
+  if (p.rationale?.length) {
+    s.push(H("Rationale"));
+    p.rationale.forEach((r) => s.push(H(r.heading, "Small heading", false), T(r.body)));
+  }
+  s.push({ type: "references", heading: "References", body: p.references });
+  return s;
+}
+
+const homeSections = (h, settings) =>
+  h.sections || [H(settings.studio_name, "Page title", false), T(h.welcome, "Large intro"), { type: "divider", style: "Short line" }, { type: "project_grid" }];
+
+const aboutSections = (a) =>
+  a.sections || [
+    H("About", "Page title", false), T(a.intro),
+    H("The Team"), { type: "team", members: a.team || [] },
+    H("Website Flow Chart"), { type: "flow_chart" },
+    H("Color Scheme"), { type: "color_swatches", swatches: [] }, T(a.color_rationale),
+  ];
+
+const contactSections = (c) =>
+  c.sections || [H("Contact", "Page title", false), T(`<p>${c.intro || ""}</p>`, "Large intro"), { type: "contact_form" }];
+
 // Extra pages can't take a URL the site already uses.
 const RESERVED = new Set(["index", "about", "contact", "portfolio", "assets", "uploads", "404"]);
 
@@ -101,9 +154,14 @@ export default async function () {
   const [settings, theme, home, about, contact] = await Promise.all(
     ["settings.json", "theme.json", "home.json", "about.json", "contact.json"].map(read)
   );
-  const projects = (await readAll("projects")).sort(byOrder);
+  const projects = (await readAll("projects")).sort(byOrder).map((p) => ({ ...p, sections: projectSections(p) }));
   const pages = (await readAll("pages"))
     .map((p) => ({ ...p, slug: RESERVED.has(p.slug) ? "page-" + p.slug : p.slug }))
     .sort(byOrder);
-  return { settings, theme: resolveTheme(theme), home, about, contact, projects, pages };
+  return {
+    settings, theme: resolveTheme(theme), projects, pages,
+    home: { ...home, sections: homeSections(home, settings) },
+    about: { ...about, sections: aboutSections(about) },
+    contact: { ...contact, sections: contactSections(contact) },
+  };
 }
