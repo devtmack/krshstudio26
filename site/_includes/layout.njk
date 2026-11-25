@@ -33,6 +33,8 @@
         <ul>
           <li><a href="/"{% if path == "/index" or path == "/" %} aria-current="page"{% endif %}>Home</a></li>
           <li><a href="/about"{% if path == "/about" %} aria-current="page"{% endif %}>About</a></li>
+          <li><a href="/team"{% if path == "/team" %} aria-current="page"{% endif %}>Team</a></li>
+          <li><a href="/theme"{% if path == "/theme" %} aria-current="page"{% endif %}>Theme</a></li>
           <li>
             <details>
               <summary{% if path.startsWith("/portfolio/") %} class="current"{% endif %}>Portfolio</summary>

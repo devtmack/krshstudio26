@@ -54,6 +54,9 @@ for (const p of projects) {
           - name: title
             type: string
             hidden: true
+          - name: intro_heading
+            type: string
+            hidden: true
           - name: order
             type: number
             hidden: true
@@ -67,8 +70,9 @@ for (const p of projects) {
             description: A logo or the finished ad.
             options: { path: public/uploads/${p.slug} }
 `;
-  y += rich("assignment", "What the assignment was", "Replace the [bracketed text] with your own words.", n);
-  y += rich("audience", "Target audience", "Who you targeted and why.", n);
+  y += rich("assignment", p.intro_heading || "About this project", "Replace the [bracketed text] with your own words.", n);
+  if (p.objective !== undefined) y += rich("objective", "Objective (SMART)", "Specific, measurable, achievable, relevant, time-bound.", n);
+  y += rich("audience", "Target audience", "Demographics, geographic, psychographic (VALS 2), behavioristic, media & technology use.", n);
   y += `          - name: work
             label: The work
             type: object
@@ -81,16 +85,23 @@ for (const p of projects) {
                 label: Item
                 type: string
                 readonly: true
-              - name: type
-                type: string
-                hidden: true
               - name: file
                 label: Upload the file
                 type: file
-                description: A PDF, picture (JPG/PNG), audio (MP3/M4A) or video (MP4). Or skip this and type text below.
+                description: A PDF, picture (JPG/PNG), audio (MP3/M4A) or video (MP4). Or use a link or text below instead.
                 options:
                   path: public/uploads/${p.slug}
                   extensions: [pdf, jpg, jpeg, png, gif, webp, mp3, m4a, wav, mp4, mov]
+              - name: link
+                label: Or paste a link
+                type: string
+                description: e.g. a YouTube, SoundCloud or Google Drive link (set to "Anyone with the link can view").
+              - name: type
+                type: string
+                hidden: true
+              - name: optional
+                type: boolean
+                hidden: true
 `;
   y += rich("text", "Or type the text (if you uploaded a file, this shows as a caption)", "", n + 4);
   if (p.rationale?.length) {
@@ -126,19 +137,34 @@ y += `
         options: { format: html, switcher: false }
 
   - name: about
-    label: About page
+    label: About page (purpose & objective)
     type: file
     path: content/about.json
     format: json
     fields:
-      - name: intro
-        label: Studio intro
+      - name: purpose
+        label: What this portfolio is about (purpose)
         type: rich-text
         options: { format: html, switcher: false }
-      - name: team
+      - name: objective
+        label: The portfolio's objective
+        type: rich-text
+        options: { format: html, switcher: false }
+
+  - name: team
+    label: Team page
+    type: file
+    path: content/team.json
+    format: json
+    fields:
+      - name: intro
+        label: Line introducing the team
+        type: rich-text
+        options: { format: html, switcher: false }
+      - name: members
         label: Team members
         type: object
-        description: One per person. Each teammate can fill in their own.
+        description: One per person. Each teammate fills in their own.
         list:
           collapsible:
             collapsed: false
@@ -148,24 +174,62 @@ y += `
             label: Name
             type: string
           - name: photo
-            label: Headshot
+            label: Photo (in color)
             type: image
-            description: A square photo works best.
+            description: A square, color headshot works best.
             options: { path: public/uploads/team }
           - name: bio
-            label: Bio
+            label: Bio (one paragraph)
             type: rich-text
             options: { format: html, switcher: false }
-          - name: email
-            label: Email
-            type: string
+          - name: resume
+            label: Résumé (PDF)
+            type: file
+            options:
+              path: public/uploads/team
+              extensions: [pdf]
           - name: linkedin
             label: LinkedIn link
             type: string
-      - name: color_rationale
-        label: Why we chose these colors
+          - name: email
+            label: Email
+            type: string
+
+  - name: theme_page
+    label: Theme page (fonts & colors)
+    type: file
+    path: content/theme-page.json
+    format: json
+    fields:
+      - name: intro
+        label: Intro sentence
         type: rich-text
         options: { format: html, switcher: false }
+      - name: fonts
+        label: Fonts used and why
+        type: rich-text
+        options: { format: html, switcher: false }
+      - name: color_rationale
+        label: Why we chose our final color scheme
+        type: rich-text
+        description: The site's real colors are shown above this automatically.
+        options: { format: html, switcher: false }
+      - name: schemes
+        label: The 5 color schemes we considered
+        type: object
+        description: Upload a screenshot of each color scheme option.
+        list:
+          min: 5
+          max: 5
+          collapsible: { collapsed: false, summary: "{name}" }
+        fields:
+          - name: name
+            label: Name of this option
+            type: string
+          - name: image
+            label: Screenshot of the color scheme
+            type: image
+            options: { path: public/uploads/theme }
 
   - name: contact
     label: Contact page
@@ -174,8 +238,13 @@ y += `
     format: json
     fields:
       - name: intro
-        label: Line above the contact form
+        label: Intro line
         type: text
+      - name: contact_info
+        label: How to reach us
+        type: rich-text
+        description: Email address(es), and any other contact details you want to share.
+        options: { format: html, switcher: false }
 `;
 
 writeFileSync(new URL(".pages.yml", root), y);

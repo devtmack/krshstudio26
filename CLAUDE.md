@@ -55,8 +55,10 @@ content/                The site's words, file links and design choices, as JSON
   theme.json            Design & theme: palette (or custom hex colors), font pairing, corners,
                         buttons, logo, banner photo/height/shade, tile style, animations
   home.json             { welcome }
-  about.json            { intro, team[], color_rationale }
-  contact.json          { intro }
+  about.json            { purpose, objective }            -> /about (with flow chart)
+  team.json             { intro, members[] }              -> /team
+  theme-page.json       { intro, fonts, schemes[5], color_rationale }  -> /theme
+  contact.json          { intro, contact_info }
   projects/*.json       One per assignment: title, order, client, tile_image, assignment, audience,
                         work[{label, type, file, text}], rationale[{heading, body}], references.
                         Filename = URL (/portfolio/<filename>). Any of these files may instead hold a
@@ -68,7 +70,7 @@ site/                   Eleventy templates (Nunjucks)
                         pairings and turns theme.json into CSS variables + body classes
   _includes/layout.njk  Shared header, nav, footer
   _includes/blocks.njk  Renders every section block type (one `elif` per type)
-  index/about/contact/project/page/404.njk
+  index/about/team/theme/contact/project/page/404.njk
 public/                 Copied as-is into the site
   assets/style.css      Base styles, block styles (.blk-*), theme option classes (.t-*)
   assets/site.js        Mobile menu, dropdown, fade-in
@@ -104,32 +106,26 @@ Content placeholders:
 - Any text field that is empty or holds only `[bracketed instructions]` renders as an italic placeholder
   (`.ph-text`); an empty file field renders a dashed box (`.ph`). Filling the field in Pages CMS replaces it.
 - Adding, removing or renaming a project is just a content change; everything that lists projects is generated.
-- The contact form's Send button is disabled until a form service is chosen.
 
-## What the site needs (from the reference example; confirm against her rubric)
+## What the site needs (Assignment #9 rubric, provided 2026-11-25)
 
-Site-wide:
-- Home: short welcome and a clickable grid of project tiles
-- About: studio intro (course and semester), member bios with LinkedIn/email,
-  **website flow chart**, **color-scheme rationale**
-- Portfolio dropdown: one page per assignment
-- Contact page with a form
+Source: Ryan's "SMAD252 Assignment #9 – Portfolio" sheet (55-point rubric). Due 12/07/26 (Mon) or
+12/08/26 (Thu) at 12:00 p.m. depending on section; link posted on the Canvas Discussion Board.
+The checklist teammates use is in `EDITING.md`. Pages map to the rubric's flow chart:
+- About (`content/about.json`): purpose and objective of the portfolio, plus the auto flow chart
+- Team (`content/team.json`): bio paragraph, color photo, résumé PDF, LinkedIn, email per member
+- Theme (`content/theme-page.json`): fonts and why, final color scheme (swatches drawn from
+  `content/theme.json`), screenshots of 5 color schemes considered, color rationale
+- Portfolio: 8 projects; each `content/projects/*.json` has slots matching its rubric section.
+  `objective` is present where the rubric asks for a SMART objective; `intro_heading` overrides the
+  first heading (Headlines uses "Background"); slots with `optional: true` are hidden when empty;
+  a slot can hold a file, a `link` (YouTube/Vimeo embed, else an "Open" button), or text.
+- Contact (`content/contact.json`): contact info. The old contact form was removed: it couldn't send,
+  and the rubric warns everything must work.
+Graded writing rules: italicize brand/company/media names, no contractions, no 1st/2nd person,
+"it/its" for brands, APA in-text cites + references on every project.
 
-Each project page: assignment summary and target audience, deliverables (embedded PDFs/images/audio),
-written rationales (creative, design, media placement), APA in-text citations and a references list.
-
-Assignments as run in Spring 2026 (hers may differ):
-1. Consumer profiles (long and short personas, local businesses)
-2. Creative brief for an existing print ad
-3. Headlines and slogans (10 each, top 3 with rationale)
-4. Print ad (brief, thumbnails, final ad, design and media rationale)
-5. Radio script and jingle with audio, station rationale
-6. TV script and storyboard, station rationale
-7. Social media ads (2 Instagram, 2 Facebook) with rationale
-8. Brochure (added 2026-11-25 for Ryan's class; slots are a best guess: creative brief, outside and
-   inside panels, full PDF; design, copy and distribution rationale)
-
-All text and work on the site must be hers. Never copy wording from the example site.
+All text and work on the site must be theirs. Never copy wording from the example site.
 
 ## Status
 
@@ -140,9 +136,8 @@ All text and work on the site must be hers. Never copy wording from the example 
 - [ ] Ryan's header photo, logo, bios/headshots, and the real work for each project
 - [x] Pages CMS editing for Ryan and teammates, simplified to per-project upload forms (2026-11-25)
 - [ ] Tyler invites teammates in Pages CMS > Collaborators
-- [ ] Contact form wired to a form service
 - [ ] Studio name confirmed ("KRSH Studio" is a guess from the subdomain)
 - [ ] Her design direction (colors, fonts, header photo, mockups)
-- [ ] SMAD 252 rubric or assignment sheet
+- [x] SMAD 252 rubric (Assignment #9) applied to pages and project slots (2026-11-25)
 - [ ] Her work files and client names for each assignment
 - [ ] Bios and headshots; team or solo

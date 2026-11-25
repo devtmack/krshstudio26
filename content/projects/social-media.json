@@ -3,53 +3,47 @@
   "order": 7,
   "client": "",
   "tile_image": "",
-  "assignment": "<p>[What the assignment was: 2 Instagram and 2 Facebook ads built from a creative brief, each matched to its platform’s audience.]</p>",
-  "audience": "<p>[Target audience chosen: who and why]</p>",
+  "assignment": "<p>[What this project is: 2 Instagram and 2 Facebook ads with the same theme.]</p>",
+  "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
   "work": [
     {
-      "label": "Creative brief",
+      "label": "Instagram ad 1 (revised)",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Instagram ad 2 (revised)",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Facebook ad 1 (revised)",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Facebook ad 2 (revised)",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Creative brief (optional)",
       "type": "PDF",
       "file": "",
-      "text": ""
-    },
-    {
-      "label": "Instagram ad 1",
-      "type": "Image",
-      "file": "",
-      "text": ""
-    },
-    {
-      "label": "Instagram ad 2",
-      "type": "Image",
-      "file": "",
-      "text": ""
-    },
-    {
-      "label": "Facebook ad 1",
-      "type": "Image",
-      "file": "",
-      "text": ""
-    },
-    {
-      "label": "Facebook ad 2",
-      "type": "Image",
-      "file": "",
-      "text": ""
+      "link": "",
+      "text": "",
+      "optional": true
     }
   ],
-  "rationale": [
-    {
-      "heading": "Design approach and colors",
-      "body": "<p>[Design approach and colors]</p>"
-    },
-    {
-      "heading": "Instagram",
-      "body": "<p>[Instagram: audience and calls to action]</p>"
-    },
-    {
-      "heading": "Facebook",
-      "body": "<p>[Facebook: audience and calls to action]</p>"
-    }
-  ],
-  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+  "rationale": [],
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }

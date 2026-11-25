@@ -111,20 +111,40 @@ const kindOf = (file = "") => {
   return "image";
 };
 const EMPTY_KIND = { PDF: "pdf", Image: "image", Audio: "audio", Video: "video" };
+const isTodoText = (html = "") => {
+  const t = String(html).replace(/<[^>]*>/g, "").trim();
+  return !t || /^\[[\s\S]*\]$/.test(t);
+};
+const isVideoLink = (url = "") => /youtube\.com|youtu\.be|vimeo\.com/i.test(url);
 
+// One slot of "The work": an uploaded file, a pasted link, typed text, or a placeholder.
 function workItem(w) {
+  // Hints meant for editors ("(optional)", "(upload … or paste the link)") stay out of the live page.
+  w = { ...w, label: (w.label || "").replace(/\s*\((optional|upload[^)]*)\)/gi, "").trim() };
+  const out = [];
   if (w.file) {
-    const kind = kindOf(w.file);
-    return { type: kind, title: w.label, file: w.file, image: w.file, caption: w.text, width: "Column" };
+    out.push({ type: kindOf(w.file), title: w.label, file: w.file, image: w.file, caption: w.text, width: "Column" });
+  } else if (w.link && isVideoLink(w.link)) {
+    out.push({ type: "video", title: w.label, link: w.link, caption: w.text });
+  } else if (!isTodoText(w.text)) {
+    out.push(H(w.label, "Small heading", false), T(w.text));
+  } else if (!w.link) {
+    if (w.optional) return [];
+    out.push(w.type && w.type !== "Text" ? { type: EMPTY_KIND[w.type] || "image", title: w.label } : H(w.label, "Small heading", false), ...(w.type === "Text" || !w.type ? [T(`<p>[${w.label}]</p>`)] : []));
   }
-  if (w.type && w.type !== "Text") return { type: EMPTY_KIND[w.type] || "image", title: w.label };
-  return [H(w.label, "Small heading", false), T(w.text || `<p>[${w.label}]</p>`)];
+  if (w.link && !isVideoLink(w.link)) {
+    if (!out.length) out.push(H(w.label, "Small heading", false));
+    out.push({ type: "button", label: "Open " + w.label.replace(/\s*\(.*?\)/g, "").toLowerCase(), link: w.link, style: "Solid" });
+  }
+  return out;
 }
 
 function projectSections(p) {
   if (p.sections) return p.sections;
-  const s = [H("The Assignment"), T(p.assignment), T(p.audience), H("The Work")];
-  (p.work || []).forEach((w) => s.push(...[].concat(workItem(w))));
+  const s = [H(p.intro_heading || "The Project"), T(p.assignment)];
+  if (p.objective !== undefined) s.push(H("Objective", "Small heading", false), T(p.objective));
+  s.push(H("Target Audience", "Small heading", false), T(p.audience), H("The Work"));
+  (p.work || []).forEach((w) => s.push(...workItem(w)));
   if (p.rationale?.length) {
     s.push(H("Rationale"));
     p.rationale.forEach((r) => s.push(H(r.heading, "Small heading", false), T(r.body)));
@@ -136,23 +156,37 @@ function projectSections(p) {
 const homeSections = (h, settings) =>
   h.sections || [H(settings.studio_name, "Page title", false), T(h.welcome, "Large intro"), { type: "divider", style: "Short line" }, { type: "project_grid" }];
 
+// About = what the portfolio is about (rubric: purpose, objective) + the site's flow chart.
 const aboutSections = (a) =>
   a.sections || [
-    H("About", "Page title", false), T(a.intro),
-    H("The Team"), { type: "team", members: a.team || [] },
+    H("About This Portfolio", "Page title", false),
+    H("Purpose", "Section heading", false), T(a.purpose),
+    H("Objective", "Section heading", false), T(a.objective),
     H("Website Flow Chart"), { type: "flow_chart" },
-    H("Color Scheme"), { type: "color_swatches", swatches: [] }, T(a.color_rationale),
+  ];
+
+const teamSections = (t) =>
+  t.sections || [H("Our Team", "Page title", false), T(t.intro, "Large intro"), { type: "team", members: t.members || [] }];
+
+// Theme = fonts, final color scheme (swatches drawn from the site's palette), the 5 schemes considered.
+const themeSections = (t) =>
+  t.sections || [
+    H("Theme", "Page title", false), T(t.intro, "Large intro"),
+    H("Fonts"), T(t.fonts),
+    H("Our Color Scheme"), { type: "color_swatches", swatches: [] }, T(t.color_rationale),
+    H("Color Schemes We Considered"),
+    ...(t.schemes || []).map((c, i) => ({ type: "image", title: c.name || `Color scheme option ${i + 1}`, image: c.image, width: "Column" })),
   ];
 
 const contactSections = (c) =>
-  c.sections || [H("Contact", "Page title", false), T(`<p>${c.intro || ""}</p>`, "Large intro"), { type: "contact_form" }];
+  c.sections || [H("Contact", "Page title", false), T(`<p>${c.intro || ""}</p>`, "Large intro"), T(c.contact_info)];
 
 // Extra pages can't take a URL the site already uses.
-const RESERVED = new Set(["index", "about", "contact", "portfolio", "assets", "uploads", "404"]);
+const RESERVED = new Set(["index", "about", "team", "theme", "contact", "portfolio", "assets", "uploads", "404"]);
 
 export default async function () {
-  const [settings, theme, home, about, contact] = await Promise.all(
-    ["settings.json", "theme.json", "home.json", "about.json", "contact.json"].map(read)
+  const [settings, theme, home, about, team, themePage, contact] = await Promise.all(
+    ["settings.json", "theme.json", "home.json", "about.json", "team.json", "theme-page.json", "contact.json"].map(read)
   );
   const projects = (await readAll("projects")).sort(byOrder).map((p) => ({ ...p, sections: projectSections(p) }));
   const pages = (await readAll("pages"))
@@ -162,6 +196,8 @@ export default async function () {
     settings, theme: resolveTheme(theme), projects, pages,
     home: { ...home, sections: homeSections(home, settings) },
     about: { ...about, sections: aboutSections(about) },
+    team: { ...team, sections: teamSections(team) },
+    themePage: { ...themePage, sections: themeSections(themePage) },
     contact: { ...contact, sections: contactSections(contact) },
   };
 }

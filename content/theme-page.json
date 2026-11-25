@@ -1,0 +1,27 @@
+{
+  "intro": "<p>[A sentence on the look you chose for the portfolio.]</p>",
+  "fonts": "<p>[Fonts used and why: e.g. DM Serif Display for headings because…, Karla for body text because…]</p>",
+  "schemes": [
+    {
+      "name": "[Color scheme option 1]",
+      "image": ""
+    },
+    {
+      "name": "[Color scheme option 2]",
+      "image": ""
+    },
+    {
+      "name": "[Color scheme option 3]",
+      "image": ""
+    },
+    {
+      "name": "[Color scheme option 4]",
+      "image": ""
+    },
+    {
+      "name": "[Color scheme option 5]",
+      "image": ""
+    }
+  ],
+  "color_rationale": "<p>[Why these colors, in your own words. For example: navy and its color psychology (trust, a professional feel), how the blue-grays keep the pages calm, and how green adds contrast to highlight the most important things.]</p>"
+}

@@ -3,18 +3,63 @@
   "order": 8,
   "client": "",
   "tile_image": "",
-  "assignment": "<p>[What the assignment was: designing and writing a brochure for a client, from the creative brief to the finished folded piece.]</p>",
-  "audience": "<p>[Target audience chosen: who and why]</p>",
+  "assignment": "<p>[What this project is: a brochure for the client, from each member's thumbnails to the final piece.]</p>",
+  "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
   "work": [
-    { "label": "Creative brief", "type": "PDF", "file": "", "text": "" },
-    { "label": "Brochure (outside panels)", "type": "Image", "file": "", "text": "" },
-    { "label": "Brochure (inside panels)", "type": "Image", "file": "", "text": "" },
-    { "label": "Full brochure (PDF)", "type": "PDF", "file": "", "text": "" }
+    {
+      "label": "Brochure (revised): outside",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Brochure (revised): inside",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Thumbnails: team member 1 (4 thumbnails)",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Thumbnails: team member 2 (4 thumbnails)",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Thumbnails: team member 3 (4 thumbnails)",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": "",
+      "optional": true
+    },
+    {
+      "label": "Thumbnails: team member 4 (4 thumbnails)",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": "",
+      "optional": true
+    },
+    {
+      "label": "Brochure as a PDF (optional)",
+      "type": "PDF",
+      "file": "",
+      "link": "",
+      "text": "",
+      "optional": true
+    }
   ],
-  "rationale": [
-    { "heading": "Design rationale", "body": "<p>[Design rationale: layout, fold, images, colors, fonts]</p>" },
-    { "heading": "Copy rationale", "body": "<p>[Copy rationale: headline, body copy, call to action]</p>" },
-    { "heading": "Distribution rationale", "body": "<p>[Distribution rationale: where the brochure would be handed out or displayed, and why]</p>" }
-  ],
-  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+  "rationale": [],
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }

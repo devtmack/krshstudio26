@@ -3,47 +3,45 @@
   "order": 5,
   "client": "",
   "tile_image": "",
-  "assignment": "<p>[What the assignment was: writing a 30-second radio script and a 20–30 second jingle with original lyrics, plus station placement.]</p>",
-  "audience": "<p>[Target audience chosen: who and why]</p>",
+  "assignment": "<p>[What this project is: a 30-second radio script and a 20–30 second jingle.]</p>",
+  "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
   "work": [
     {
-      "label": "Creative brief",
+      "label": "Radio script (revised)",
       "type": "PDF",
       "file": "",
+      "link": "",
       "text": ""
     },
     {
-      "label": "Radio commercial script",
+      "label": "Jingle script / lyrics (revised)",
       "type": "PDF",
       "file": "",
+      "link": "",
       "text": ""
     },
     {
-      "label": "Jingle script / lyrics",
-      "type": "PDF",
-      "file": "",
-      "text": ""
-    },
-    {
-      "label": "Jingle",
+      "label": "Produced jingle (upload the audio or paste the link)",
       "type": "Audio",
       "file": "",
+      "link": "",
       "text": ""
+    },
+    {
+      "label": "Creative brief (optional)",
+      "type": "PDF",
+      "file": "",
+      "link": "",
+      "text": "",
+      "optional": true
     }
   ],
   "rationale": [
     {
-      "heading": "Commercial rationale",
-      "body": "<p>[Commercial rationale: approach, voices, sound effects, call to action]</p>"
-    },
-    {
-      "heading": "Jingle rationale",
-      "body": "<p>[Jingle rationale: tone, music, lyrics]</p>"
-    },
-    {
-      "heading": "Station rationale",
-      "body": "<p>[Station rationale: which stations and why]</p>"
+      "heading": "Format and approach",
+      "body": "<p>[Format and approach of the radio spot and jingle]</p>"
     }
   ],
-  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }

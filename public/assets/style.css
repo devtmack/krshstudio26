@@ -319,6 +319,14 @@ section + section { border-top: 2px solid var(--line); }
 .flow .branch::before { content: ""; width: 2px; height: 22px; background: var(--line-strong); }
 .flow .sub { display: flex; flex-direction: column; gap: 6px; }
 .flow .sub .node { font-size: 13px; padding: 6px 10px; border-width: 1px; border-color: var(--line-strong); }
+.flow .row::before { left: 10%; right: 10%; }
+@media (max-width: 640px) {
+  .flow .row { flex-wrap: wrap; gap: 10px; padding-top: 16px; border-top: 2px solid var(--line-strong); }
+  .flow .row::before, .flow .branch::before { display: none; }
+  .flow .branch { flex: 1 1 28%; max-width: none; }
+  .flow .branch-portfolio { order: 9; flex-basis: 100%; margin-top: 6px; }
+  .flow .node { font-size: 13px; padding: 6px 8px; width: 100%; }
+}
 
 /* ---------- Project pages ---------- */
 .deliverable { margin: 22px 0 32px; }

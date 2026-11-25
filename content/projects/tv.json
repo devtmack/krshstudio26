@@ -3,37 +3,49 @@
   "order": 6,
   "client": "",
   "tile_image": "",
-  "assignment": "<p>[What the assignment was: a 30-second TV commercial script and storyboard, with station placement.]</p>",
-  "audience": "<p>[Target audience chosen: who and why]</p>",
+  "assignment": "<p>[What this project is: a 30-second TV commercial script and storyboard.]</p>",
+  "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
   "work": [
     {
-      "label": "Creative brief",
+      "label": "Script + storyboard (revised)",
       "type": "PDF",
       "file": "",
+      "link": "",
       "text": ""
     },
     {
-      "label": "TV script and storyboard",
-      "type": "PDF",
-      "file": "",
-      "text": ""
-    },
-    {
-      "label": "Key frame from the storyboard",
+      "label": "Thumbnails",
       "type": "Image",
       "file": "",
+      "link": "",
       "text": ""
+    },
+    {
+      "label": "Key frame",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Creative brief (optional)",
+      "type": "PDF",
+      "file": "",
+      "link": "",
+      "text": "",
+      "optional": true
     }
   ],
   "rationale": [
     {
-      "heading": "Creative rationale",
-      "body": "<p>[Creative rationale: the concept and the key frame]</p>"
+      "heading": "Format and approach",
+      "body": "<p>[Format and approach, e.g. testimonial or slice of life, and why]</p>"
     },
     {
-      "heading": "TV station rationale",
-      "body": "<p>[TV station rationale: which channels and why]</p>"
+      "heading": "Key frame rationale",
+      "body": "<p>[Why this frame is the key frame]</p>"
     }
   ],
-  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }

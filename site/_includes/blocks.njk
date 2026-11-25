@@ -132,9 +132,10 @@
         <h3>{{ (m.name or "[Name]") | e }}</h3>
         {%- if m.role %}<p class="role">{{ m.role | e }}</p>{% endif %}
         {{ m.bio | rich("[Bio]") | safe }}
-        {%- if m.linkedin or m.portfolio or m.instagram %}
+        {%- if m.linkedin or m.portfolio or m.instagram or m.resume %}
         <div class="links">
           {%- if m.linkedin %}<a class="btn" href="{{ m.linkedin | link | e }}">LinkedIn</a>{% endif %}
+          {%- if m.resume %}<a class="btn" href="{{ m.resume | e }}">Résumé</a>{% endif %}
           {%- if m.portfolio %}<a class="btn" href="{{ m.portfolio | link | e }}">Portfolio</a>{% endif %}
           {%- if m.instagram %}<a class="btn" href="{{ m.instagram | link | e }}">Instagram</a>{% endif %}
         </div>
@@ -165,12 +166,14 @@
 {%- elif b.type == "flow_chart" -%}
   {%- set menuPages = cms.pages | selectattr("show_in_menu") -%}
   <div class="blk blk-flow">
-    <div class="flow" role="img" aria-label="Site map: Home links to About, Portfolio{% for x in menuPages %}, {{ x.menu_label or x.title }}{% endfor %} and Contact. Portfolio contains {{ cms.projects.length }} project pages.">
+    <div class="flow" role="img" aria-label="Site map: Home links to About, Team, Theme, Portfolio{% for x in menuPages %}, {{ x.menu_label or x.title }}{% endfor %} and Contact. Portfolio contains {{ cms.projects.length }} project pages.">
       <div class="node"><b>Home</b></div>
       <div class="vline"></div>
       <div class="row">
         <div class="branch"><div class="node">About</div></div>
-        <div class="branch">
+        <div class="branch"><div class="node">Team</div></div>
+        <div class="branch"><div class="node">Theme</div></div>
+        <div class="branch branch-portfolio">
           <div class="node">Portfolio</div>
           <div class="vline"></div>
           <div class="sub">

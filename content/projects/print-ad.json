@@ -3,37 +3,33 @@
   "order": 4,
   "client": "",
   "tile_image": "",
-  "assignment": "<p>[What the assignment was: designing a print ad for a specific magazine or outlet, with a creative brief, thumbnails and media rationale.]</p>",
-  "audience": "<p>[Target audience chosen: who and why]</p>",
+  "assignment": "<p>[What this project is: a print ad for the client, from roughs to the final ad.]</p>",
+  "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
   "work": [
     {
-      "label": "Creative brief",
+      "label": "Roughs / thumbnails",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Final print ad (revised)",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Creative brief (optional)",
       "type": "PDF",
       "file": "",
-      "text": ""
-    },
-    {
-      "label": "Thumbnail sketches",
-      "type": "Image",
-      "file": "",
-      "text": ""
-    },
-    {
-      "label": "Final print ad",
-      "type": "Image",
-      "file": "",
-      "text": ""
+      "link": "",
+      "text": "",
+      "optional": true
     }
   ],
-  "rationale": [
-    {
-      "heading": "Design rationale",
-      "body": "<p>[Design rationale: image, colors, headline, subhead, body copy]</p>"
-    },
-    {
-      "heading": "Media rationale",
-      "body": "<p>[Media rationale: which publications and why]</p>"
-    }
-  ],
-  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+  "rationale": [],
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }
