@@ -66,7 +66,8 @@ Design (modeled on the reference example's look, not its content):
   (highlights only). Rationale: navy for trust and a professional feel, green for contrast.
   CSS variables in `:root` follow the design system's token names (`--brand`, `--accent`, ...).
   The site is light-only on purpose (`color-scheme: light only`, no dark-mode overrides). Design system: https://claude.ai/artifact/RnvThu4LGD6vZfakzqDByH
-- Fonts: Rubik (headings, nav, buttons) and Karla (body), from Google Fonts.
+- Fonts (Ryan's pick): DM Serif Display for headings, logo and tile titles (weight 400 only, never bold);
+  Karla for body text and small UI text (nav, buttons, eyebrows, form labels), from Google Fonts.
 - Content sits in a centered reading column (`.read`, 760px). The project grid uses the full width.
 
 Content placeholders:

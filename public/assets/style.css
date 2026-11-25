@@ -25,7 +25,8 @@
   --max: 1120px;
   --read: 760px;
   --radius: 10px;
-  --font-head: "Rubik", system-ui, sans-serif;
+  --font-head: "DM Serif Display", Georgia, serif;   /* headings */
+  --font-ui: "Karla", system-ui, sans-serif;
   --font-body: "Karla", system-ui, sans-serif;
 }
 
@@ -78,7 +79,7 @@ img { max-width: 100%; display: block; }
 
 .logo {
   font-family: var(--font-head);
-  font-weight: 600;
+  font-weight: 400;
   font-size: 18px;
   letter-spacing: .12em;
   text-transform: uppercase;
@@ -108,9 +109,9 @@ img { max-width: 100%; display: block; }
   border-radius: 999px;
   color: var(--on-brand);
   text-decoration: none;
-  font-family: var(--font-head);
+  font-family: var(--font-ui);
   font-size: 15px;
-  font-weight: 500;
+  font-weight: 700;
   cursor: pointer;
   text-shadow: 0 1px 6px rgba(0,0,0,.35);
 }
@@ -160,27 +161,27 @@ img { max-width: 100%; display: block; }
 h1, h2, h3 { font-family: var(--font-head); line-height: 1.15; scroll-margin-top: 24px; }
 h1 {
   font-size: clamp(2.4rem, 6vw, 3.6rem);
-  font-weight: 700;
+  font-weight: 400;
   color: var(--heading);
   margin: 56px 0 20px;
   letter-spacing: -.01em;
 }
-h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 600; color: var(--heading); margin: 0 0 14px; }
-h3 { font-size: 1.2rem; font-weight: 600; color: var(--subheading); margin: 28px 0 8px; }
+h2 { font-size: clamp(1.5rem, 3vw, 1.9rem); font-weight: 400; color: var(--heading); margin: 0 0 14px; }
+h3 { font-size: 1.35rem; font-weight: 400; color: var(--subheading); margin: 28px 0 8px; }
 p { margin: 0 0 16px; }
 
 .eyebrow {
-  font-family: var(--font-head);
+  font-family: var(--font-ui);
   text-transform: uppercase;
   letter-spacing: .14em;
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 700;
   color: var(--accent);
   margin: 56px 0 0;
 }
 .eyebrow + h1 { margin-top: 8px; }
 .lede { font-size: 1.15rem; color: var(--ink-muted); }
-.client { font-family: var(--font-head); font-size: 1.2rem; color: var(--subheading); margin-top: -8px; }
+.client { font-family: var(--font-head); font-size: 1.25rem; color: var(--subheading); margin-top: -8px; }
 
 /* Divider */
 .divider, hr {
@@ -245,7 +246,7 @@ section + section { border-top: 2px solid var(--line); }
 .tile .ph { border: 0; border-radius: 0; background: var(--surface-sunken); }
 .tile-body { padding: 14px 18px 18px; border-top: 3px solid var(--brand); transition: border-color .18s ease; }
 .tile:hover .tile-body { border-top-color: var(--accent); }
-.tile-body strong { display: block; font-family: var(--font-head); font-weight: 600; font-size: 1.1rem; }
+.tile-body strong { display: block; font-family: var(--font-head); font-weight: 400; font-size: 1.25rem; }
 .tile-body span { color: var(--ink-muted); font-size: 15px; }
 
 /* ---------- Team ---------- */
@@ -271,9 +272,9 @@ section + section { border-top: 2px solid var(--line); }
   border-radius: 999px;
   color: var(--subheading);
   text-decoration: none;
-  font-family: var(--font-head);
+  font-family: var(--font-ui);
   font-size: 13px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
   background: transparent;
@@ -295,7 +296,7 @@ section + section { border-top: 2px solid var(--line); }
   border: 2px solid var(--subheading);
   border-radius: 8px;
   padding: 8px 14px;
-  font-family: var(--font-head);
+  font-family: var(--font-ui);
   font-size: 14px;
   text-align: center;
 }
@@ -310,14 +311,14 @@ section + section { border-top: 2px solid var(--line); }
 
 /* ---------- Project pages ---------- */
 .deliverable { margin: 22px 0 32px; }
-.deliverable .label { font-family: var(--font-head); font-weight: 600; color: var(--subheading); margin-bottom: 10px; }
+.deliverable .label { font-family: var(--font-head); font-weight: 400; font-size: 1.2rem; color: var(--subheading); margin-bottom: 10px; }
 .download { margin-top: 12px; }
 .refs p { padding-left: 2em; text-indent: -2em; margin: 0 0 10px; font-size: 16px; }
 .pager { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 40px; margin-top: 24px; border-top: 2px solid var(--line); }
 
 /* ---------- Contact form ---------- */
 form { display: grid; gap: 16px; max-width: 600px; }
-label { font-family: var(--font-head); font-weight: 500; font-size: 15px; display: grid; gap: 6px; color: var(--subheading); }
+label { font-family: var(--font-ui); font-weight: 700; font-size: 15px; display: grid; gap: 6px; color: var(--subheading); }
 input, textarea {
   font: inherit;
   font-size: 17px;
@@ -330,9 +331,9 @@ input, textarea {
 input:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
 button[type="submit"] {
   justify-self: start;
-  font-family: var(--font-head);
+  font-family: var(--font-ui);
   font-size: 14px;
-  font-weight: 600;
+  font-weight: 700;
   letter-spacing: .1em;
   text-transform: uppercase;
   padding: 12px 28px;
