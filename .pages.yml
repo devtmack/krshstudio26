@@ -38,10 +38,10 @@ components:
     label: Page sections
     type: block
     blockKey: type
-    description: Build the page from sections. Click + to add one, drag to reorder, use the menu on a section to remove it. Anything still in [brackets] shows as a gray "to do" line on the site.
     list:
       collapsible:
         collapsed: true
+        summary: "{fields.text}{fields.title}{fields.label}{fields.heading}{fields.quote}"
     blocks:
       - name: heading
         label: Heading
