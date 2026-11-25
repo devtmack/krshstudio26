@@ -1,41 +1,47 @@
 {
   "title": "Radio Spot & Jingle",
   "order": 5,
+  "client": "",
+  "tile_image": "",
   "assignment": "<p>[What this project is: a 30-second radio script and a 20–30 second jingle.]</p>",
   "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
-  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
   "work": [
     {
       "label": "Radio script (revised)",
       "type": "PDF",
-      "optional": false,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": ""
     },
     {
       "label": "Jingle script / lyrics (revised)",
       "type": "PDF",
-      "optional": false,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": ""
     },
     {
       "label": "Produced jingle (upload the audio or paste the link)",
-      "link": "https://soundcloud.com/test/jingle",
       "type": "Audio",
-      "optional": false,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": ""
     },
     {
       "label": "Creative brief (optional)",
       "type": "PDF",
-      "optional": true,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": "",
+      "optional": true
     }
   ],
   "rationale": [
     {
       "heading": "Format and approach",
-      "body": "<p>TEST rationale text.</p>"
+      "body": "<p>[Format and approach of the radio spot and jingle]</p>"
     }
   ],
-  "references": "<p>Reference one.</p><p>Reference two.</p>"
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }

@@ -1,53 +1,65 @@
 {
   "title": "Brochure",
   "order": 8,
-  "client": "TEST Client",
+  "client": "",
+  "tile_image": "",
   "assignment": "<p>[What this project is: a brochure for the client, from each member's thumbnails to the final piece.]</p>",
   "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
-  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
   "work": [
     {
       "label": "Brochure (revised): outside",
       "type": "Image",
-      "optional": false,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": ""
     },
     {
       "label": "Brochure (revised): inside",
       "type": "Image",
-      "optional": false,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": ""
     },
     {
       "label": "Thumbnails: team member 1 (4 thumbnails)",
       "type": "Image",
-      "optional": false,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": ""
     },
     {
       "label": "Thumbnails: team member 2 (4 thumbnails)",
       "type": "Image",
-      "optional": false,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": ""
     },
     {
-      "label": "Thumbnails: team member 3 (4 thumbnails)",
+      "label": "Thumbnails: team member 3 (4 thumbnails) (optional)",
       "type": "Image",
-      "optional": true,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": "",
+      "optional": true
     },
     {
-      "label": "Thumbnails: team member 4 (4 thumbnails)",
+      "label": "Thumbnails: team member 4 (4 thumbnails) (optional)",
       "type": "Image",
-      "optional": true,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": "",
+      "optional": true
     },
     {
       "label": "Brochure as a PDF (optional)",
       "type": "PDF",
-      "optional": true,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": "",
+      "optional": true
     }
   ],
+  "rationale": [],
   "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }

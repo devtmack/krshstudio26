@@ -166,15 +166,15 @@ const aboutSections = (a) =>
   ];
 
 const teamSections = (t) =>
-  t.sections || [H("Our Team", "Page title", false), T(t.intro, "Large intro"), { type: "team", members: t.members || [] }];
+  t.sections || [H("The Team", "Page title", false), T(t.intro, "Large intro"), { type: "team", members: t.members || [] }];
 
 // Theme = fonts, final color scheme (swatches drawn from the site's palette), the 5 schemes considered.
 const themeSections = (t) =>
   t.sections || [
     H("Theme", "Page title", false), T(t.intro, "Large intro"),
     H("Fonts"), T(t.fonts),
-    H("Our Color Scheme"), { type: "color_swatches", swatches: [] }, T(t.color_rationale),
-    H("Color Schemes We Considered"),
+    H("Final Color Scheme"), { type: "color_swatches", swatches: [] }, T(t.color_rationale),
+    H("Color Schemes Considered"),
     ...(t.schemes || []).map((c, i) => ({ type: "image", title: c.name || `Color scheme option ${i + 1}`, image: c.image, width: "Column" })),
   ];
 

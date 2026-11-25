@@ -70,6 +70,7 @@ anything still in **[brackets]** shows as a gray "to do" line on the site.
 
 ## Tips
 
+- On a phone, the menu is behind the icon at the top left, and **Save** is the green disk icon at the top right.
 - Pictures: JPG or PNG, under about 5 MB.
 - If two people save the same page at the same moment, the second save can fail. Refresh and try again.
 - If the editor shows "Something went wrong", click **Try again**. Unsaved changes are lost, so save often.

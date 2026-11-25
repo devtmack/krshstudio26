@@ -1,32 +1,35 @@
 {
   "title": "Headlines & Slogans",
-  "intro_heading": "Background",
   "order": 3,
-  "client": "TEST Client",
+  "client": "",
+  "tile_image": "",
+  "intro_heading": "Background",
   "assignment": "<p>[Background: a paragraph about the company, product or brand.]</p>",
   "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
-  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
   "work": [
     {
       "label": "10 headlines (revised; top 3 marked)",
       "type": "Text",
-      "optional": false,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": ""
     },
     {
       "label": "10 slogans (revised; top 3 marked)",
       "type": "Text",
-      "optional": false,
-      "text": "<p></p>"
+      "file": "",
+      "link": "",
+      "text": ""
     }
   ],
   "rationale": [
     {
-      "heading": "Why our 3 best headlines work",
+      "heading": "Why the 3 best headlines work",
       "body": "<p>[Rationale for the 3 best headlines]</p>"
     },
     {
-      "heading": "Why our 3 best slogans work",
+      "heading": "Why the 3 best slogans work",
       "body": "<p>[Rationale for the 3 best slogans]</p>"
     }
   ],
