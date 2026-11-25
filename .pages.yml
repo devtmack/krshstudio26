@@ -369,7 +369,7 @@ components:
               - name: hex
                 label: Color code
                 type: string
-                description: Like #1F3A5F. Find codes at https://htmlcolorcodes.com
+                description: "Like #1F3A5F. Find codes at https://htmlcolorcodes.com"
                 pattern:
                   regex: "^#[0-9A-Fa-f]{6}$"
                   message: Use a color code like #1F3A5F
@@ -507,7 +507,7 @@ content:
       - name: custom_colors
         label: Custom colors (only used when Color palette is "Custom")
         type: object
-        description: Color codes like #1F3A5F. Find codes at https://htmlcolorcodes.com
+        description: "Color codes like #1F3A5F. Find codes at https://htmlcolorcodes.com"
         fields:
           - name: main
             label: Main color (buttons, links, subheadings)
