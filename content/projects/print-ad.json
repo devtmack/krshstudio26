@@ -1,25 +1,28 @@
 {
   "title": "Print Ad",
   "order": 4,
-  "client": "Test Client",
+  "client": "",
+  "tile_image": "",
   "assignment": "<p>[What the assignment was: designing a print ad for a specific magazine or outlet, with a creative brief, thumbnails and media rationale.]</p>",
   "audience": "<p>[Target audience chosen: who and why]</p>",
   "work": [
     {
       "label": "Creative brief",
       "type": "PDF",
-      "text": "<p></p>"
+      "file": "",
+      "text": ""
     },
     {
       "label": "Thumbnail sketches",
       "type": "Image",
-      "text": "<p></p>"
+      "file": "",
+      "text": ""
     },
     {
       "label": "Final print ad",
       "type": "Image",
-      "file": "/uploads/print-ad/test-ad.png",
-      "text": "<p></p>"
+      "file": "",
+      "text": ""
     }
   ],
   "rationale": [
