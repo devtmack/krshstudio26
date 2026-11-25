@@ -164,7 +164,6 @@ y += `
       - name: members
         label: Team members
         type: object
-        description: One per person. Each teammate fills in their own.
         list:
           collapsible:
             collapsed: false
@@ -217,7 +216,6 @@ y += `
       - name: schemes
         label: The 5 color schemes we considered
         type: object
-        description: Upload a screenshot of each color scheme option.
         list:
           min: 5
           max: 5
@@ -229,6 +227,7 @@ y += `
           - name: image
             label: Screenshot of the color scheme
             type: image
+            description: e.g. a screenshot of the palette from coolors.co or Adobe Color.
             options: { path: public/uploads/theme }
 
   - name: contact
