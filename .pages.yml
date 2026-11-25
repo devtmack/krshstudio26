@@ -162,14 +162,14 @@ components:
             label: PDF file
             type: file
             options:
-              categories: [document]
+              extensions: [pdf]
           - name: height
             label: Viewer height
             type: select
             options:
               values: [Tall, Short]
-          - name: download
-            label: Show a "Download PDF" button
+          - name: hide_download
+            label: Hide the "Download PDF" button
             type: boolean
           - name: caption
             label: Caption (optional)
@@ -185,10 +185,10 @@ components:
             label: Title above
             type: string
           - name: file
-            label: Audio file (MP3)
+            label: Audio file (MP3, M4A or WAV)
             type: file
             options:
-              categories: [audio]
+              extensions: [mp3, m4a, wav, aac, ogg]
           - name: caption
             label: Caption (optional)
             type: rich-text
@@ -205,10 +205,10 @@ components:
             type: string
             description: Paste the normal link from the address bar. Or leave empty and upload a file below.
           - name: file
-            label: Or upload a video file (MP4)
+            label: Or upload a video file (MP4 or MOV)
             type: file
             options:
-              categories: [video]
+              extensions: [mp4, mov, m4v, webm]
           - name: caption
             label: Caption (optional)
             type: rich-text

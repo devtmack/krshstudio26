@@ -40,7 +40,7 @@ Section types:
 | **Picture gallery** | Several pictures in a grid (2, 3 or 4 per row). Great for thumbnails or social ads. |
 | **Picture next to text** | An image beside a paragraph, on the left or right. |
 | **Two columns of text** | Side-by-side text, e.g. "Before / After" or two headline options. |
-| **PDF** | Shows the PDF right on the page with a download button. |
+| **PDF** | Shows the PDF right on the page with a download button (you can hide the button). |
 | **Audio** | A play button for an MP3 (your radio jingle). |
 | **Video** | Paste a YouTube or Vimeo link, or upload an MP4. |
 | **Big quote** | A large pull quote, like your slogan or a client line. |
@@ -86,6 +86,10 @@ Tip: change one thing, Save, look at the live site, then try the next.
 ## Tips
 
 - **Pictures**: JPG or PNG under about 5 MB. Wide photos for banners, square photos for headshots.
+- **Picking several pictures** (gallery): click them one at a time, not in a fast burst. Clicking very
+  quickly can make the editor show "Something went wrong". If that happens, click **Try again**. Anything
+  you hadn't saved is lost, so save often.
+- **Audio**: MP3, M4A (GarageBand / Voice Memos) or WAV. **Video**: MP4 or MOV, or a YouTube/Vimeo link.
 - **Two people editing the same page at once**: the second Save can fail. Refresh and redo your change.
 - **Made a mistake?** Every Save is kept in the history, so nothing is ever lost. Ask Tyler to undo it.
 - **Changes not showing?** Wait 2 minutes, then hard-refresh (Cmd+Shift+R on Mac, Ctrl+Shift+R on Windows).

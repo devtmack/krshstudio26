@@ -67,7 +67,7 @@
     {{ media_title(b) }}
     {%- if b.file %}
     <iframe class="pdf{% if b.height == "Short" %} short{% endif %}" src="{{ b.file | e }}" title="{{ (b.title or 'PDF') | e }}"></iframe>
-    {%- if b.download != false %}<div class="download"><a class="btn" href="{{ b.file | e }}" download>Download PDF</a></div>{% endif %}
+    {%- if not b.hide_download %}<div class="download"><a class="btn" href="{{ b.file | e }}" download>Download PDF</a></div>{% endif %}
     {%- else %}<div class="ph ph-pdf">[PDF: {{ (b.title or "upload a PDF") | e }}]</div>{% endif %}
     {{ caption(b.caption) }}
   </div>

@@ -382,6 +382,7 @@ h1, h2, h3, .logo, .tile-body strong, .label, .client { font-weight: var(--head-
 .blocks > .w-full-width { max-width: none; width: 100vw; margin-left: calc(50% - 50vw); }
 .blocks > .w-full-width img, .blocks > .w-full-width .ph, .blocks > .w-full-width video { border-radius: 0; border-left: 0; border-right: 0; }
 .blk { margin-top: 0; margin-bottom: 24px; }
+main > .blocks:first-child > .blk:first-child:not(.blk-heading) { margin-top: 48px; }
 .align-center { text-align: center; }
 .align-right { text-align: right; }
 .align-center .ph-text { border-left: 0; padding-left: 0; }
