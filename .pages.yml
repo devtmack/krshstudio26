@@ -551,6 +551,84 @@ content:
             type: rich-text
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
+      - name: brochure
+        label: "8. Brochure"
+        type: file
+        path: content/projects/brochure.json
+        format: json
+        fields:
+          - name: title
+            type: string
+            hidden: true
+          - name: order
+            type: number
+            hidden: true
+          - name: client
+            label: Client name
+            type: string
+            description: The business or brand this work was for.
+          - name: tile_image
+            label: Picture for the home page tile
+            type: image
+            description: A logo or the finished ad.
+            options: { path: public/uploads/brochure }
+          - name: assignment
+            label: "What the assignment was"
+            type: rich-text
+            description: "Replace the [bracketed text] with your own words."
+            options: { format: html, switcher: false }
+          - name: audience
+            label: "Target audience"
+            type: rich-text
+            description: "Who you targeted and why."
+            options: { format: html, switcher: false }
+          - name: work
+            label: The work
+            type: object
+            list:
+              min: 4
+              max: 4
+              collapsible: { collapsed: false, summary: "{label}" }
+            fields:
+              - name: label
+                label: Item
+                type: string
+                readonly: true
+              - name: type
+                type: string
+                hidden: true
+              - name: file
+                label: Upload the file
+                type: file
+                description: A PDF, picture (JPG/PNG), audio (MP3/M4A) or video (MP4). Or skip this and type text below.
+                options:
+                  path: public/uploads/brochure
+                  extensions: [pdf, jpg, jpeg, png, gif, webp, mp3, m4a, wav, mp4, mov]
+              - name: text
+                label: "Or type the text (if you uploaded a file, this shows as a caption)"
+                type: rich-text
+                options: { format: html, switcher: false }
+          - name: rationale
+            label: Rationale
+            type: object
+            list:
+              min: 3
+              max: 3
+              collapsible: { collapsed: false, summary: "{heading}" }
+            fields:
+              - name: heading
+                label: Topic
+                type: string
+                readonly: true
+              - name: body
+                label: "Your rationale"
+                type: rich-text
+                options: { format: html, switcher: false }
+          - name: references
+            label: "References (APA)"
+            type: rich-text
+            description: "One reference per paragraph (press Enter between them)."
+            options: { format: html, switcher: false }
 
   - name: home
     label: Home page

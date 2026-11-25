@@ -126,6 +126,8 @@ Assignments as run in Spring 2026 (hers may differ):
 5. Radio script and jingle with audio, station rationale
 6. TV script and storyboard, station rationale
 7. Social media ads (2 Instagram, 2 Facebook) with rationale
+8. Brochure (added 2026-11-25 for Ryan's class; slots are a best guess: creative brief, outside and
+   inside panels, full PDF; design, copy and distribution rationale)
 
 All text and work on the site must be hers. Never copy wording from the example site.
 

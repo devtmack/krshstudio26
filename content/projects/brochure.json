@@ -1,0 +1,20 @@
+{
+  "title": "Brochure",
+  "order": 8,
+  "client": "",
+  "tile_image": "",
+  "assignment": "<p>[What the assignment was: designing and writing a brochure for a client, from the creative brief to the finished folded piece.]</p>",
+  "audience": "<p>[Target audience chosen: who and why]</p>",
+  "work": [
+    { "label": "Creative brief", "type": "PDF", "file": "", "text": "" },
+    { "label": "Brochure (outside panels)", "type": "Image", "file": "", "text": "" },
+    { "label": "Brochure (inside panels)", "type": "Image", "file": "", "text": "" },
+    { "label": "Full brochure (PDF)", "type": "PDF", "file": "", "text": "" }
+  ],
+  "rationale": [
+    { "heading": "Design rationale", "body": "<p>[Design rationale: layout, fold, images, colors, fonts]</p>" },
+    { "heading": "Copy rationale", "body": "<p>[Copy rationale: headline, body copy, call to action]</p>" },
+    { "heading": "Distribution rationale", "body": "<p>[Distribution rationale: where the brochure would be handed out or displayed, and why]</p>" }
+  ],
+  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+}
