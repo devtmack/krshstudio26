@@ -14,10 +14,16 @@ Built to the student's own design. The reference example is used for structure o
 
 GitHub is the source of truth. Cloudflare deploys from GitHub.
 
-1. Edit files under `public/`.
+Ryan and her teammates edit content in **Pages CMS** (https://app.pagescms.org, open source, login by
+email invite, no GitHub account needed). Each Save there is a commit to `main`, which deploys like any
+other push. Their how-to is `EDITING.md`. The editor's forms are defined in `.pages.yml`; if you add or
+rename a field in `content/*.json`, update `.pages.yml` and the templates in `site/` to match.
+Always `git pull` before working: editors commit to `main` from the web.
+
+1. Edit files under `content/` (words), `site/` (page templates) or `public/` (styles, uploads).
 2. Commit with a clear message describing the change (it becomes the version label in Cloudflare).
 3. `git push` to `main`.
-4. GitHub Actions (`.github/workflows/deploy.yml`) publishes `public/` to Cloudflare and tags the
+4. GitHub Actions (`.github/workflows/deploy.yml`) builds with Eleventy and publishes `dist/` to Cloudflare and tags the
    Cloudflare version with the commit's short SHA and message.
 5. Check the run passed: `gh run list --limit 3`, then confirm the live URL.
 
@@ -39,27 +45,32 @@ If deploys fail with an auth error, the token expired or was revoked. Make a new
 ## Project layout
 
 ```
-public/                 Everything served as the website (clean URLs: /about serves about.html)
-  index.html            Home: header photo, welcome, project grid
-  about.html            Studio intro, team bios, flow chart, color scheme
-  contact.html          Contact form (not wired to a service yet)
-  portfolio/*.html      One page per assignment (7), same layout each
-  404.html              Not-found page
-  assets/site.js        Shared header, nav, footer, project grid, prev/next links.
-                        STUDIO_NAME and the PROJECTS list live here: edit once, every page updates.
-  assets/style.css      Site styles (currently gray-box wireframe styles)
-  assets/img/           Header photo, headshots, ad images
-  assets/pdf/           Creative briefs, scripts, storyboards
-  assets/audio/         Radio jingle
-scripts/preview.mjs     Local preview server: `npm run preview` → http://localhost:8788
+content/                The site's words and file links, as JSON. Edited in Pages CMS.
+  settings.json         Studio name, footer text, header banner photo
+  home.json, about.json, contact.json
+  projects/*.json       One per assignment. Filename = URL (/portfolio/<filename>).
+                        `order` sets the position. Menu, home grid, About flow chart and
+                        prev/next links are all generated from this folder.
+site/                   Eleventy templates (Nunjucks)
+  _data/cms.js          Loads content/ as `cms.*`
+  _includes/layout.njk  Shared header, nav, footer
+  index.njk, about.njk, contact.njk, 404.njk, project.njk (one page per project)
+public/                 Copied as-is into the site
+  assets/style.css, assets/site.js (mobile menu only), assets/img/
+  uploads/              Files uploaded through Pages CMS (served at /uploads/...)
+.pages.yml              Pages CMS editor forms
+eleventy.config.js      Build config and template filters (`rich`, `isTodo`, `link`)
+EDITING.md              Plain-language guide for Ryan and her teammates
 cloudflare.config.ts    Worker name, custom domain, asset handling
-.github/workflows/      Auto-deploy on push to main
+.github/workflows/      Build + deploy on push to main
 ```
+
+Local preview: `npm run preview` (Eleventy dev server, port 8788, live reload). Build: `npm run build` → `dist/`.
 
 Design (modeled on the reference example's look, not its content):
 - Header banner photo on every page with the nav overlaid; taller on Home (`body.home`).
-  `assets/img/header.svg` is a stand-in valley illustration. Swap in Ryan's photo by changing
-  the `url(...)` in `.site-header` in `style.css`.
+  `assets/img/header.svg` is a stand-in valley illustration. Ryan can set her own photo in Pages CMS > Site settings (or change
+  the `url(...)` in `.site-header` in `style.css`).
 - Palette (also listed on the About page): navy and blue-gray with green highlights. Navy #1F3A5F
   (buttons, links, subheadings), deep navy #14233B (headings, header, footer), blue-gray #4F5D70
   (captions), light blue-gray #C9D2DD (borders), off-white #F5F7FA (background), green #2F7D4F
@@ -71,9 +82,9 @@ Design (modeled on the reference example's look, not its content):
 - Content sits in a centered reading column (`.read`, 760px). The project grid uses the full width.
 
 Content placeholders:
-- Dashed boxes (`.ph`) and italic bracketed lines (`.ph-text`) are content Ryan still has to supply.
-  Replace each one with the real image, PDF or text, and drop the placeholder class.
-- If a project is added, removed or renamed, update `PROJECTS` in `site.js` AND the flow chart in `about.html`.
+- Any text field that is empty or holds only `[bracketed instructions]` renders as an italic placeholder
+  (`.ph-text`); an empty file field renders a dashed box (`.ph`). Filling the field in Pages CMS replaces it.
+- Adding, removing or renaming a project is just a content change; everything that lists projects is generated.
 - The contact form's Send button is disabled until a form service is chosen.
 
 ## What the site needs (from the reference example; confirm against her rubric)
@@ -106,6 +117,7 @@ All text and work on the site must be hers. Never copy wording from the example 
 - [x] Design applied, based on the reference example's look (2026-11-25)
 - [x] Navy / blue-gray / green palette and design system (2026-11-25)
 - [ ] Ryan's header photo, logo, bios/headshots, and the real work for each project
+- [x] Pages CMS editing for Ryan and teammates (2026-11-25); owner setup and invites still to do
 - [ ] Contact form wired to a form service
 - [ ] Studio name confirmed ("KRSH Studio" is a guess from the subdomain)
 - [ ] Her design direction (colors, fonts, header photo, mockups)

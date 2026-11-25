@@ -4,21 +4,16 @@ Live site: https://krshstudio26.mackdesk.com
 
 A static site hosted on Cloudflare Workers (static assets) using the `cf` CLI.
 
+## Editing content
+
+Ryan and her teammates edit the site in Pages CMS: see [EDITING.md](EDITING.md).
+
 ## Layout
 
-```
-public/            Everything here is served as the website
-  index.html       Home
-  404.html         Not-found page
-  assets/
-    style.css      Site styles
-    img/           Images (ads, headshots, header photo)
-    pdf/           Creative briefs, scripts, storyboards
-    audio/         Radio jingle
-cloudflare.config.ts   Worker name + custom domain
-```
+Content lives in `content/` (JSON), templates in `site/` (Eleventy), static files in `public/`.
+`npm run preview` for a local preview, `npm run build` to build into `dist/`.
 
 ## Deploy
 
-Push to `main`. GitHub Actions publishes `public/` to Cloudflare and tags the version with the commit.
-See `CLAUDE.md` for the full workflow and rules.
+Push to `main` (or Save in Pages CMS). GitHub Actions builds with Eleventy and publishes `dist/` to
+Cloudflare, tagging the version with the commit. See `CLAUDE.md` for the full workflow and rules.

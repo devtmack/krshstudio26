@@ -1,0 +1,55 @@
+{
+  "title": "Social Media Ads",
+  "order": 7,
+  "client": "",
+  "tile_image": "",
+  "assignment": "<p>[What the assignment was: 2 Instagram and 2 Facebook ads built from a creative brief, each matched to its platform’s audience.]</p>",
+  "audience": "<p>[Target audience chosen: who and why]</p>",
+  "work": [
+    {
+      "label": "Creative brief",
+      "type": "PDF",
+      "text": "",
+      "file": ""
+    },
+    {
+      "label": "Instagram ad 1",
+      "type": "Image",
+      "text": "",
+      "file": ""
+    },
+    {
+      "label": "Instagram ad 2",
+      "type": "Image",
+      "text": "",
+      "file": ""
+    },
+    {
+      "label": "Facebook ad 1",
+      "type": "Image",
+      "text": "",
+      "file": ""
+    },
+    {
+      "label": "Facebook ad 2",
+      "type": "Image",
+      "text": "",
+      "file": ""
+    }
+  ],
+  "rationale": [
+    {
+      "heading": "Design approach and colors",
+      "body": "<p>[Design approach and colors]</p>"
+    },
+    {
+      "heading": "Instagram",
+      "body": "<p>[Instagram: audience and calls to action]</p>"
+    },
+    {
+      "heading": "Facebook",
+      "body": "<p>[Facebook: audience and calls to action]</p>"
+    }
+  ],
+  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+}

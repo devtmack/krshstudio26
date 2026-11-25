@@ -1,0 +1,30 @@
+{
+  "intro": "<p>[Studio intro: when the studio was formed (SMAD 252: Copywriting in Advertising, James Madison University, semester and year), the range of work in the portfolio (print, radio, TV, social media), the kinds of clients (local Harrisonburg businesses and national brands), and a line inviting visitors to meet the team below.]</p>",
+  "team": [
+    {
+      "name": "",
+      "photo": "",
+      "bio": "<p>[Bio, 3–5 sentences: year and major/concentration, minors, campus involvement, internships or jobs, honors]</p>",
+      "email": "",
+      "linkedin": "",
+      "portfolio": ""
+    },
+    {
+      "name": "",
+      "photo": "",
+      "bio": "<p>[Bio]</p>",
+      "email": "",
+      "linkedin": "",
+      "portfolio": ""
+    },
+    {
+      "name": "",
+      "photo": "",
+      "bio": "<p>[Bio]</p>",
+      "email": "",
+      "linkedin": "",
+      "portfolio": ""
+    }
+  ],
+  "color_rationale": "<p>[Why these colors, in your own words. For example: navy and its color psychology (trust, a professional feel), how the blue-grays keep the pages calm, and how green adds contrast to highlight the most important things.]</p>"
+}

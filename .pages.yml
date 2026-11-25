@@ -1,0 +1,199 @@
+# Pages CMS editor setup (https://pagescms.org). This file decides what the
+# editors see when they log in at https://app.pagescms.org.
+# Each "content" entry is one item in the editor's left-hand menu.
+
+media:
+  input: public/uploads
+  output: /uploads
+  rename: safe
+
+settings:
+  commit:
+    identity: user
+
+content:
+  # ---------- Portfolio projects (one entry per assignment) ----------
+  - name: projects
+    label: Portfolio projects
+    type: collection
+    path: content/projects
+    format: json
+    filename: "{fields.title}.json"
+    view:
+      fields: [title, client, order]
+      primary: title
+      sort: [order, title]
+      default:
+        sort: order
+        order: asc
+    fields:
+      - name: title
+        label: Project title
+        type: string
+        required: true
+        description: Shown in the menu, on the home page tile and at the top of the page.
+      - name: order
+        label: Position in the portfolio
+        type: number
+        required: true
+        description: 1 shows first. Change these numbers to reorder the projects.
+        options: { min: 1 }
+      - name: client
+        label: Client name
+        type: string
+        description: The business or brand this work was for.
+      - name: tile_image
+        label: Home page tile picture
+        type: image
+        description: A logo or the finished ad. Shown on the home page grid.
+      - name: assignment
+        label: The assignment
+        type: rich-text
+        description: What the assignment asked for. Replace the [bracketed text] with your own words.
+        options: { format: html }
+      - name: audience
+        label: Target audience
+        type: rich-text
+        description: Who you targeted and why.
+        options: { format: html }
+      - name: work
+        label: The work (deliverables)
+        type: object
+        description: Each item is one piece of work on the page. Drag to reorder. Pick a type, then upload the file (or write text for "Text").
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{label} ({type})"
+        fields:
+          - name: label
+            label: Title
+            type: string
+            description: e.g. "Final print ad" or "Creative brief"
+          - name: type
+            label: What kind of item is this?
+            type: select
+            required: true
+            options:
+              values: [Text, Image, PDF, Audio, Video]
+          - name: file
+            label: File (for Image, PDF, Audio or Video)
+            type: file
+            description: Upload a JPG/PNG, a PDF, an MP3 or an MP4. Leave empty for Text items.
+            options:
+              categories: [image, document, audio, video]
+          - name: text
+            label: Text (for Text items, or an optional caption under a file)
+            type: rich-text
+            options: { format: html }
+      - name: rationale
+        label: Rationale sections
+        type: object
+        description: Each item is a heading with a paragraph under it. Add, remove or drag to reorder.
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{heading}"
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: body
+            label: Text
+            type: rich-text
+            options: { format: html }
+      - name: references
+        label: References (APA)
+        type: rich-text
+        description: One reference per paragraph. They show with a hanging indent.
+        options: { format: html }
+
+  # ---------- Single pages ----------
+  - name: home
+    label: Home page
+    type: file
+    path: content/home.json
+    format: json
+    fields:
+      - name: heading
+        label: Big heading
+        type: string
+      - name: welcome
+        label: Welcome text
+        type: rich-text
+        description: 1 or 2 sentences under the heading.
+        options: { format: html }
+
+  - name: about
+    label: About page
+    type: file
+    path: content/about.json
+    format: json
+    fields:
+      - name: intro
+        label: Studio intro
+        type: rich-text
+        options: { format: html }
+      - name: team
+        label: Team members
+        type: object
+        description: One item per person. Drag to reorder.
+        list:
+          collapsible:
+            collapsed: true
+            summary: "{name}"
+        fields:
+          - name: name
+            label: Name
+            type: string
+          - name: photo
+            label: Headshot
+            type: image
+            description: A square photo works best. It is shown as a circle.
+          - name: bio
+            label: Bio
+            type: rich-text
+            options: { format: html }
+          - name: email
+            label: Email
+            type: string
+          - name: linkedin
+            label: LinkedIn link
+            type: string
+            description: Paste the full link to the profile. Leave empty to hide the button.
+          - name: portfolio
+            label: Personal portfolio link
+            type: string
+            description: Optional. Leave empty to hide the button.
+      - name: color_rationale
+        label: Why these colors
+        type: rich-text
+        description: Shown under the color swatches.
+        options: { format: html }
+
+  - name: contact
+    label: Contact page
+    type: file
+    path: content/contact.json
+    format: json
+    fields:
+      - name: intro
+        label: Line above the form
+        type: text
+
+  - name: settings
+    label: Site settings
+    type: file
+    path: content/settings.json
+    format: json
+    fields:
+      - name: studio_name
+        label: Studio name
+        type: string
+        description: Shown in the logo, tab titles and footer.
+      - name: footer_note
+        label: Footer text
+        type: string
+      - name: header_photo
+        label: Header banner photo
+        type: image
+        description: Wide landscape photo behind the menu on every page. Leave empty for the default illustration.

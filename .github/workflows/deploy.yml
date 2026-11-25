@@ -1,6 +1,7 @@
 name: Deploy to Cloudflare
 
-# Every push to main publishes public/ to https://krshstudio26.mackdesk.com.
+# Every push to main (including saves from Pages CMS) builds the site with
+# Eleventy and publishes dist/ to https://krshstudio26.mackdesk.com.
 # Pull requests only run a dry-run check. Each deploy is tagged in Cloudflare
 # with the Git commit, so Cloudflare's version history lines up with GitHub's.
 
@@ -26,8 +27,10 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - name: Build the site
+        run: npm run build
       - name: Check the build (dry run)
-        run: npx cf deploy ./public --dry-run
+        run: npx cf deploy ./dist --dry-run
       - name: Deploy
         if: github.event_name != 'pull_request'
         env:
@@ -39,4 +42,4 @@ jobs:
             exit 1
           fi
           MSG="$(printf '%s' "${COMMIT_MESSAGE:-manual deploy}" | head -n1 | cut -c1-100)"
-          npx cf deploy ./public --tag "${GITHUB_SHA::7}" --message "$MSG"
+          npx cf deploy ./dist --tag "${GITHUB_SHA::7}" --message "$MSG"

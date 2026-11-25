@@ -1,0 +1,50 @@
+{%- set s = cms.settings -%}
+{%- set path = page.url | replace(".html", "") -%}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if title %}{{ title | e }} · {% endif %}{{ s.studio_name | e }}</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/site.js" defer></script>
+</head>
+<body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
+  <header class="site-header"{% if s.header_photo %} style="background-image:url('{{ s.header_photo | e }}')"{% endif %}>
+    <div class="wrap bar">
+      <a class="logo" href="/">{{ s.studio_name | e }}</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="/"{% if path == "/index" or path == "/" %} aria-current="page"{% endif %}>Home</a></li>
+          <li><a href="/about"{% if path == "/about" %} aria-current="page"{% endif %}>About</a></li>
+          <li>
+            <details>
+              <summary{% if path.startsWith("/portfolio/") %} class="current"{% endif %}>Portfolio</summary>
+              <ul class="dropdown">
+                {%- for p in cms.projects %}
+                <li><a href="/portfolio/{{ p.slug }}"{% if path == "/portfolio/" + p.slug %} aria-current="page"{% endif %}>{{ p.title | e }}</a></li>
+                {%- endfor %}
+              </ul>
+            </details>
+          </li>
+          <li><a href="/contact"{% if path == "/contact" %} aria-current="page"{% endif %}>Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="{{ mainClass or 'wrap' }}">
+{{ content | safe }}
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>&copy; {{ "" | year }} {{ s.studio_name | e }}</span>
+      <span>{{ s.footer_note | e }}</span>
+    </div>
+  </footer>
+</body>
+</html>

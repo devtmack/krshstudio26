@@ -1,0 +1,16 @@
+---
+layout: layout.njk
+permalink: /contact.html
+title: Contact
+---
+<div class="read">
+  <h1>Contact</h1>
+  <p class="lede">{{ cms.contact.intro | e }}</p>
+
+  <form onsubmit="return false">
+    <label>Name <input type="text" name="name" placeholder="Your name"></label>
+    <label>Email (required) <input required type="email" name="email" placeholder="you@example.com"></label>
+    <label>Message <textarea name="message" rows="6" placeholder="Your message"></textarea></label>
+    <button type="submit" disabled title="Form isn't connected yet">Send</button>
+  </form>
+</div>

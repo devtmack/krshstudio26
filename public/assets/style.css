@@ -361,3 +361,12 @@ button[type="submit"]:disabled { cursor: not-allowed; opacity: .55; }
 
 /* Keyboard focus: green ring */
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+/* ---------- Real media (replaces the placeholders once uploaded) ---------- */
+.tile-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.headshot { width: 170px; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; }
+@media (max-width: 560px) { .headshot { width: 150px; } }
+.deliverable img, .deliverable video { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+.deliverable iframe.pdf { width: 100%; height: 640px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-raised); }
+.deliverable audio { width: 100%; }
+.caption { color: var(--ink-muted); font-size: 15px; margin-top: 10px; }
