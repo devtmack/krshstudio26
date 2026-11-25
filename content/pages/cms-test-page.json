@@ -1,0 +1,34 @@
+{
+  "title": "CMS Test Page",
+  "show_in_menu": true,
+  "order": 1,
+  "sections": [
+    {
+      "type": "image",
+      "image": "/uploads/cms-test-orange.png",
+      "caption": "<p></p>"
+    },
+    {
+      "type": "gallery",
+      "images": [
+        "/uploads/cms-test-plum.png",
+        "/uploads/cms-test-teal.png"
+      ],
+      "caption": "<p></p>"
+    },
+    {
+      "type": "pdf",
+      "file": "/uploads/cms-test.pdf",
+      "download": false,
+      "caption": "<p></p>"
+    },
+    {
+      "type": "audio",
+      "caption": "<p></p>"
+    },
+    {
+      "type": "text",
+      "body": "<p>Hello from the editor. <strong>This part is bold.</strong></p>"
+    }
+  ]
+}
