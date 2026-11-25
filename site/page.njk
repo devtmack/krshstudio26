@@ -1,0 +1,13 @@
+---
+layout: layout.njk
+pagination:
+  data: cms.pages
+  size: 1
+  alias: x
+permalink: "/{{ x.slug }}.html"
+eleventyComputed:
+  title: "{{ x.title | safe }}"
+  headerPhoto: "{{ x.header_photo }}"
+---
+{%- from "blocks.njk" import sections -%}
+{{ sections(x.sections, cms) }}

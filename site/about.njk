@@ -2,75 +2,8 @@
 layout: layout.njk
 permalink: /about.html
 title: About
-swatches:
-  - ["#1F3A5F", "Navy", "Buttons, links and subheadings"]
-  - ["#14233B", "Deep navy", "Headings, header and footer"]
-  - ["#4F5D70", "Blue-gray", "Captions and secondary text"]
-  - ["#C9D2DD", "Light blue-gray", "Borders and dividers"]
-  - ["#F5F7FA", "Off-white", "Page background"]
-  - ["#2F7D4F", "Green", "Highlights and accents"]
+eleventyComputed:
+  headerPhoto: "{{ cms.about.header_photo }}"
 ---
-{%- set a = cms.about -%}
-<div class="read">
-  <h1>About</h1>
-  {{ a.intro | rich("[Studio intro]") | safe }}
-
-  <section>
-    <h2>The Team</h2>
-    {%- for m in a.team %}
-    <div class="bio">
-      {%- if m.photo %}
-      <img class="headshot" src="{{ m.photo | e }}" alt="{{ m.name | e }}">
-      {%- else %}
-      <div class="ph ph-square">[Headshot]</div>
-      {%- endif %}
-      <div>
-        <h3>{{ (m.name or "[Name]") | e }}</h3>
-        {{ m.bio | rich("[Bio]") | safe }}
-        {%- if m.linkedin or m.portfolio %}
-        <div class="links">
-          {%- if m.linkedin %}<a class="btn" href="{{ m.linkedin | link | e }}">LinkedIn</a>{% endif %}
-          {%- if m.portfolio %}<a class="btn" href="{{ m.portfolio | link | e }}">Portfolio</a>{% endif %}
-        </div>
-        {%- endif %}
-        {%- if m.email %}
-        <p style="margin-top:12px">Email: <a href="mailto:{{ m.email | e }}">{{ m.email | e }}</a></p>
-        {%- else %}
-        <p style="margin-top:12px">Email: <span class="ph-text" style="border:0;padding:0">[email]</span></p>
-        {%- endif %}
-      </div>
-    </div>
-    {%- endfor %}
-  </section>
-
-  <section>
-    <h2>Website Flow Chart</h2>
-    <div class="flow" role="img" aria-label="Site map: Home links to About, Portfolio and Contact. Portfolio contains {{ cms.projects.length }} project pages.">
-      <div class="node"><b>Home</b></div>
-      <div class="vline"></div>
-      <div class="row">
-        <div class="branch"><div class="node">About</div></div>
-        <div class="branch">
-          <div class="node">Portfolio</div>
-          <div class="vline"></div>
-          <div class="sub">
-            {%- for p in cms.projects %}
-            <div class="node">{{ p.title | e }}</div>
-            {%- endfor %}
-          </div>
-        </div>
-        <div class="branch"><div class="node">Contact</div></div>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <h2>Color Scheme</h2>
-    <div class="swatches">
-      {%- for sw in swatches %}
-      <div class="swatch"><div class="chip" style="background:{{ sw[0] }}"></div><div><b>{{ sw[1] }}</b>{{ sw[0] }}<br>{{ sw[2] }}</div></div>
-      {%- endfor %}
-    </div>
-    <div style="margin-top:20px">{{ a.color_rationale | rich("[Why these colors]") | safe }}</div>
-  </section>
-</div>
+{%- from "blocks.njk" import sections -%}
+{{ sections(cms.about.sections, cms) }}

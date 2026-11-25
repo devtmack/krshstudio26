@@ -1,4 +1,26 @@
 {
-  "heading": "KRSH Studio",
-  "welcome": "<p>[Welcome line: 1–2 sentences on who the studio is, where it’s based, and the dates of the work shown below. End with “Click a project below to see the work.”]</p>"
+  "header_photo": "",
+  "sections": [
+    {
+      "type": "heading",
+      "text": "KRSH Studio",
+      "size": "Page title",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Welcome line: 1–2 sentences on who the studio is, where it’s based, and the dates of the work shown below. End with “Click a project below to see the work.”]</p>",
+      "style": "Large intro",
+      "align": "Left"
+    },
+    {
+      "type": "divider",
+      "style": "Short line"
+    },
+    {
+      "type": "project_grid",
+      "note": ""
+    }
+  ]
 }

@@ -1,30 +1,119 @@
 {
-  "intro": "<p>[Studio intro: when the studio was formed (SMAD 252: Copywriting in Advertising, James Madison University, semester and year), the range of work in the portfolio (print, radio, TV, social media), the kinds of clients (local Harrisonburg businesses and national brands), and a line inviting visitors to meet the team below.]</p>",
-  "team": [
+  "header_photo": "",
+  "sections": [
     {
-      "name": "",
-      "photo": "",
-      "bio": "<p>[Bio, 3–5 sentences: year and major/concentration, minors, campus involvement, internships or jobs, honors]</p>",
-      "email": "",
-      "linkedin": "",
-      "portfolio": ""
+      "type": "heading",
+      "text": "About",
+      "size": "Page title",
+      "align": "Left",
+      "new_section": false
     },
     {
-      "name": "",
-      "photo": "",
-      "bio": "<p>[Bio]</p>",
-      "email": "",
-      "linkedin": "",
-      "portfolio": ""
+      "type": "text",
+      "body": "<p>[Studio intro: when the studio was formed (SMAD 252: Copywriting in Advertising, James Madison University, semester and year), the range of work in the portfolio (print, radio, TV, social media), the kinds of clients (local Harrisonburg businesses and national brands), and a line inviting visitors to meet the team below.]</p>",
+      "style": "Normal",
+      "align": "Left"
     },
     {
-      "name": "",
-      "photo": "",
-      "bio": "<p>[Bio]</p>",
-      "email": "",
-      "linkedin": "",
-      "portfolio": ""
+      "type": "heading",
+      "text": "The Team",
+      "size": "Section heading",
+      "align": "Left",
+      "new_section": true
+    },
+    {
+      "type": "team",
+      "members": [
+        {
+          "name": "",
+          "role": "",
+          "photo": "",
+          "bio": "<p>[Bio, 3–5 sentences: year and major/concentration, minors, campus involvement, internships or jobs, honors]</p>",
+          "email": "",
+          "linkedin": "",
+          "portfolio": "",
+          "instagram": ""
+        },
+        {
+          "name": "",
+          "role": "",
+          "photo": "",
+          "bio": "<p>[Bio]</p>",
+          "email": "",
+          "linkedin": "",
+          "portfolio": "",
+          "instagram": ""
+        },
+        {
+          "name": "",
+          "role": "",
+          "photo": "",
+          "bio": "<p>[Bio]</p>",
+          "email": "",
+          "linkedin": "",
+          "portfolio": "",
+          "instagram": ""
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "text": "Website Flow Chart",
+      "size": "Section heading",
+      "align": "Left",
+      "new_section": true
+    },
+    {
+      "type": "flow_chart",
+      "note": ""
+    },
+    {
+      "type": "heading",
+      "text": "Color Scheme",
+      "size": "Section heading",
+      "align": "Left",
+      "new_section": true
+    },
+    {
+      "type": "color_swatches",
+      "swatches": [
+        {
+          "name": "Navy",
+          "hex": "#1F3A5F",
+          "use": "Buttons, links and subheadings"
+        },
+        {
+          "name": "Deep navy",
+          "hex": "#14233B",
+          "use": "Headings, header and footer"
+        },
+        {
+          "name": "Blue-gray",
+          "hex": "#4F5D70",
+          "use": "Captions and secondary text"
+        },
+        {
+          "name": "Light blue-gray",
+          "hex": "#C9D2DD",
+          "use": "Borders and dividers"
+        },
+        {
+          "name": "Off-white",
+          "hex": "#F5F7FA",
+          "use": "Page background"
+        },
+        {
+          "name": "Green",
+          "hex": "#2F7D4F",
+          "use": "Highlights and accents"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "body": "<p>[Why these colors, in your own words. For example: navy and its color psychology (trust, a professional feel), how the blue-grays keep the pages calm, and how green adds contrast to highlight the most important things.]</p>",
+      "style": "Normal",
+      "align": "Left"
     }
-  ],
-  "color_rationale": "<p>[Why these colors, in your own words. For example: navy and its color psychology (trust, a professional feel), how the blue-grays keep the pages calm, and how green adds contrast to highlight the most important things.]</p>"
+  ]
 }

@@ -3,43 +3,123 @@
   "order": 3,
   "client": "",
   "tile_image": "",
-  "assignment": "<p>[What the assignment was: writing 10 headlines and 10 slogans for a client, then choosing the strongest 3 of each with a rationale.]</p>",
-  "audience": "<p>[Target audience chosen: who and why]</p>",
-  "work": [
+  "header_photo": "",
+  "sections": [
     {
-      "label": "Company background",
-      "type": "Text",
-      "text": "<p>[Company background]</p>",
-      "file": ""
+      "type": "heading",
+      "text": "The Assignment",
+      "size": "Section heading",
+      "align": "Left",
+      "new_section": true
     },
     {
-      "label": "Target audience and SMART objective",
-      "type": "Text",
-      "text": "<p>[Target audience and SMART objective]</p>",
-      "file": ""
+      "type": "text",
+      "body": "<p>[What the assignment was: writing 10 headlines and 10 slogans for a client, then choosing the strongest 3 of each with a rationale.]</p>",
+      "style": "Normal",
+      "align": "Left"
     },
     {
-      "label": "10 headlines (top 3 highlighted)",
-      "type": "Text",
-      "text": "<p>[10 headlines (top 3 highlighted)]</p>",
-      "file": ""
+      "type": "text",
+      "body": "<p>[Target audience chosen: who and why]</p>",
+      "style": "Normal",
+      "align": "Left"
     },
     {
-      "label": "10 slogans (top 3 highlighted)",
-      "type": "Text",
-      "text": "<p>[10 slogans (top 3 highlighted)]</p>",
-      "file": ""
+      "type": "heading",
+      "text": "The Work",
+      "size": "Section heading",
+      "align": "Left",
+      "new_section": true
+    },
+    {
+      "type": "heading",
+      "text": "Company background",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Company background]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Target audience and SMART objective",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Target audience and SMART objective]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "10 headlines (top 3 highlighted)",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[10 headlines (top 3 highlighted)]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "10 slogans (top 3 highlighted)",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[10 slogans (top 3 highlighted)]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Rationale",
+      "size": "Section heading",
+      "align": "Left",
+      "new_section": true
+    },
+    {
+      "type": "heading",
+      "text": "Why the top 3 headlines work",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Why the top 3 headlines work]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Why the top 3 slogans work",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Why the top 3 slogans work]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "references",
+      "heading": "References",
+      "body": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
     }
-  ],
-  "rationale": [
-    {
-      "heading": "Why the top 3 headlines work",
-      "body": "<p>[Why the top 3 headlines work]</p>"
-    },
-    {
-      "heading": "Why the top 3 slogans work",
-      "body": "<p>[Why the top 3 slogans work]</p>"
-    }
-  ],
-  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+  ]
 }

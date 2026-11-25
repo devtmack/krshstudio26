@@ -3,59 +3,179 @@
   "order": 2,
   "client": "",
   "tile_image": "",
-  "assignment": "<p>[What the assignment was: analyzing a real print ad and writing a full creative brief for it.]</p>",
-  "audience": "<p>[Target audience chosen: who and why]</p>",
-  "work": [
+  "header_photo": "",
+  "sections": [
     {
-      "label": "The original ad being analyzed",
-      "type": "Image",
-      "text": "",
-      "file": ""
+      "type": "heading",
+      "text": "The Assignment",
+      "size": "Section heading",
+      "align": "Left",
+      "new_section": true
     },
     {
-      "label": "Creative brief",
-      "type": "PDF",
-      "text": "",
-      "file": ""
+      "type": "text",
+      "body": "<p>[What the assignment was: analyzing a real print ad and writing a full creative brief for it.]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "text",
+      "body": "<p>[Target audience chosen: who and why]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "The Work",
+      "size": "Section heading",
+      "align": "Left",
+      "new_section": true
+    },
+    {
+      "type": "image",
+      "title": "The original ad being analyzed",
+      "image": "",
+      "alt": "",
+      "caption": "",
+      "width": "Column",
+      "link": ""
+    },
+    {
+      "type": "pdf",
+      "title": "Creative brief",
+      "file": "",
+      "height": "Tall",
+      "download": true,
+      "caption": ""
+    },
+    {
+      "type": "heading",
+      "text": "Rationale",
+      "size": "Section heading",
+      "align": "Left",
+      "new_section": true
+    },
+    {
+      "type": "heading",
+      "text": "Company background",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Company background]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Objective",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Objective]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Audience (demographic, geographic, psychographic, behavioristic, media use)",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Audience (demographic, geographic, psychographic, behavioristic, media use)]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Competition",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Competition]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Current mindset and desired mindset",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Current mindset and desired mindset]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Big idea",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Big idea]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Supporting evidence",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Supporting evidence]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Tone of voice",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Tone of voice]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Mandatories",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Mandatories]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "references",
+      "heading": "References",
+      "body": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
     }
-  ],
-  "rationale": [
-    {
-      "heading": "Company background",
-      "body": "<p>[Company background]</p>"
-    },
-    {
-      "heading": "Objective",
-      "body": "<p>[Objective]</p>"
-    },
-    {
-      "heading": "Audience (demographic, geographic, psychographic, behavioristic, media use)",
-      "body": "<p>[Audience (demographic, geographic, psychographic, behavioristic, media use)]</p>"
-    },
-    {
-      "heading": "Competition",
-      "body": "<p>[Competition]</p>"
-    },
-    {
-      "heading": "Current mindset and desired mindset",
-      "body": "<p>[Current mindset and desired mindset]</p>"
-    },
-    {
-      "heading": "Big idea",
-      "body": "<p>[Big idea]</p>"
-    },
-    {
-      "heading": "Supporting evidence",
-      "body": "<p>[Supporting evidence]</p>"
-    },
-    {
-      "heading": "Tone of voice",
-      "body": "<p>[Tone of voice]</p>"
-    },
-    {
-      "heading": "Mandatories",
-      "body": "<p>[Mandatories]</p>"
-    }
-  ],
-  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+  ]
 }

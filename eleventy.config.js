@@ -24,6 +24,14 @@ export default function (eleventyConfig) {
   );
   // Let editors type "linkedin.com/in/name" without https://
   eleventyConfig.addFilter("link", (url = "") => (/^(https?:|mailto:|\/)/i.test(url) ? url : "https://" + url));
+  // YouTube / Vimeo page links -> embeddable player links
+  eleventyConfig.addFilter("videoEmbed", (url = "") => {
+    const yt = url.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/);
+    if (yt) return `https://www.youtube-nocookie.com/embed/${yt[1]}`;
+    const vm = url.match(/vimeo\.com\/(?:video\/)?(\d+)/);
+    if (vm) return `https://player.vimeo.com/video/${vm[1]}`;
+    return "";
+  });
   eleventyConfig.addFilter("year", () => new Date().getFullYear());
 
   return {

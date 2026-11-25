@@ -1,3 +1,22 @@
 {
-  "intro": "Interested in working with KRSH Studio? Send a message below."
+  "header_photo": "",
+  "sections": [
+    {
+      "type": "heading",
+      "text": "Contact",
+      "size": "Page title",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>Interested in working with KRSH Studio? Send a message below.</p>",
+      "style": "Large intro",
+      "align": "Left"
+    },
+    {
+      "type": "contact_form",
+      "button_label": "Send"
+    }
+  ]
 }

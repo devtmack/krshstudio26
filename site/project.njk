@@ -6,67 +6,24 @@ pagination:
   alias: p
 permalink: "/portfolio/{{ p.slug }}.html"
 eleventyComputed:
-  title: "{{ p.title }}"
+  title: "{{ p.title | safe }}"
+  headerPhoto: "{{ p.header_photo }}"
 ---
+{%- from "blocks.njk" import sections -%}
 {%- set i = pagination.pageNumber -%}
 {%- set all = cms.projects -%}
 {%- set prev = all[i - 1] if i > 0 else null -%}
 {%- set next = all[i + 1] if i + 1 < all.length else null -%}
-<div class="read">
-  <p class="eyebrow">Project {{ i + 1 }} of {{ all.length }}</p>
-  <h1>{{ p.title | e }}</h1>
-  <p class="client">{{ (p.client or "[Client name]") | e }}</p>
-
-  <section>
-    <h2>The Assignment</h2>
-    {{ p.assignment | rich("[What the assignment was]") | safe }}
-    {{ p.audience | rich("[Target audience chosen: who and why]") | safe }}
-  </section>
-
-  <section>
-    <h2>The Work</h2>
-    {%- for w in p.work %}
-    <div class="deliverable">
-      {%- if w.label %}<div class="label">{{ w.label | e }}</div>{% endif %}
-      {%- if w.type == "Image" %}
-        {%- if w.file %}<img src="{{ w.file | e }}" alt="{{ w.label | e }}">
-        {%- else %}<div class="ph ph-wide">[Image: {{ w.label | e }}]</div>{% endif %}
-      {%- elif w.type == "PDF" %}
-        {%- if w.file %}<iframe class="pdf" src="{{ w.file | e }}" title="{{ w.label | e }}"></iframe>
-        <div class="download"><a class="btn" href="{{ w.file | e }}" download>Download PDF</a></div>
-        {%- else %}<div class="ph ph-pdf">[PDF: {{ w.label | e }}]</div>{% endif %}
-      {%- elif w.type == "Audio" %}
-        {%- if w.file %}<audio controls preload="metadata" src="{{ w.file | e }}"></audio>
-        {%- else %}<div class="ph ph-audio">[Audio file: {{ w.label | e }}]</div>{% endif %}
-      {%- elif w.type == "Video" %}
-        {%- if w.file %}<video controls preload="metadata" src="{{ w.file | e }}"></video>
-        {%- else %}<div class="ph ph-wide">[Video file: {{ w.label | e }}]</div>{% endif %}
-      {%- else %}
-        {{ w.text | rich("[" + w.label + "]") | safe }}
-      {%- endif %}
-      {%- if w.type != "Text" and not (w.text | isTodo) %}
-      <div class="caption">{{ w.text | safe }}</div>
-      {%- endif %}
-    </div>
-    {%- endfor %}
-  </section>
-
-  {%- if p.rationale and p.rationale.length %}
-  <section>
-    <h2>Rationale</h2>
-    {%- for r in p.rationale %}
-    <h3>{{ r.heading | e }}</h3>
-    {{ r.body | rich("[" + r.heading + "]") | safe }}
-    {%- endfor %}
-  </section>
-  {%- endif %}
-
-  <section class="refs">
-    <h2>References</h2>
-    {{ p.references | rich("[APA references]") | safe }}
-  </section>
-
-  <nav class="pager" aria-label="Project navigation">
+<div class="blocks">
+  <div class="blk blk-heading">
+    {%- if cms.theme.project_numbers != false %}<p class="eyebrow">Project {{ i + 1 }} of {{ all.length }}</p>{% endif %}
+    <h1>{{ p.title | e }}</h1>
+    <p class="client">{{ (p.client or "[Client name]") | e }}</p>
+  </div>
+</div>
+{{ sections(p.sections, cms) }}
+<div class="blocks">
+  <nav class="blk pager" aria-label="Project navigation">
     {%- if prev %}<a class="btn" href="/portfolio/{{ prev.slug }}">&larr; {{ prev.title | e }}</a>
     {%- else %}<a class="btn" href="/">&larr; All projects</a>{% endif %}
     {%- if next %}<a class="btn" href="/portfolio/{{ next.slug }}">{{ next.title | e }} &rarr;</a>

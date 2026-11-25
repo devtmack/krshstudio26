@@ -1,0 +1,220 @@
+{#- Renders the "Page sections" that editors build in Pages CMS.
+    Each section is an object with `type` (the block kind) and that block's fields.
+    Empty or [bracketed] fields render as gray placeholders so editors can see what's left. -#}
+
+{%- macro media_title(b) -%}
+{%- if b.title %}<div class="label">{{ b.title | e }}</div>{% endif -%}
+{%- endmacro -%}
+
+{%- macro caption(text) -%}
+{%- if text and not (text | isTodo) %}<div class="caption">{{ text | safe }}</div>{% endif -%}
+{%- endmacro -%}
+
+{%- macro block(b, cms) -%}
+{%- set w = "w-" + (b.width or "Column") | lower | replace(" ", "-") -%}
+{%- set al = " align-center" if b.align == "Center" else (" align-right" if b.align == "Right" else "") -%}
+
+{%- if b.type == "heading" -%}
+  {%- set tag = "h1" if b.size == "Page title" else ("h3" if b.size == "Small heading" else "h2") -%}
+  <div class="blk blk-heading{{ al }}{% if b.new_section %} new-section{% endif %}">
+    {%- if b.eyebrow %}<p class="eyebrow">{{ b.eyebrow | e }}</p>{% endif %}
+    <{{ tag }}>{{ (b.text or "[Heading]") | e }}</{{ tag }}>
+  </div>
+
+{%- elif b.type == "text" -%}
+  <div class="blk blk-text{{ al }}{% if b.style == "Large intro" %} lede{% elif b.style == "Small print" %} small{% endif %}">
+    {{ b.body | rich("[Text]") | safe }}
+  </div>
+
+{%- elif b.type == "image" -%}
+  <figure class="blk blk-image {{ w }}">
+    {{ media_title(b) }}
+    {%- if b.image -%}
+      {%- if b.link %}<a href="{{ b.link | link | e }}">{% endif -%}
+      <img src="{{ b.image | e }}" alt="{{ (b.alt or b.title or '') | e }}" loading="lazy">
+      {%- if b.link %}</a>{% endif -%}
+    {%- else %}<div class="ph ph-wide">[Image: {{ (b.title or "upload a picture") | e }}]</div>{% endif %}
+    {{ caption(b.caption) }}
+  </figure>
+
+{%- elif b.type == "gallery" -%}
+  <div class="blk blk-gallery {{ w }}">
+    {{ media_title(b) }}
+    <div class="gallery" style="--gcols:{{ b.columns or 3 }}">
+      {%- for img in b.images %}
+      <a href="{{ img | e }}" target="_blank" rel="noopener"><img src="{{ img | e }}" alt="" loading="lazy"></a>
+      {%- else %}
+      <div class="ph ph-img">[Gallery: upload pictures]</div><div class="ph ph-img">[Picture]</div><div class="ph ph-img">[Picture]</div>
+      {%- endfor %}
+    </div>
+    {{ caption(b.caption) }}
+  </div>
+
+{%- elif b.type == "image_text" -%}
+  <div class="blk blk-image-text w-wide{% if b.image_side == "Right" %} img-right{% endif %}">
+    {%- if b.image %}<img src="{{ b.image | e }}" alt="" loading="lazy">{% else %}<div class="ph ph-img">[Picture]</div>{% endif %}
+    <div>{{ b.body | rich("[Text next to the picture]") | safe }}</div>
+  </div>
+
+{%- elif b.type == "columns" -%}
+  <div class="blk blk-columns w-wide">
+    <div>{{ b.left | rich("[Left column]") | safe }}</div>
+    <div>{{ b.right | rich("[Right column]") | safe }}</div>
+  </div>
+
+{%- elif b.type == "pdf" -%}
+  <div class="blk blk-pdf {{ w }}">
+    {{ media_title(b) }}
+    {%- if b.file %}
+    <iframe class="pdf{% if b.height == "Short" %} short{% endif %}" src="{{ b.file | e }}" title="{{ (b.title or 'PDF') | e }}"></iframe>
+    {%- if b.download != false %}<div class="download"><a class="btn" href="{{ b.file | e }}" download>Download PDF</a></div>{% endif %}
+    {%- else %}<div class="ph ph-pdf">[PDF: {{ (b.title or "upload a PDF") | e }}]</div>{% endif %}
+    {{ caption(b.caption) }}
+  </div>
+
+{%- elif b.type == "audio" -%}
+  <div class="blk blk-audio">
+    {{ media_title(b) }}
+    {%- if b.file %}<audio controls preload="metadata" src="{{ b.file | e }}"></audio>
+    {%- else %}<div class="ph ph-audio">[Audio: {{ (b.title or "upload an MP3") | e }}]</div>{% endif %}
+    {{ caption(b.caption) }}
+  </div>
+
+{%- elif b.type == "video" -%}
+  <div class="blk blk-video {{ w }}">
+    {{ media_title(b) }}
+    {%- if b.link and (b.link | videoEmbed) %}
+    <div class="ratio"><iframe src="{{ b.link | videoEmbed | e }}" title="{{ (b.title or 'Video') | e }}" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+    {%- elif b.file %}<video controls preload="metadata" src="{{ b.file | e }}"></video>
+    {%- else %}<div class="ph ph-wide">[Video: {{ (b.title or "upload an MP4 or paste a YouTube link") | e }}]</div>{% endif %}
+    {{ caption(b.caption) }}
+  </div>
+
+{%- elif b.type == "quote" -%}
+  <blockquote class="blk blk-quote{{ al }}">
+    <p>{{ (b.quote or "[Quote]") | e }}</p>
+    {%- if b.by %}<cite>{{ b.by | e }}</cite>{% endif %}
+  </blockquote>
+
+{%- elif b.type == "callout" -%}
+  <div class="blk blk-callout tone-{{ (b.color or 'Light') | lower | replace(' ', '-') }}{{ al }}">
+    {{ b.body | rich("[Highlighted text]") | safe }}
+  </div>
+
+{%- elif b.type == "button" -%}
+  <div class="blk blk-button{{ al }}">
+    <a class="btn{% if b.style == "Solid" %} btn-solid{% endif %}" href="{{ (b.link or '#') | link | e }}">{{ (b.label or "Button") | e }}</a>
+  </div>
+
+{%- elif b.type == "divider" -%}
+  <div class="blk blk-divider style-{{ (b.style or 'Line') | lower | replace(' ', '-') }}" role="separator"><span></span></div>
+
+{%- elif b.type == "embed" -%}
+  <div class="blk blk-embed {{ w }}">
+    {{ media_title(b) }}
+    {%- if b.code %}<div class="embed">{{ b.code | safe }}</div>
+    {%- else %}<div class="ph ph-wide">[Embed: paste code from Canva, Spotify, Google Slides ...]</div>{% endif %}
+  </div>
+
+{%- elif b.type == "references" -%}
+  <div class="blk blk-references refs new-section">
+    <h2>{{ (b.heading or "References") | e }}</h2>
+    {{ b.body | rich("[APA references, one per paragraph]") | safe }}
+  </div>
+
+{%- elif b.type == "team" -%}
+  <div class="blk blk-team">
+    {%- for m in b.members %}
+    <div class="bio">
+      {%- if m.photo %}<img class="headshot" src="{{ m.photo | e }}" alt="{{ m.name | e }}">
+      {%- else %}<div class="ph ph-square">[Headshot]</div>{% endif %}
+      <div>
+        <h3>{{ (m.name or "[Name]") | e }}</h3>
+        {%- if m.role %}<p class="role">{{ m.role | e }}</p>{% endif %}
+        {{ m.bio | rich("[Bio]") | safe }}
+        {%- if m.linkedin or m.portfolio or m.instagram %}
+        <div class="links">
+          {%- if m.linkedin %}<a class="btn" href="{{ m.linkedin | link | e }}">LinkedIn</a>{% endif %}
+          {%- if m.portfolio %}<a class="btn" href="{{ m.portfolio | link | e }}">Portfolio</a>{% endif %}
+          {%- if m.instagram %}<a class="btn" href="{{ m.instagram | link | e }}">Instagram</a>{% endif %}
+        </div>
+        {%- endif %}
+        {%- if m.email %}<p class="email">Email: <a href="mailto:{{ m.email | e }}">{{ m.email | e }}</a></p>
+        {%- else %}<p class="email">Email: <span class="ph-inline">[email]</span></p>{% endif %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+
+{%- elif b.type == "project_grid" -%}
+  <div class="blk blk-grid w-wide">
+    <div class="grid grid-projects" aria-label="Projects">
+      {%- for p in cms.projects %}
+      <a class="tile" href="/portfolio/{{ p.slug }}">
+        {%- if p.tile_image %}<img class="tile-img" src="{{ p.tile_image | e }}" alt="" loading="lazy">
+        {%- else %}<div class="ph ph-img">[Client logo or ad]</div>{% endif %}
+        <div class="tile-body">
+          <strong>{{ p.title | e }}</strong>
+          <span>{{ (p.client or "[Client name]") | e }}</span>
+        </div>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+
+{%- elif b.type == "flow_chart" -%}
+  {%- set menuPages = cms.pages | selectattr("show_in_menu") -%}
+  <div class="blk blk-flow">
+    <div class="flow" role="img" aria-label="Site map: Home links to About, Portfolio{% for x in menuPages %}, {{ x.menu_label or x.title }}{% endfor %} and Contact. Portfolio contains {{ cms.projects.length }} project pages.">
+      <div class="node"><b>Home</b></div>
+      <div class="vline"></div>
+      <div class="row">
+        <div class="branch"><div class="node">About</div></div>
+        <div class="branch">
+          <div class="node">Portfolio</div>
+          <div class="vline"></div>
+          <div class="sub">
+            {%- for p in cms.projects %}<div class="node">{{ p.title | e }}</div>{% endfor %}
+          </div>
+        </div>
+        {%- for x in menuPages %}<div class="branch"><div class="node">{{ (x.menu_label or x.title) | e }}</div></div>{% endfor %}
+        <div class="branch"><div class="node">Contact</div></div>
+      </div>
+    </div>
+  </div>
+
+{%- elif b.type == "color_swatches" -%}
+  {%- set sw = cms.theme.swatches -%}
+  {%- set list = b.swatches if (b.swatches and b.swatches.length) else [
+      {"name": "Main color", "hex": sw.main, "use": "Buttons, links and subheadings"},
+      {"name": "Dark color", "hex": sw.dark, "use": "Headings, header and footer"},
+      {"name": "Highlight color", "hex": sw.accent, "use": "Highlights and accents"},
+      {"name": "Background", "hex": sw.bg, "use": "Page background"},
+      {"name": "Text", "hex": sw.text, "use": "Body text"}] -%}
+  <div class="blk blk-swatches">
+    <div class="swatches">
+      {%- for s in list %}
+      <div class="swatch"><div class="chip" style="background:{{ s.hex | e }}"></div><div><b>{{ s.name | e }}</b>{{ s.hex | upper | e }}{% if s.use %}<br>{{ s.use | e }}{% endif %}</div></div>
+      {%- endfor %}
+    </div>
+  </div>
+
+{%- elif b.type == "contact_form" -%}
+  <div class="blk blk-form">
+    <form onsubmit="return false">
+      <label>Name <input type="text" name="name" placeholder="Your name"></label>
+      <label>Email (required) <input required type="email" name="email" placeholder="you@example.com"></label>
+      <label>Message <textarea name="message" rows="6" placeholder="Your message"></textarea></label>
+      <button type="submit" disabled title="Form isn't connected yet">{{ (b.button_label or "Send") | e }}</button>
+    </form>
+  </div>
+{%- endif -%}
+{%- endmacro -%}
+
+{%- macro sections(list, cms) -%}
+<div class="blocks">
+{%- for b in list %}
+{{ block(b, cms) }}
+{%- endfor %}
+</div>
+{%- endmacro -%}

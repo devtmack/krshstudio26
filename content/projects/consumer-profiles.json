@@ -3,34 +3,81 @@
   "order": 1,
   "client": "",
   "tile_image": "",
-  "assignment": "<p>[What the assignment was: building detailed consumer personas for local businesses, in a long narrative format and a short condensed format.]</p>",
-  "audience": "<p>[Target audience chosen: who and why]</p>",
-  "work": [
+  "header_photo": "",
+  "sections": [
     {
-      "label": "Client background",
-      "type": "Text",
-      "text": "<p>[Client background: 1 short paragraph about the business]</p>",
-      "file": ""
+      "type": "heading",
+      "text": "The Assignment",
+      "size": "Section heading",
+      "align": "Left",
+      "new_section": true
     },
     {
-      "label": "Long consumer profile",
-      "type": "Text",
-      "text": "<p>[Long consumer profile: the full narrative persona]</p>",
-      "file": ""
+      "type": "text",
+      "body": "<p>[What the assignment was: building detailed consumer personas for local businesses, in a long narrative format and a short condensed format.]</p>",
+      "style": "Normal",
+      "align": "Left"
     },
     {
-      "label": "Short consumer profile",
-      "type": "PDF",
-      "text": "",
-      "file": ""
+      "type": "text",
+      "body": "<p>[Target audience chosen: who and why]</p>",
+      "style": "Normal",
+      "align": "Left"
     },
     {
-      "label": "Persona photo (optional)",
-      "type": "Image",
-      "text": "",
-      "file": ""
+      "type": "heading",
+      "text": "The Work",
+      "size": "Section heading",
+      "align": "Left",
+      "new_section": true
+    },
+    {
+      "type": "heading",
+      "text": "Client background",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Client background: 1 short paragraph about the business]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "heading",
+      "text": "Long consumer profile",
+      "size": "Small heading",
+      "align": "Left",
+      "new_section": false
+    },
+    {
+      "type": "text",
+      "body": "<p>[Long consumer profile: the full narrative persona]</p>",
+      "style": "Normal",
+      "align": "Left"
+    },
+    {
+      "type": "pdf",
+      "title": "Short consumer profile",
+      "file": "",
+      "height": "Tall",
+      "download": true,
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "title": "Persona photo (optional)",
+      "image": "",
+      "alt": "",
+      "caption": "",
+      "width": "Column",
+      "link": ""
+    },
+    {
+      "type": "references",
+      "heading": "References",
+      "body": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
     }
-  ],
-  "rationale": [],
-  "references": "<p>[APA references for every source cited on this page. One reference per paragraph.]</p>"
+  ]
 }

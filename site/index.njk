@@ -2,26 +2,8 @@
 layout: layout.njk
 permalink: /index.html
 bodyClass: home
+eleventyComputed:
+  headerPhoto: "{{ cms.home.header_photo }}"
 ---
-<div class="read">
-  <h1>{{ cms.home.heading | e }}</h1>
-  <div class="lede">{{ cms.home.welcome | rich("[Welcome line]") | safe }}</div>
-</div>
-
-<hr class="divider">
-
-<div class="grid grid-3" aria-label="Projects">
-  {%- for p in cms.projects %}
-  <a class="tile" href="/portfolio/{{ p.slug }}">
-    {%- if p.tile_image %}
-    <img class="tile-img" src="{{ p.tile_image | e }}" alt="">
-    {%- else %}
-    <div class="ph ph-img">[Client logo or ad]</div>
-    {%- endif %}
-    <div class="tile-body">
-      <strong>{{ p.title | e }}</strong>
-      <span>{{ (p.client or "[Client name]") | e }}</span>
-    </div>
-  </a>
-  {%- endfor %}
-</div>
+{%- from "blocks.njk" import sections -%}
+{{ sections(cms.home.sections, cms) }}

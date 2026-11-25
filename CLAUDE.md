@@ -45,25 +45,34 @@ If deploys fail with an auth error, the token expired or was revoked. Make a new
 ## Project layout
 
 ```
-content/                The site's words and file links, as JSON. Edited in Pages CMS.
-  settings.json         Studio name, footer text, header banner photo
-  home.json, about.json, contact.json
-  projects/*.json       One per assignment. Filename = URL (/portfolio/<filename>).
-                        `order` sets the position. Menu, home grid, About flow chart and
-                        prev/next links are all generated from this folder.
+content/                The site's words, file links and design choices, as JSON. Edited in Pages CMS.
+  settings.json         Studio name, footer text, description, favicon
+  theme.json            Design & theme: palette (or custom hex colors), font pairing, corners,
+                        buttons, logo, banner photo/height/shade, tile style, animations
+  home.json, about.json, contact.json   Each is `header_photo` + `sections` (block list)
+  projects/*.json       One per assignment: title, order, client, tile_image, header_photo, sections.
+                        Filename = URL (/portfolio/<filename>).
+  pages/*.json          Editor-made extra pages at /<filename>, optional menu link
 site/                   Eleventy templates (Nunjucks)
-  _data/cms.js          Loads content/ as `cms.*`
+  _data/cms.js          Loads content/ as `cms.*`; holds the palettes and font pairings and turns
+                        theme.json into CSS variables + body classes
   _includes/layout.njk  Shared header, nav, footer
-  index.njk, about.njk, contact.njk, 404.njk, project.njk (one page per project)
+  _includes/blocks.njk  Renders every section block type (one `elif` per type)
+  index/about/contact/project/page/404.njk
 public/                 Copied as-is into the site
-  assets/style.css, assets/site.js (mobile menu only), assets/img/
+  assets/style.css      Base styles, block styles (.blk-*), theme option classes (.t-*)
+  assets/site.js        Mobile menu, dropdown, fade-in
   uploads/              Files uploaded through Pages CMS (served at /uploads/...)
-.pages.yml              Pages CMS editor forms
-eleventy.config.js      Build config and template filters (`rich`, `isTodo`, `link`)
+.pages.yml              Pages CMS editor: `components.sections` is the block library
+eleventy.config.js      Build config and filters (`rich`, `isTodo`, `link`, `videoEmbed`)
 EDITING.md              Plain-language guide for Ryan and her teammates
 cloudflare.config.ts    Worker name, custom domain, asset handling
 .github/workflows/      Build + deploy on push to main
 ```
+
+Adding a block type: add it to `components.sections.blocks` in `.pages.yml` AND an `elif` in
+`site/_includes/blocks.njk` (and a row in EDITING.md). Adding a palette or font pairing: add it to
+`site/_data/cms.js` AND the select `values` in `.pages.yml`. Names must match exactly.
 
 Local preview: `npm run preview` (Eleventy dev server, port 8788, live reload). Build: `npm run build` → `dist/`.
 
@@ -71,13 +80,14 @@ Design (modeled on the reference example's look, not its content):
 - Header banner photo on every page with the nav overlaid; taller on Home (`body.home`).
   `assets/img/header.svg` is a stand-in valley illustration. Ryan can set her own photo in Pages CMS > Site settings (or change
   the `url(...)` in `.site-header` in `style.css`).
-- Palette (also listed on the About page): navy and blue-gray with green highlights. Navy #1F3A5F
+- Default palette (editors can switch it in Design & theme): navy and blue-gray with green highlights. Navy #1F3A5F
   (buttons, links, subheadings), deep navy #14233B (headings, header, footer), blue-gray #4F5D70
   (captions), light blue-gray #C9D2DD (borders), off-white #F5F7FA (background), green #2F7D4F
   (highlights only). Rationale: navy for trust and a professional feel, green for contrast.
-  CSS variables in `:root` follow the design system's token names (`--brand`, `--accent`, ...).
+  CSS variables in `:root` follow the design system's token names (`--brand`, `--accent`, ...);
+  the theme overrides the five base colors and derives the rest with `color-mix`.
   The site is light-only on purpose (`color-scheme: light only`, no dark-mode overrides). Design system: https://claude.ai/artifact/RnvThu4LGD6vZfakzqDByH
-- Fonts (Ryan's pick): DM Serif Display for headings, logo and tile titles (weight 400 only, never bold);
+- Fonts (Ryan's pick, the default; editors can switch pairings in Design & theme): DM Serif Display for headings, logo and tile titles (weight 400 only, never bold);
   Karla for body text and small UI text (nav, buttons, eyebrows, form labels), from Google Fonts.
 - Content sits in a centered reading column (`.read`, 760px). The project grid uses the full width.
 

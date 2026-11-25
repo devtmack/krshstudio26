@@ -1,6 +1,6 @@
 # Pages CMS editor setup (https://pagescms.org). This file decides what the
 # editors see when they log in at https://app.pagescms.org.
-# Each "content" entry is one item in the editor's left-hand menu.
+# Block types here must match site/_includes/blocks.njk; theme options must match site/_data/cms.js.
 
 media:
   input: public/uploads
@@ -11,8 +11,383 @@ settings:
   commit:
     identity: user
 
+# ---------------------------------------------------------------------------
+# Reusable pieces
+# ---------------------------------------------------------------------------
+components:
+  header_photo:
+    label: Banner photo for this page (optional)
+    type: image
+    description: Leave empty to use the banner photo from Design & theme.
+
+  align:
+    label: Alignment
+    type: select
+    options:
+      values: [Left, Center, Right]
+
+  width:
+    label: Width
+    type: select
+    description: Column = same width as the text. Wide = wider than the text. Full width = edge to edge of the screen.
+    options:
+      values: [Column, Wide, Full width]
+
+  # The page builder. Every page is a list of these sections.
+  sections:
+    label: Page sections
+    type: block
+    blockKey: type
+    description: Build the page from sections. Click + to add one, drag to reorder, use the menu on a section to remove it. Anything still in [brackets] shows as a gray "to do" line on the site.
+    list:
+      collapsible:
+        collapsed: true
+    blocks:
+      - name: heading
+        label: Heading
+        fields:
+          - name: text
+            label: Heading text
+            type: string
+          - name: size
+            label: Size
+            type: select
+            options:
+              values: [Page title, Section heading, Small heading]
+          - name: eyebrow
+            label: Small label above (optional)
+            type: string
+            description: e.g. "Spring 2026" — shows in small capital letters above the heading.
+          - name: new_section
+            label: Start a new section (line above)
+            type: boolean
+          - name: align
+            component: align
+
+      - name: text
+        label: Text
+        fields:
+          - name: body
+            label: Text
+            type: rich-text
+            options: { format: html }
+          - name: style
+            label: Style
+            type: select
+            options:
+              values: [Normal, Large intro, Small print]
+          - name: align
+            component: align
+
+      - name: image
+        label: Picture
+        fields:
+          - name: title
+            label: Title above (optional)
+            type: string
+          - name: image
+            label: Picture
+            type: image
+          - name: alt
+            label: Describe the picture (for screen readers)
+            type: string
+          - name: caption
+            label: Caption (optional)
+            type: rich-text
+            options: { format: html }
+          - name: width
+            component: width
+          - name: link
+            label: Link when clicked (optional)
+            type: string
+
+      - name: gallery
+        label: Picture gallery
+        fields:
+          - name: title
+            label: Title above (optional)
+            type: string
+          - name: images
+            label: Pictures
+            type: image
+            options:
+              multiple: { max: 24 }
+          - name: columns
+            label: Pictures per row
+            type: select
+            options:
+              values: ["2", "3", "4"]
+          - name: caption
+            label: Caption (optional)
+            type: rich-text
+            options: { format: html }
+          - name: width
+            component: width
+
+      - name: image_text
+        label: Picture next to text
+        fields:
+          - name: image
+            label: Picture
+            type: image
+          - name: body
+            label: Text
+            type: rich-text
+            options: { format: html }
+          - name: image_side
+            label: Picture on the
+            type: select
+            options:
+              values: [Left, Right]
+
+      - name: columns
+        label: Two columns of text
+        fields:
+          - name: left
+            label: Left column
+            type: rich-text
+            options: { format: html }
+          - name: right
+            label: Right column
+            type: rich-text
+            options: { format: html }
+
+      - name: pdf
+        label: PDF
+        fields:
+          - name: title
+            label: Title above
+            type: string
+          - name: file
+            label: PDF file
+            type: file
+            options:
+              categories: [document]
+          - name: height
+            label: Viewer height
+            type: select
+            options:
+              values: [Tall, Short]
+          - name: download
+            label: Show a "Download PDF" button
+            type: boolean
+          - name: caption
+            label: Caption (optional)
+            type: rich-text
+            options: { format: html }
+          - name: width
+            component: width
+
+      - name: audio
+        label: Audio
+        fields:
+          - name: title
+            label: Title above
+            type: string
+          - name: file
+            label: Audio file (MP3)
+            type: file
+            options:
+              categories: [audio]
+          - name: caption
+            label: Caption (optional)
+            type: rich-text
+            options: { format: html }
+
+      - name: video
+        label: Video
+        fields:
+          - name: title
+            label: Title above
+            type: string
+          - name: link
+            label: YouTube or Vimeo link
+            type: string
+            description: Paste the normal link from the address bar. Or leave empty and upload a file below.
+          - name: file
+            label: Or upload a video file (MP4)
+            type: file
+            options:
+              categories: [video]
+          - name: caption
+            label: Caption (optional)
+            type: rich-text
+            options: { format: html }
+          - name: width
+            component: width
+
+      - name: quote
+        label: Big quote
+        fields:
+          - name: quote
+            label: Quote
+            type: text
+          - name: by
+            label: Who said it (optional)
+            type: string
+          - name: align
+            component: align
+
+      - name: callout
+        label: Highlight box
+        fields:
+          - name: body
+            label: Text
+            type: rich-text
+            options: { format: html }
+          - name: color
+            label: Box color
+            type: select
+            options:
+              values: [Light, Main color, Highlight color, Outline]
+          - name: align
+            component: align
+
+      - name: button
+        label: Button
+        fields:
+          - name: label
+            label: Button text
+            type: string
+          - name: link
+            label: Link
+            type: string
+            description: A web address, or a page on this site like /about or /portfolio/print-ad
+          - name: style
+            label: Style
+            type: select
+            options:
+              values: [Outline, Solid]
+          - name: align
+            component: align
+
+      - name: divider
+        label: Divider / space
+        fields:
+          - name: style
+            label: Style
+            type: select
+            options:
+              values: [Line, Short line, Dots, Space only]
+
+      - name: embed
+        label: Embed (Canva, Spotify, Google Slides ...)
+        fields:
+          - name: title
+            label: Title above (optional)
+            type: string
+          - name: code
+            label: Embed code
+            type: code
+            description: In Canva, Spotify, Google Slides etc. choose Share > Embed and paste the code here.
+            options: { format: html }
+          - name: width
+            component: width
+
+      - name: references
+        label: References (APA)
+        fields:
+          - name: heading
+            label: Heading
+            type: string
+          - name: body
+            label: References
+            type: rich-text
+            description: One reference per paragraph (press Enter between them). They show with a hanging indent.
+            options: { format: html }
+
+      - name: team
+        label: Team members
+        fields:
+          - name: members
+            label: People
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{name}"
+            fields:
+              - name: name
+                label: Name
+                type: string
+              - name: role
+                label: Role (optional)
+                type: string
+                description: e.g. "Copywriter" or "Art Director"
+              - name: photo
+                label: Headshot
+                type: image
+                description: A square photo works best. It shows as a circle.
+              - name: bio
+                label: Bio
+                type: rich-text
+                options: { format: html }
+              - name: email
+                label: Email
+                type: string
+              - name: linkedin
+                label: LinkedIn link
+                type: string
+              - name: portfolio
+                label: Personal portfolio link
+                type: string
+              - name: instagram
+                label: Instagram link
+                type: string
+
+      - name: project_grid
+        label: Grid of portfolio projects
+        fields:
+          - name: note
+            label: Note (not shown on the site)
+            type: string
+            description: This shows every portfolio project as a clickable tile. Change the look in Design & theme.
+
+      - name: flow_chart
+        label: Website flow chart
+        fields:
+          - name: note
+            label: Note (not shown on the site)
+            type: string
+            description: Draws the site map automatically from your pages and projects.
+
+      - name: color_swatches
+        label: Color swatches
+        fields:
+          - name: swatches
+            label: Colors
+            type: object
+            description: Leave the list empty to show the colors picked in Design & theme automatically.
+            list:
+              collapsible:
+                collapsed: true
+                summary: "{name} {hex}"
+            fields:
+              - name: name
+                label: Color name
+                type: string
+              - name: hex
+                label: Color code
+                type: string
+                description: Like #1F3A5F. Find codes at https://htmlcolorcodes.com
+                pattern:
+                  regex: "^#[0-9A-Fa-f]{6}$"
+                  message: Use a color code like #1F3A5F
+              - name: use
+                label: Used for
+                type: string
+
+      - name: contact_form
+        label: Contact form
+        fields:
+          - name: button_label
+            label: Button text
+            type: string
+
+# ---------------------------------------------------------------------------
+# Left-hand menu
+# ---------------------------------------------------------------------------
 content:
-  # ---------- Portfolio projects (one entry per assignment) ----------
   - name: projects
     label: Portfolio projects
     type: collection
@@ -41,144 +416,184 @@ content:
       - name: client
         label: Client name
         type: string
-        description: The business or brand this work was for.
       - name: tile_image
         label: Home page tile picture
         type: image
         description: A logo or the finished ad. Shown on the home page grid.
-      - name: assignment
-        label: The assignment
-        type: rich-text
-        description: What the assignment asked for. Replace the [bracketed text] with your own words.
-        options: { format: html }
-      - name: audience
-        label: Target audience
-        type: rich-text
-        description: Who you targeted and why.
-        options: { format: html }
-      - name: work
-        label: The work (deliverables)
-        type: object
-        description: Each item is one piece of work on the page. Drag to reorder. Pick a type, then upload the file (or write text for "Text").
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{label} ({type})"
+      - name: header_photo
+        component: header_photo
+      - name: sections
+        component: sections
+
+  - name: pages
+    label: Pages
+    type: group
+    items:
+      - name: home
+        label: Home page
+        type: file
+        path: content/home.json
+        format: json
         fields:
-          - name: label
-            label: Title
+          - name: header_photo
+            component: header_photo
+          - name: sections
+            component: sections
+
+      - name: about
+        label: About page
+        type: file
+        path: content/about.json
+        format: json
+        fields:
+          - name: header_photo
+            component: header_photo
+          - name: sections
+            component: sections
+
+      - name: contact
+        label: Contact page
+        type: file
+        path: content/contact.json
+        format: json
+        fields:
+          - name: header_photo
+            component: header_photo
+          - name: sections
+            component: sections
+
+      - name: extra_pages
+        label: Extra pages
+        type: collection
+        path: content/pages
+        format: json
+        filename: "{fields.title}.json"
+        view:
+          fields: [title, show_in_menu, order]
+          primary: title
+        fields:
+          - name: title
+            label: Page title
             type: string
-            description: e.g. "Final print ad" or "Creative brief"
-          - name: type
-            label: What kind of item is this?
-            type: select
             required: true
-            options:
-              values: [Text, Image, PDF, Audio, Video]
-          - name: file
-            label: File (for Image, PDF, Audio or Video)
-            type: file
-            description: Upload a JPG/PNG, a PDF, an MP3 or an MP4. Leave empty for Text items.
-            options:
-              categories: [image, document, audio, video]
+            description: The page's web address comes from this title (e.g. "Behind the Scenes" → /behind-the-scenes).
+          - name: show_in_menu
+            label: Show in the top menu
+            type: boolean
+          - name: menu_label
+            label: Menu label (optional)
+            type: string
+            description: A shorter name for the menu. Leave empty to use the page title.
+          - name: order
+            label: Position in the menu
+            type: number
+          - name: header_photo
+            component: header_photo
+          - name: sections
+            component: sections
+
+  - name: theme
+    label: Design & theme
+    type: file
+    path: content/theme.json
+    format: json
+    fields:
+      - name: palette
+        label: Color palette
+        type: select
+        description: Changes every color on the site. Pick "Custom" to use your own colors below.
+        options:
+          values: [Navy & Green, Forest & Cream, Terracotta & Sand, Plum & Blush, Charcoal & Gold, Ocean & Sunset, Black & Red, Lavender & Teal, JMU Purple & Gold, Custom]
+      - name: custom_colors
+        label: Custom colors (only used when Color palette is "Custom")
+        type: object
+        description: Color codes like #1F3A5F. Find codes at https://htmlcolorcodes.com
+        fields:
+          - name: main
+            label: Main color (buttons, links, subheadings)
+            type: string
+            pattern: { regex: "^#[0-9A-Fa-f]{6}$", message: "Use a color code like #1F3A5F" }
+          - name: dark
+            label: Dark color (headings, header, footer)
+            type: string
+            pattern: { regex: "^#[0-9A-Fa-f]{6}$", message: "Use a color code like #14233B" }
+          - name: accent
+            label: Highlight color
+            type: string
+            pattern: { regex: "^#[0-9A-Fa-f]{6}$", message: "Use a color code like #2F7D4F" }
+          - name: background
+            label: Page background
+            type: string
+            pattern: { regex: "^#[0-9A-Fa-f]{6}$", message: "Use a color code like #F5F7FA" }
           - name: text
-            label: Text (for Text items, or an optional caption under a file)
-            type: rich-text
-            options: { format: html }
-      - name: rationale
-        label: Rationale sections
-        type: object
-        description: Each item is a heading with a paragraph under it. Add, remove or drag to reorder.
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{heading}"
-        fields:
-          - name: heading
-            label: Heading
+            label: Text color
             type: string
-          - name: body
-            label: Text
-            type: rich-text
-            options: { format: html }
-      - name: references
-        label: References (APA)
-        type: rich-text
-        description: One reference per paragraph. They show with a hanging indent.
-        options: { format: html }
-
-  # ---------- Single pages ----------
-  - name: home
-    label: Home page
-    type: file
-    path: content/home.json
-    format: json
-    fields:
-      - name: heading
-        label: Big heading
-        type: string
-      - name: welcome
-        label: Welcome text
-        type: rich-text
-        description: 1 or 2 sentences under the heading.
-        options: { format: html }
-
-  - name: about
-    label: About page
-    type: file
-    path: content/about.json
-    format: json
-    fields:
-      - name: intro
-        label: Studio intro
-        type: rich-text
-        options: { format: html }
-      - name: team
-        label: Team members
-        type: object
-        description: One item per person. Drag to reorder.
-        list:
-          collapsible:
-            collapsed: true
-            summary: "{name}"
-        fields:
-          - name: name
-            label: Name
-            type: string
-          - name: photo
-            label: Headshot
-            type: image
-            description: A square photo works best. It is shown as a circle.
-          - name: bio
-            label: Bio
-            type: rich-text
-            options: { format: html }
-          - name: email
-            label: Email
-            type: string
-          - name: linkedin
-            label: LinkedIn link
-            type: string
-            description: Paste the full link to the profile. Leave empty to hide the button.
-          - name: portfolio
-            label: Personal portfolio link
-            type: string
-            description: Optional. Leave empty to hide the button.
-      - name: color_rationale
-        label: Why these colors
-        type: rich-text
-        description: Shown under the color swatches.
-        options: { format: html }
-
-  - name: contact
-    label: Contact page
-    type: file
-    path: content/contact.json
-    format: json
-    fields:
-      - name: intro
-        label: Line above the form
-        type: text
+            pattern: { regex: "^#[0-9A-Fa-f]{6}$", message: "Use a color code like #16202C" }
+      - name: fonts
+        label: Fonts (heading + body text)
+        type: select
+        description: Preview any of them at https://fonts.google.com
+        options:
+          values: [DM Serif Display + Karla, Playfair Display + Lato, Fraunces + Inter, Libre Baskerville + Source Sans 3, Cormorant Garamond + Montserrat, Abril Fatface + Work Sans, Space Grotesk + Inter, Archivo Black + Archivo, Bebas Neue + Open Sans, Poppins (one font)]
+      - name: heading_case
+        label: Headings
+        type: select
+        options:
+          values: [Normal, ALL CAPS]
+      - name: text_size
+        label: Text size
+        type: select
+        options:
+          values: [Small, Normal, Large]
+      - name: column_width
+        label: Text column width
+        type: select
+        options:
+          values: [Narrow, Normal, Wide]
+      - name: corners
+        label: Corners on pictures and boxes
+        type: select
+        options:
+          values: [Square, Soft, Round]
+      - name: buttons
+        label: Button style
+        type: select
+        options:
+          values: [Outline, Solid, Square]
+      - name: logo
+        label: Logo (optional)
+        type: image
+        description: Replaces the studio name in the top-left corner. A PNG with a transparent background works best.
+      - name: header_photo
+        label: Banner photo (every page)
+        type: image
+        description: Wide landscape photo behind the menu. Each page can override it. Leave empty for the default illustration.
+      - name: header_height
+        label: Banner height
+        type: select
+        options:
+          values: [Short, Medium, Tall]
+      - name: header_shade
+        label: Banner darkening (keeps the menu readable)
+        type: select
+        options:
+          values: [None, Light, Medium, Dark]
+      - name: grid_columns
+        label: Project tiles per row (home page)
+        type: select
+        options:
+          values: ["2", "3", "4"]
+      - name: tiles
+        label: Project tile style
+        type: select
+        options:
+          values: [Card, Minimal, Picture with title on top]
+      - name: project_numbers
+        label: Show "Project 1 of 7" above project titles
+        type: boolean
+      - name: animations
+        label: Fade sections in while scrolling
+        type: boolean
 
   - name: settings
     label: Site settings
@@ -189,11 +604,15 @@ content:
       - name: studio_name
         label: Studio name
         type: string
-        description: Shown in the logo, tab titles and footer.
+        description: Shown in the logo (if no logo picture), tab titles and footer.
       - name: footer_note
         label: Footer text
         type: string
-      - name: header_photo
-        label: Header banner photo
+      - name: description
+        label: Short site description
+        type: text
+        description: Shown by search engines and when the link is shared.
+      - name: favicon
+        label: Browser tab icon (optional)
         type: image
-        description: Wide landscape photo behind the menu on every page. Leave empty for the default illustration.
+        description: A small square picture (PNG), like a logo mark.

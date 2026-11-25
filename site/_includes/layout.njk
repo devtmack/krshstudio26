@@ -1,22 +1,33 @@
 {%- set s = cms.settings -%}
+{%- set t = cms.theme -%}
 {%- set path = page.url | replace(".html", "") -%}
+{%- set photo = headerPhoto or t.header_photo -%}
 <!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{% if title %}{{ title | e }} · {% endif %}{{ s.studio_name | e }}</title>
+  {%- if s.description %}
+  <meta name="description" content="{{ s.description | e }}">
+  {%- endif %}
   <meta name="robots" content="noindex">
+  {%- if s.favicon %}
+  <link rel="icon" href="{{ s.favicon | e }}">
+  {%- endif %}
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Karla:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="{{ t.fontsUrl }}">
   <link rel="stylesheet" href="/assets/style.css">
+  <style>{{ t.css | safe }}</style>
   <script src="/assets/site.js" defer></script>
 </head>
-<body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
-  <header class="site-header"{% if s.header_photo %} style="background-image:url('{{ s.header_photo | e }}')"{% endif %}>
+<body class="{{ bodyClass }} {{ t.classes }}">
+  <header class="site-header"{% if photo %} style="background-image:url('{{ photo | e }}')"{% endif %}>
     <div class="wrap bar">
-      <a class="logo" href="/">{{ s.studio_name | e }}</a>
+      <a class="logo" href="/">
+        {%- if t.logo %}<img src="{{ t.logo | e }}" alt="{{ s.studio_name | e }}">{% else %}{{ s.studio_name | e }}{% endif -%}
+      </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul>
@@ -32,6 +43,9 @@
               </ul>
             </details>
           </li>
+          {%- for x in cms.pages %}{% if x.show_in_menu %}
+          <li><a href="/{{ x.slug }}"{% if path == "/" + x.slug %} aria-current="page"{% endif %}>{{ (x.menu_label or x.title) | e }}</a></li>
+          {%- endif %}{% endfor %}
           <li><a href="/contact"{% if path == "/contact" %} aria-current="page"{% endif %}>Contact</a></li>
         </ul>
       </nav>
