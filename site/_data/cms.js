@@ -156,26 +156,19 @@ function projectSections(p) {
 const homeSections = (h, settings) =>
   h.sections || [H(settings.studio_name, "Page title", false), T(h.welcome, "Large intro"), { type: "divider", style: "Short line" }, { type: "project_grid" }];
 
-// About = what the portfolio is about (rubric: purpose, objective) + the site's flow chart.
+// About combines the portfolio purpose, site map, team and design rationale.
 const aboutSections = (a) =>
   a.sections || [
     H("About This Portfolio", "Page title", false),
     H("Purpose", "Section heading", false), T(a.purpose),
     H("Objective", "Section heading", false), T(a.objective),
     H("Website Flow Chart"), { type: "flow_chart" },
-  ];
-
-const teamSections = (t) =>
-  t.sections || [H("The Team", "Page title", false), T(t.intro, "Large intro"), { type: "team", members: t.members || [] }];
-
-// Theme = fonts, final color scheme (swatches drawn from the site's palette), the 5 schemes considered.
-const themeSections = (t) =>
-  t.sections || [
-    H("Theme", "Page title", false), T(t.intro, "Large intro"),
-    H("Fonts"), T(t.fonts),
-    H("Final Color Scheme"), { type: "color_swatches", swatches: [] }, T(t.color_rationale),
-    H("Color Schemes Considered"),
-    ...(t.schemes || []).map((c, i) => ({ type: "image", title: c.name || `Color scheme option ${i + 1}`, image: c.image, width: "Column" })),
+    { ...H("The Team"), id: "team" }, T(a.team_intro, "Large intro"), { type: "team", members: a.members || [] },
+    { ...H("Theme"), id: "theme" }, T(a.theme_intro, "Large intro"),
+    H("Fonts", "Small heading", false), T(a.fonts),
+    H("Final Color Scheme", "Small heading", false), { type: "color_swatches", swatches: [] }, T(a.color_rationale),
+    H("Color Schemes Considered", "Small heading", false),
+    ...(a.schemes || []).map((c, i) => ({ type: "image", title: c.name || `Color scheme option ${i + 1}`, image: c.image, width: "Column" })),
   ];
 
 const contactSections = (c) =>
@@ -185,8 +178,8 @@ const contactSections = (c) =>
 const RESERVED = new Set(["index", "about", "team", "theme", "contact", "portfolio", "assets", "uploads", "404"]);
 
 export default async function () {
-  const [settings, theme, home, about, team, themePage, contact] = await Promise.all(
-    ["settings.json", "theme.json", "home.json", "about.json", "team.json", "theme-page.json", "contact.json"].map(read)
+  const [settings, theme, home, about, contact] = await Promise.all(
+    ["settings.json", "theme.json", "home.json", "about.json", "contact.json"].map(read)
   );
   const projects = (await readAll("projects")).sort(byOrder).map((p) => ({ ...p, sections: projectSections(p) }));
   const pages = (await readAll("pages"))
@@ -196,8 +189,6 @@ export default async function () {
     settings, theme: resolveTheme(theme), projects, pages,
     home: { ...home, sections: homeSections(home, settings) },
     about: { ...about, sections: aboutSections(about) },
-    team: { ...team, sections: teamSections(team) },
-    themePage: { ...themePage, sections: themeSections(themePage) },
     contact: { ...contact, sections: contactSections(contact) },
   };
 }

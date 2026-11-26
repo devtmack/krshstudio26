@@ -18,7 +18,7 @@
   {%- set tag = "h1" if b.size == "Page title" else ("h3" if b.size == "Small heading" else "h2") -%}
   <div class="blk blk-heading{{ al }}{% if b.new_section %} new-section{% endif %}">
     {%- if b.eyebrow %}<p class="eyebrow">{{ b.eyebrow | e }}</p>{% endif %}
-    <{{ tag }}>{{ (b.text or "[Heading]") | e }}</{{ tag }}>
+    <{{ tag }}{% if b.id %} id="{{ b.id | e }}"{% endif %}>{{ (b.text or "[Heading]") | e }}</{{ tag }}>
   </div>
 
 {%- elif b.type == "text" -%}
@@ -166,13 +166,11 @@
 {%- elif b.type == "flow_chart" -%}
   {%- set menuPages = cms.pages | selectattr("show_in_menu") -%}
   <div class="blk blk-flow">
-    <div class="flow" role="img" aria-label="Site map: Home links to About, Team, Theme, Portfolio{% for x in menuPages %}, {{ x.menu_label or x.title }}{% endfor %} and Contact. Portfolio contains {{ cms.projects.length }} project pages.">
+    <div class="flow" role="img" aria-label="Site map: Home links to About (including Team and Theme), Portfolio{% for x in menuPages %}, {{ x.menu_label or x.title }}{% endfor %} and Contact. Portfolio contains {{ cms.projects.length }} project pages.">
       <div class="node"><b>Home</b></div>
       <div class="vline"></div>
       <div class="row">
         <div class="branch"><div class="node">About</div></div>
-        <div class="branch"><div class="node">Team</div></div>
-        <div class="branch"><div class="node">Theme</div></div>
         <div class="branch branch-portfolio">
           <div class="node">Portfolio</div>
           <div class="vline"></div>

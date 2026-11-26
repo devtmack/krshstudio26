@@ -55,9 +55,8 @@ content/                The site's words, file links and design choices, as JSON
   theme.json            Design & theme: palette (or custom hex colors), font pairing, corners,
                         buttons, logo, banner photo/height/shade, tile style, animations
   home.json             { welcome }
-  about.json            { purpose, objective }            -> /about (with flow chart)
-  team.json             { intro, members[] }              -> /team
-  theme-page.json       { intro, fonts, schemes[5], color_rationale }  -> /theme
+  about.json            { purpose, objective, team_intro, members[], theme_intro,
+                          fonts, schemes[5], color_rationale } -> /about (with flow chart)
   contact.json          { intro, contact_info }
   projects/*.json       One per assignment: title, order, client, tile_image, assignment, audience,
                         work[{label, type, file, text}], rationale[{heading, body}], references.
@@ -112,10 +111,9 @@ Content placeholders:
 Source: Ryan's "SMAD252 Assignment #9 – Portfolio" sheet (55-point rubric). Due 12/07/26 (Mon) or
 12/08/26 (Thu) at 12:00 p.m. depending on section; link posted on the Canvas Discussion Board.
 The checklist teammates use is in `EDITING.md`. Pages map to the rubric's flow chart:
-- About (`content/about.json`): purpose and objective of the portfolio, plus the auto flow chart
-- Team (`content/team.json`): bio paragraph, color photo, résumé PDF, LinkedIn, email per member
-- Theme (`content/theme-page.json`): fonts and why, final color scheme (swatches drawn from
-  `content/theme.json`), screenshots of 5 color schemes considered, color rationale
+- About (`content/about.json`): purpose and objective of the portfolio, the auto flow chart,
+  team bios, color photos, résumé PDFs, LinkedIn and emails; fonts and why, final color scheme
+  (swatches drawn from `content/theme.json`), screenshots of 5 color schemes considered, color rationale
 - Portfolio: 8 projects; each `content/projects/*.json` has slots matching its rubric section.
   `objective` is present where the rubric asks for a SMART objective; `intro_heading` overrides the
   first heading (Headlines uses "Background"); slots with `optional: true` are hidden when empty;

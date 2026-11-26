@@ -21,9 +21,7 @@ On the left:
 | Menu item | What goes there |
 |---|---|
 | **Our projects** > your project | Your assignment's pieces (see the checklist below) |
-| **Team page** | Your color photo, bio paragraph, résumé (PDF), LinkedIn and email |
-| **About page** | What the portfolio is about (purpose) and its objective |
-| **Theme page** | Fonts used and why, screenshots of the 5 color schemes we considered, and why we chose ours |
+| **About page** | Purpose and objective, team members' color photos, bios, résumés (PDF), LinkedIn and email, fonts, five color schemes and color rationale |
 | **Contact page** | How to reach us (emails etc.) |
 | **Home page** | The welcome line |
 
@@ -57,7 +55,7 @@ anything still in **[brackets]** shows as a gray "to do" line on the site.
 | 6. TV | SMART objective; target audience; script + storyboard; thumbnails; key frame; format/approach and key frame rationales; references |
 | 7. Social Media | SMART objective; target audience; 2 Instagram and 2 Facebook ads with the same theme (revised); references |
 | 8. Brochure | SMART objective; target audience; revised brochure; **4 thumbnails from each member**; references |
-| Site-wide | Purpose and objective (About); every member's bio + color photo (Team); fonts, 5 color schemes with screenshots and a rationale (Theme); contact info (Contact) |
+| Site-wide | Purpose and objective, every member's bio + color photo, fonts, 5 color schemes with screenshots and a rationale (About); contact info (Contact) |
 
 **Proofreading points the rubric grades on:**
 

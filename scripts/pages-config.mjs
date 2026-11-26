@@ -137,7 +137,7 @@ y += `
         options: { format: html, switcher: false }
 
   - name: about
-    label: About page (purpose & objective)
+    label: About page (purpose, team & theme)
     type: file
     path: content/about.json
     format: json
@@ -151,13 +151,7 @@ y += `
         type: rich-text
         options: { format: html, switcher: false }
 
-  - name: team
-    label: Team page
-    type: file
-    path: content/team.json
-    format: json
-    fields:
-      - name: intro
+      - name: team_intro
         label: Line introducing the team
         type: rich-text
         options: { format: html, switcher: false }
@@ -194,14 +188,8 @@ y += `
             label: Email
             type: string
 
-  - name: theme_page
-    label: Theme page (fonts & colors)
-    type: file
-    path: content/theme-page.json
-    format: json
-    fields:
-      - name: intro
-        label: Intro sentence
+      - name: theme_intro
+        label: Theme introduction
         type: rich-text
         options: { format: html, switcher: false }
       - name: fonts
