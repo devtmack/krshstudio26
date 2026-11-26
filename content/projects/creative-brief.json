@@ -1,26 +1,22 @@
 {
   "title": "Creative Brief",
   "order": 2,
-  "client": "",
-  "tile_image": "",
+  "client": "Depend",
   "assignment": "<p>[What this project is: analyzing a real print ad and writing a creative brief for it.]</p>",
-  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
       "label": "The print ad analyzed (scan)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Creative brief (revised)",
       "type": "PDF",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     }
   ],
-  "rationale": [],
   "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }
