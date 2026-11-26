@@ -1,26 +1,23 @@
 {
   "title": "Headlines & Slogans",
-  "order": 3,
-  "client": "",
-  "tile_image": "",
   "intro_heading": "Background",
+  "order": 3,
+  "client": "Cupcake Company",
   "assignment": "<p>[Background: a paragraph about the company, product or brand.]</p>",
   "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
-  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
       "label": "10 headlines (revised; top 3 marked)",
       "type": "Text",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "10 slogans (revised; top 3 marked)",
       "type": "Text",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     }
   ],
   "rationale": [
