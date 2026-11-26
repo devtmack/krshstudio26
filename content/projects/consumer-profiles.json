@@ -1,33 +1,30 @@
 {
   "title": "Consumer Profile",
   "order": 1,
-  "client": "",
-  "tile_image": "",
+  "client": "RMH Wellness Center",
   "assignment": "<p>[What this project is: building consumer profiles (personas) for a client, in a long and a short version.]</p>",
-  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
       "label": "Long consumer profile (revised, 2 full pages)",
       "type": "PDF",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Short consumer profile (revised, ½ page)",
+      "file": "/uploads/consumer-profiles/consumer-profile-1.pdf",
       "type": "PDF",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Persona photo",
+      "link": "https://unsplash.com/photos/woman-standing-by-wall-holding-mug-b3AYk8HKCl0",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     }
   ],
-  "rationale": [],
   "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }
