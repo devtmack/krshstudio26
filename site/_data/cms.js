@@ -162,13 +162,14 @@ const aboutSections = (a) =>
     H("About This Portfolio", "Page title", false),
     H("Purpose", "Section heading", false), T(a.purpose),
     H("Objective", "Section heading", false), T(a.objective),
-    H("Website Flow Chart"), { type: "flow_chart" },
     { ...H("The Team"), id: "team" }, T(a.team_intro, "Large intro"), { type: "team", members: a.members || [] },
-    { ...H("Theme"), id: "theme" }, T(a.theme_intro, "Large intro"),
+    H("Website Flow Chart"), { type: "flow_chart" },
+    { ...H("Color Scheme & Design"), id: "theme" }, T(a.theme_intro, "Large intro"),
     H("Fonts", "Small heading", false), T(a.fonts),
-    H("Final Color Scheme", "Small heading", false), { type: "color_swatches", swatches: [] }, T(a.color_rationale),
+    H("Final Color Scheme", "Small heading", false), { type: "color_swatches", swatches: [] },
     H("Color Schemes Considered", "Small heading", false),
     ...(a.schemes || []).map((c, i) => ({ type: "image", title: c.name || `Color scheme option ${i + 1}`, image: c.image, width: "Column" })),
+    H("Rationale for the Color Scheme", "Small heading", false), T(a.color_rationale),
   ];
 
 const contactSections = (c) =>
