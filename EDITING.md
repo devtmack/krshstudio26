@@ -21,7 +21,7 @@ On the left:
 | Menu item | What goes there |
 |---|---|
 | **Our projects** > your project | Your assignment's pieces (see the checklist below) |
-| **About page** | Purpose and objective, team members' color photos, bios, résumés (PDF), LinkedIn and email, fonts, five color schemes and color rationale |
+| **About page** | Purpose and objective, team members' color photos, bios, résumés (PDF), LinkedIn, fonts, five color schemes and color rationale |
 | **Contact page** | How to reach us (emails etc.) |
 | **Home page** | The welcome line |
 

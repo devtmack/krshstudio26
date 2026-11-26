@@ -140,8 +140,6 @@
           {%- if m.instagram %}<a class="btn" href="{{ m.instagram | link | e }}">Instagram</a>{% endif %}
         </div>
         {%- endif %}
-        {%- if m.email %}<p class="email">Email: <a href="mailto:{{ m.email | e }}">{{ m.email | e }}</a></p>
-        {%- else %}<p class="email">Email: <span class="ph-inline">[email]</span></p>{% endif %}
       </div>
     </div>
     {%- endfor %}

@@ -184,9 +184,6 @@ y += `
           - name: linkedin
             label: LinkedIn link
             type: string
-          - name: email
-            label: Email
-            type: string
 
       - name: theme_intro
         label: Theme introduction

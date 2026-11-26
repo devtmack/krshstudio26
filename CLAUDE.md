@@ -112,7 +112,7 @@ Source: Ryan's "SMAD252 Assignment #9 – Portfolio" sheet (55-point rubric). Du
 12/08/26 (Thu) at 12:00 p.m. depending on section; link posted on the Canvas Discussion Board.
 The checklist teammates use is in `EDITING.md`. Pages map to the rubric's flow chart:
 - About (`content/about.json`): purpose and objective of the portfolio, the auto flow chart,
-  team bios, color photos, résumé PDFs, LinkedIn and emails; fonts and why, final color scheme
+  team bios, color photos, résumé PDFs, LinkedIn; fonts and why, final color scheme
   (swatches drawn from `content/theme.json`), screenshots of 5 color schemes considered, color rationale
 - Portfolio: 8 projects; each `content/projects/*.json` has slots matching its rubric section.
   `objective` is present where the rubric asks for a SMART objective; `intro_heading` overrides the
