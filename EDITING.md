@@ -47,7 +47,7 @@ anything still in **[brackets]** shows as a gray "to do" line on the site.
 
 | Project | Must include |
 |---|---|
-| 1. Consumer Profiles | Long version (2 full pages) and short version (½ page), both revised; target audience elements (demographics, geographic, psychographic with VALS 2, behavioristic, media & tech use); persona photo and name; in-text cites + references |
+| 1. Consumer Profile | Long version (2 full pages) and short version (½ page), both revised; target audience elements (demographics, geographic, psychographic with VALS 2, behavioristic, media & tech use); persona photo and name; in-text cites + references |
 | 2. Creative Brief | The print ad analyzed (scan); revised creative brief; in-text cites + references |
 | 3. Headlines & Slogans | Background paragraph; target audience; SMART objective; 10 headlines and 10 slogans (revised); rationale for your 3 best of each; references |
 | 4. Print Ad | SMART objective; target audience; roughs/thumbnails; final print ad (headline, subheads, body copy with lead, interior and closing paragraph with CTA, mandatories); references |
