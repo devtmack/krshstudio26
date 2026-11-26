@@ -1,49 +1,41 @@
 {
   "title": "Social Media Ads",
   "order": 7,
-  "client": "",
-  "tile_image": "",
+  "client": "Alani Nu",
   "assignment": "<p>[What this project is: 2 Instagram and 2 Facebook ads with the same theme.]</p>",
   "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
-  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media & technology use]</p>",
+  "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
       "label": "Instagram ad 1 (revised)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Instagram ad 2 (revised)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Facebook ad 1 (revised)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Facebook ad 2 (revised)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Creative brief (optional)",
       "type": "PDF",
-      "file": "",
-      "link": "",
-      "text": "",
-      "optional": true
+      "optional": true,
+      "text": "<p></p>"
     }
   ],
-  "rationale": [],
   "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }
