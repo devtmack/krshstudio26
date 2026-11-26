@@ -20,7 +20,7 @@
     },
     {
       "label": "Persona photo",
-      "link": "https://unsplash.com/photos/woman-standing-by-wall-holding-mug-b3AYk8HKCl0",
+      "file": "/uploads/consumer-profiles/amy-hirschi-b3ayk8hkcl0-unsplash.pdf",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
