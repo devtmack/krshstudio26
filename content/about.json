@@ -13,6 +13,14 @@
     },
     {
       "bio": "<p>[Bio]</p>"
+    },
+    {
+      "name": "",
+      "photo": "",
+      "bio": "<p>[Bio]</p>",
+      "email": "",
+      "linkedin": "",
+      "resume": ""
     }
   ],
   "theme_intro": "<p>The KRSH Studio portfolio aims for a calm, editorial look, closer to a magazine than a template, so the ads stay the focus.</p>",
