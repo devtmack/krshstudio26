@@ -337,6 +337,7 @@ section + section { border-top: 2px solid var(--line); }
 
 /* ---------- Contact form ---------- */
 form { display: grid; gap: 16px; max-width: 600px; }
+.blk-form .form-note { font-size: 14px; margin: 0; }
 label { font-family: var(--font-ui); font-weight: 700; font-size: 15px; display: grid; gap: 6px; color: var(--subheading); }
 input, textarea {
   font: inherit;

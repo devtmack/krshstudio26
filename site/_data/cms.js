@@ -173,10 +173,13 @@ const aboutSections = (a) =>
   ];
 
 const contactSections = (c) =>
-  c.sections || [H("Contact", "Page title", false), T(`<p>${c.intro || ""}</p>`, "Large intro"), T(c.contact_info)];
+  c.sections || [H("Contact", "Page title", false), T(`<p>${c.intro || ""}</p>`, "Large intro"),
+    { type: "contact_form", button_label: "Submit" },
+    ...(!isTodoText(c.contact_info) ? [T(c.contact_info)] : []),
+  ];
 
 // Extra pages can't take a URL the site already uses.
-const RESERVED = new Set(["index", "about", "team", "theme", "contact", "portfolio", "assets", "uploads", "404"]);
+const RESERVED = new Set(["index", "about", "team", "theme", "contact", "contact-thanks", "portfolio", "assets", "uploads", "404"]);
 
 export default async function () {
   const [settings, theme, home, about, contact] = await Promise.all(

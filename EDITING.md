@@ -22,7 +22,7 @@ On the left:
 |---|---|
 | **Our projects** > your project | Your assignment's pieces (see the checklist below) |
 | **About page** | Purpose and objective, team members' color photos, bios, résumés (PDF), LinkedIn, fonts, five color schemes and color rationale |
-| **Contact page** | How to reach us (emails etc.) |
+| **Contact page** | Contact introduction and optional additional contact information; the inquiry form is built in |
 | **Home page** | The welcome line |
 
 ## 3. Fill it in, top to bottom

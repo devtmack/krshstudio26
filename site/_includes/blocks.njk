@@ -200,11 +200,16 @@
 
 {%- elif b.type == "contact_form" -%}
   <div class="blk blk-form">
-    <form onsubmit="return false">
-      <label>Name <input type="text" name="name" placeholder="Your name"></label>
-      <label>Email (required) <input required type="email" name="email" placeholder="you@example.com"></label>
-      <label>Message <textarea name="message" rows="6" placeholder="Your message"></textarea></label>
-      <button type="submit" disabled title="Form isn't connected yet">{{ (b.button_label or "Send") | e }}</button>
+    <form action="https://formsubmit.co/krj0316@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="New KRSH Studio inquiry">
+      <input type="hidden" name="_next" value="https://krshstudio26.mackdesk.com/contact-thanks">
+      <input type="hidden" name="_url" value="https://krshstudio26.mackdesk.com/contact">
+      <input type="hidden" name="_template" value="table">
+      <label>Name <input required type="text" name="name" autocomplete="name" maxlength="100" placeholder="Your name"></label>
+      <label>Email <input required type="email" name="email" autocomplete="email" maxlength="254" placeholder="you@example.com"></label>
+      <label>Message <textarea required name="message" rows="5" maxlength="1000" placeholder="How can we help?"></textarea></label>
+      <p class="form-note">All fields are required. Submissions are delivered through FormSubmit to KRSH Studio.</p>
+      <button type="submit">{{ (b.button_label or "Submit") | e }}</button>
     </form>
   </div>
 {%- endif -%}

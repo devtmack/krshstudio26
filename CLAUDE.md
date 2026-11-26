@@ -118,8 +118,7 @@ The checklist teammates use is in `EDITING.md`. Pages map to the rubric's flow c
   `objective` is present where the rubric asks for a SMART objective; `intro_heading` overrides the
   first heading (Headlines uses "Background"); slots with `optional: true` are hidden when empty;
   a slot can hold a file, a `link` (YouTube/Vimeo embed, else an "Open" button), or text.
-- Contact (`content/contact.json`): contact info. The old contact form was removed: it couldn't send,
-  and the rubric warns everything must work.
+- Contact (`content/contact.json`): contact intro and optional contact info, plus a FormSubmit-powered inquiry form. The recipient must activate delivery by confirming the first submission email. Keep reCAPTCHA enabled.
 Graded writing rules: italicize brand/company/media names, no contractions, no 1st/2nd person,
 "it/its" for brands, APA in-text cites + references on every project.
 
