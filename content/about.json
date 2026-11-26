@@ -4,28 +4,15 @@
   "team_intro": "<p>[One line introducing the team.]</p>",
   "members": [
     {
-      "name": "",
-      "photo": "",
-      "bio": "<p>[Bio, 3–5 sentences: year and major/concentration, minors, campus involvement, internships or jobs, honors]</p>",
-      "email": "",
-      "linkedin": "",
-      "resume": ""
+      "bio": "<p>[Bio, 3–5 sentences: year and major/concentration, minors, campus involvement, internships or jobs, honors]</p>"
     },
     {
-      "name": "",
-      "photo": "",
+      "name": "Ryan Johnson",
       "bio": "<p>[Bio]</p>",
-      "email": "",
-      "linkedin": "",
-      "resume": ""
+      "linkedin": "https://www.linkedin.com/in/ryan-johnson-7860862b7/"
     },
     {
-      "name": "",
-      "photo": "",
-      "bio": "<p>[Bio]</p>",
-      "email": "",
-      "linkedin": "",
-      "resume": ""
+      "bio": "<p>[Bio]</p>"
     }
   ],
   "theme_intro": "<p>The KRSH Studio portfolio aims for a calm, editorial look, closer to a magazine than a template, so the ads stay the focus.</p>",
