@@ -15,24 +15,24 @@
     },
     {
       "label": "Roughs / thumbnails — Photo 2",
+      "file": "/uploads/print-ad/image9-1.jpg",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Roughs / thumbnails — Photo 3",
+      "file": "/uploads/print-ad/image7-1.jpg",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Roughs / thumbnails — Photo 4",
+      "file": "/uploads/print-ad/image4-2.jpg",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Final print ad (revised)",
