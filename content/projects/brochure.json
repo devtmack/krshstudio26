@@ -1,7 +1,9 @@
 {
   "title": "Ikigai Cases",
+  "project_type": "Brochure",
   "order": 8,
   "client": "Ikigai Cases",
+  "tile_image": "/uploads/brochure/105491d5b2a6cbdadce41c7ec35623cc.jpg",
   "assignment": "<p>[What this project is: a brochure for the client, from each member's thumbnails to the final piece.]</p>",
   "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
@@ -27,23 +29,20 @@
     {
       "label": "Thumbnails: team member 1 — Photo 2",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 1 — Photo 3",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 1 — Photo 4",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 2 — Photo 1",
@@ -54,23 +53,20 @@
     {
       "label": "Thumbnails: team member 2 — Photo 2",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 2 — Photo 3",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 2 — Photo 4",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 3 — Photo 1 (optional)",
@@ -81,26 +77,20 @@
     {
       "label": "Thumbnails: team member 3 — Photo 2 (optional)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": "",
-      "optional": true
+      "optional": true,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 3 — Photo 3 (optional)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": "",
-      "optional": true
+      "optional": true,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 3 — Photo 4 (optional)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": "",
-      "optional": true
+      "optional": true,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 4 — Photo 1 (optional)",
@@ -111,26 +101,20 @@
     {
       "label": "Thumbnails: team member 4 — Photo 2 (optional)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": "",
-      "optional": true
+      "optional": true,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 4 — Photo 3 (optional)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": "",
-      "optional": true
+      "optional": true,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails: team member 4 — Photo 4 (optional)",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": "",
-      "optional": true
+      "optional": true,
+      "text": "<p></p>"
     },
     {
       "label": "Brochure as a PDF (optional)",
@@ -139,6 +123,5 @@
       "text": "<p></p>"
     }
   ],
-  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>",
-  "project_type": "Brochure"
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }
