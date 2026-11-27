@@ -1,5 +1,5 @@
 {
-  "title": "Social Media Ads",
+  "title": "Alani Nu",
   "order": 7,
   "client": "Alani Nu",
   "assignment": "<p>[What this project is: 2 Instagram and 2 Facebook ads with the same theme.]</p>",
@@ -37,5 +37,6 @@
       "text": "<p></p>"
     }
   ],
-  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>",
+  "project_type": "Social Media Ads"
 }

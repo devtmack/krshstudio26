@@ -1,5 +1,5 @@
 {
-  "title": "Brochure",
+  "title": "Ikigai Cases",
   "order": 8,
   "client": "Ikigai Cases",
   "assignment": "<p>[What this project is: a brochure for the client, from each member's thumbnails to the final piece.]</p>",
@@ -49,5 +49,6 @@
       "text": "<p></p>"
     }
   ],
-  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>",
+  "project_type": "Brochure"
 }

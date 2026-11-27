@@ -54,6 +54,9 @@ for (const p of projects) {
           - name: title
             type: string
             hidden: true
+          - name: project_type
+            type: string
+            hidden: true
           - name: intro_heading
             type: string
             hidden: true

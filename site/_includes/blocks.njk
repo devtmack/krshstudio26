@@ -154,7 +154,7 @@
         {%- else %}<div class="ph ph-img">[Client logo or ad]</div>{% endif %}
         <div class="tile-body">
           <strong>{{ p.title | e }}</strong>
-          <span>{{ (p.client or "[Client name]") | e }}</span>
+          <span>{{ (p.project_type or p.client or "[Client name]") | e }}</span>
         </div>
       </a>
       {%- endfor %}

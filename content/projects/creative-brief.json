@@ -1,5 +1,5 @@
 {
-  "title": "Creative Brief",
+  "title": "Depend",
   "order": 2,
   "client": "Depend",
   "assignment": "<p>[What this project is: analyzing a real print ad and writing a creative brief for it.]</p>",
@@ -18,5 +18,6 @@
       "text": "<p></p>"
     }
   ],
-  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>",
+  "project_type": "Creative Brief"
 }

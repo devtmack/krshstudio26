@@ -30,6 +30,9 @@ content:
           - name: title
             type: string
             hidden: true
+          - name: project_type
+            type: string
+            hidden: true
           - name: intro_heading
             type: string
             hidden: true
@@ -94,12 +97,15 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: creative_brief
-        label: "2. Creative Brief"
+        label: "2. Depend"
         type: file
         path: content/projects/creative-brief.json
         format: json
         fields:
           - name: title
+            type: string
+            hidden: true
+          - name: project_type
             type: string
             hidden: true
           - name: intro_heading
@@ -166,12 +172,15 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: headlines_slogans
-        label: "3. Headlines & Slogans"
+        label: "3. Cupcake Company"
         type: file
         path: content/projects/headlines-slogans.json
         format: json
         fields:
           - name: title
+            type: string
+            hidden: true
+          - name: project_type
             type: string
             hidden: true
           - name: intro_heading
@@ -259,12 +268,15 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: print_ad
-        label: "4. Print Ad"
+        label: "4. Health-Ade Kombucha"
         type: file
         path: content/projects/print-ad.json
         format: json
         fields:
           - name: title
+            type: string
+            hidden: true
+          - name: project_type
             type: string
             hidden: true
           - name: intro_heading
@@ -336,12 +348,15 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: radio
-        label: "5. Radio Spot & Jingle"
+        label: "5. Way To Go"
         type: file
         path: content/projects/radio.json
         format: json
         fields:
           - name: title
+            type: string
+            hidden: true
+          - name: project_type
             type: string
             hidden: true
           - name: intro_heading
@@ -429,12 +444,15 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: tv
-        label: "6. TV Script & Storyboard"
+        label: "6. Dave's Killer Bread"
         type: file
         path: content/projects/tv.json
         format: json
         fields:
           - name: title
+            type: string
+            hidden: true
+          - name: project_type
             type: string
             hidden: true
           - name: intro_heading
@@ -522,12 +540,15 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: social_media
-        label: "7. Social Media Ads"
+        label: "7. Alani Nu"
         type: file
         path: content/projects/social-media.json
         format: json
         fields:
           - name: title
+            type: string
+            hidden: true
+          - name: project_type
             type: string
             hidden: true
           - name: intro_heading
@@ -599,12 +620,15 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: brochure
-        label: "8. Brochure"
+        label: "8. Ikigai Cases"
         type: file
         path: content/projects/brochure.json
         format: json
         fields:
           - name: title
+            type: string
+            hidden: true
+          - name: project_type
             type: string
             hidden: true
           - name: intro_heading
