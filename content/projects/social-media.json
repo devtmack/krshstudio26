@@ -1,7 +1,9 @@
 {
   "title": "Alani Nu",
+  "project_type": "Social Media Ads",
   "order": 7,
   "client": "Alani Nu",
+  "tile_image": "/uploads/social-media/alani-nu.jpg",
   "assignment": "<p>[What this project is: 2 Instagram and 2 Facebook ads with the same theme.]</p>",
   "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
@@ -37,6 +39,5 @@
       "text": "<p></p>"
     }
   ],
-  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>",
-  "project_type": "Social Media Ads"
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }
