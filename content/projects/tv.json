@@ -13,10 +13,31 @@
       "text": "<p></p>"
     },
     {
-      "label": "Thumbnails",
+      "label": "Thumbnails — Photo 1",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
+    },
+    {
+      "label": "Thumbnails — Photo 2",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Thumbnails — Photo 3",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Thumbnails — Photo 4",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
     },
     {
       "label": "Key frame",

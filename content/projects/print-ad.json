@@ -7,11 +7,32 @@
   "audience": "<p>The cohort of our target audience is White Millennials as 34% of health conscious consumers in the United States are Millennials, making it a prime target for a healthy drink (Bashir &amp; Varghese, 2026).&nbsp;</p>",
   "work": [
     {
-      "label": "Roughs / thumbnails",
+      "label": "Roughs / thumbnails — Photo 1",
       "file": "/uploads/print-ad/image10.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
+    },
+    {
+      "label": "Roughs / thumbnails — Photo 2",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Roughs / thumbnails — Photo 3",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
+    },
+    {
+      "label": "Roughs / thumbnails — Photo 4",
+      "type": "Image",
+      "file": "",
+      "link": "",
+      "text": ""
     },
     {
       "label": "Final print ad (revised)",
