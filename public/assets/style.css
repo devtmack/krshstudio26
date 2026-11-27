@@ -481,3 +481,13 @@ figure.blk { margin-top: 22px; }
 .t-anim .reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
 .t-anim .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) { .t-anim .reveal { opacity: 1; transform: none; transition: none; } }
+
+/* Four project roughs / thumbnails, displayed without cropping the artwork. */
+.thumbnail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.thumbnail-cell { min-width: 0; }
+.thumbnail-cell .blk { margin: 0 0 6px; }
+.thumbnail-cell .label { font-size: .95rem; margin-bottom: 6px; }
+.thumbnail-cell .blk-image img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; background: var(--surface-raised); }
+.thumbnail-cell .ph-wide { aspect-ratio: 4 / 3; }
+.thumbnail-cell .blk-image a { display: block; }
+.thumbnail-cell .blk-image a:hover img { border-color: var(--accent); }

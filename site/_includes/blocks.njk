@@ -37,6 +37,20 @@
     {{ caption(b.caption) }}
   </figure>
 
+{%- elif b.type == "thumbnail_grid" -%}
+  <div class="blk blk-thumbnails">
+    {{ media_title(b) }}
+    <div class="thumbnail-grid">
+      {%- for item in b.items %}
+      <div class="thumbnail-cell">
+        {%- for child in item.blocks %}
+        {{ block(child, cms) }}
+        {%- endfor %}
+      </div>
+      {%- endfor %}
+    </div>
+  </div>
+
 {%- elif b.type == "gallery" -%}
   <div class="blk blk-gallery {{ w }}">
     {{ media_title(b) }}

@@ -144,7 +144,25 @@ function projectSections(p) {
   const s = [H(p.intro_heading || "The Project"), T(p.assignment)];
   if (p.objective !== undefined) s.push(H("Objective", "Small heading", false), T(p.objective));
   s.push(H("Target Audience", "Small heading", false), T(p.audience), H("The Work"));
-  (p.work || []).forEach((w) => s.push(...workItem(w)));
+  // Keep four individually editable thumbnail slots together on the page.
+  const work = p.work || [];
+  const thumbnail = (w) => (w.label || "").match(/^(.*thumbnails.*?)\s*—\s*Photo\s+([1-4])(?:\s*\(optional\))?$/i);
+  for (let i = 0; i < work.length;) {
+    const match = thumbnail(work[i]);
+    if (!match) { s.push(...workItem(work[i++])); continue; }
+    const title = match[1].trim();
+    const items = [];
+    while (i < work.length) {
+      const m = thumbnail(work[i]);
+      if (!m || m[1].trim() !== title) break;
+      const blocks = workItem({ ...work[i++], label: "Photo " + m[2] });
+      for (const b of blocks) {
+        if (b.type === "image" && b.image && !b.link) b.link = b.image;
+      }
+      if (blocks.length) items.push({ blocks });
+    }
+    if (items.length) s.push({ type: "thumbnail_grid", title, items });
+  }
   if (p.rationale?.length) {
     s.push(H("Rationale"));
     p.rationale.forEach((r) => s.push(H(r.heading, "Small heading", false), T(r.body)));
