@@ -1,7 +1,9 @@
 {
   "title": "Dave's Killer Bread",
+  "project_type": "TV Script & Storyboard",
   "order": 6,
   "client": "Dave's Killer Bread",
+  "tile_image": "/uploads/tv/dkblogocolorweb.webp",
   "assignment": "<p>[What this project is: a 30-second TV commercial script and storyboard.]</p>",
   "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
@@ -21,23 +23,20 @@
     {
       "label": "Thumbnails — Photo 2",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails — Photo 3",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Thumbnails — Photo 4",
       "type": "Image",
-      "file": "",
-      "link": "",
-      "text": ""
+      "optional": false,
+      "text": "<p></p>"
     },
     {
       "label": "Key frame",
@@ -62,6 +61,5 @@
       "body": "<p>[Why this frame is the key frame]</p>"
     }
   ],
-  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>",
-  "project_type": "TV Script & Storyboard"
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }
