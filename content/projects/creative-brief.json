@@ -1,7 +1,9 @@
 {
   "title": "Depend",
+  "project_type": "Creative Brief",
   "order": 2,
   "client": "Depend",
+  "tile_image": "/uploads/creative-brief/images-2.jpeg",
   "assignment": "<p>[What this project is: analyzing a real print ad and writing a creative brief for it.]</p>",
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
@@ -18,6 +20,5 @@
       "text": "<p></p>"
     }
   ],
-  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>",
-  "project_type": "Creative Brief"
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }
