@@ -1,8 +1,10 @@
 {
   "title": "Cupcake Company",
+  "project_type": "Headlines & Slogans",
   "intro_heading": "Background",
   "order": 3,
   "client": "Cupcake Company",
+  "tile_image": "/uploads/headlines-slogans/images.jpeg",
   "assignment": "<p>[Background: a paragraph about the company, product or brand.]</p>",
   "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
@@ -30,6 +32,5 @@
       "body": "<p>[Rationale for the 3 best slogans]</p>"
     }
   ],
-  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>",
-  "project_type": "Headlines & Slogans"
+  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
 }
