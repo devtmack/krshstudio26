@@ -463,8 +463,9 @@ figure.blk { margin-top: 22px; }
 
 /* Real media in tiles and bios */
 .tile-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 0; border-radius: 0; }
-/* Keep the complete Health-Ade logo visible inside its home-page tile. */
-.tile[href="/portfolio/print-ad"] .tile-img { object-fit: contain; background: var(--surface-raised); }
+/* Keep the complete Health-Ade and RMH Wellness logos visible inside its home-page tile. */
+.tile[href="/portfolio/print-ad"] .tile-img,
+.tile[href="/portfolio/consumer-profiles"] .tile-img { object-fit: contain; background: var(--surface-raised); }
 .headshot { width: 170px; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; }
 @media (max-width: 560px) { .headshot { width: 150px; } }
 .logo img { max-height: 56px; width: auto; }
