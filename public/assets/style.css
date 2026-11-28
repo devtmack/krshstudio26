@@ -494,3 +494,7 @@ figure.blk { margin-top: 22px; }
 .thumbnail-cell .ph-wide { aspect-ratio: 4 / 3; }
 .thumbnail-cell .blk-image a { display: block; }
 .thumbnail-cell .blk-image a:hover img { border-color: var(--accent); }
+
+/* Fit Ryan's original portrait in the team photo frame without cropping. */
+.blk img.headshot[src="/uploads/team/ryanheadshot.png"] { width: 170px; max-width: 100%; height: 170px; object-fit: contain; object-position: center; background: var(--surface-raised); }
+@media (max-width: 560px) { .blk img.headshot[src="/uploads/team/ryanheadshot.png"] { width: 150px; height: 150px; } }
