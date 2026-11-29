@@ -48,6 +48,11 @@ content:
             type: image
             description: A logo or the finished ad.
             options: { path: public/uploads/consumer-profiles }
+          - name: client_logo
+            label: Client logo on project page (optional)
+            type: image
+            description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
+            options: { path: public/uploads/consumer-profiles }
           - name: assignment
             label: "About this project"
             type: rich-text
@@ -123,6 +128,11 @@ content:
             type: image
             description: A logo or the finished ad.
             options: { path: public/uploads/creative-brief }
+          - name: client_logo
+            label: Client logo on project page (optional)
+            type: image
+            description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
+            options: { path: public/uploads/creative-brief }
           - name: assignment
             label: "About this project"
             type: rich-text
@@ -197,6 +207,11 @@ content:
             label: Picture for the home page tile
             type: image
             description: A logo or the finished ad.
+            options: { path: public/uploads/headlines-slogans }
+          - name: client_logo
+            label: Client logo on project page (optional)
+            type: image
+            description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/headlines-slogans }
           - name: assignment
             label: "Background"
@@ -294,6 +309,11 @@ content:
             type: image
             description: A logo or the finished ad.
             options: { path: public/uploads/print-ad }
+          - name: client_logo
+            label: Client logo on project page (optional)
+            type: image
+            description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
+            options: { path: public/uploads/print-ad }
           - name: assignment
             label: "About this project"
             type: rich-text
@@ -373,6 +393,11 @@ content:
             label: Picture for the home page tile
             type: image
             description: A logo or the finished ad.
+            options: { path: public/uploads/radio }
+          - name: client_logo
+            label: Client logo on project page (optional)
+            type: image
+            description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/radio }
           - name: assignment
             label: "About this project"
@@ -470,6 +495,11 @@ content:
             type: image
             description: A logo or the finished ad.
             options: { path: public/uploads/tv }
+          - name: client_logo
+            label: Client logo on project page (optional)
+            type: image
+            description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
+            options: { path: public/uploads/tv }
           - name: assignment
             label: "About this project"
             type: rich-text
@@ -566,6 +596,11 @@ content:
             type: image
             description: A logo or the finished ad.
             options: { path: public/uploads/social-media }
+          - name: client_logo
+            label: Client logo on project page (optional)
+            type: image
+            description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
+            options: { path: public/uploads/social-media }
           - name: assignment
             label: "About this project"
             type: rich-text
@@ -645,6 +680,11 @@ content:
             label: Picture for the home page tile
             type: image
             description: A logo or the finished ad.
+            options: { path: public/uploads/brochure }
+          - name: client_logo
+            label: Client logo on project page (optional)
+            type: image
+            description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/brochure }
           - name: assignment
             label: "About this project"

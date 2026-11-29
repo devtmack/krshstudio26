@@ -498,3 +498,8 @@ figure.blk { margin-top: 22px; }
 /* Fill Ryan's team photo frame without stretching the portrait. */
 .blk img.headshot[src="/uploads/team/ryanheadshot.png"] { width: 170px; max-width: 100%; height: 170px; object-fit: cover; object-position: center 35%; background: var(--surface-raised); }
 @media (max-width: 560px) { .blk img.headshot[src="/uploads/team/ryanheadshot.png"] { width: 150px; height: 150px; } }
+
+/* Full client logo on each project page. */
+.project-client-logo { width: 100%; max-width: 280px; height: 150px; margin: 20px 0 8px; }
+.blk .project-client-logo img { width: 100%; height: 100%; object-fit: contain; object-position: left center; border: 0; border-radius: 0; }
+.project-client-logo .ph { height: 100%; }

@@ -72,6 +72,11 @@ for (const p of projects) {
             type: image
             description: A logo or the finished ad.
             options: { path: public/uploads/${p.slug} }
+          - name: client_logo
+            label: Client logo on project page (optional)
+            type: image
+            description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
+            options: { path: public/uploads/${p.slug} }
 `;
   y += rich("assignment", p.intro_heading || "About this project", "Replace the [bracketed text] with your own words.", n);
   if (p.objective !== undefined) y += rich("objective", "Objective (SMART)", "Specific, measurable, achievable, relevant, time-bound.", n);
