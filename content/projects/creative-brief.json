@@ -9,6 +9,7 @@
   "work": [
     {
       "label": "The print ad analyzed (scan)",
+      "file": "/uploads/creative-brief/depend-print-ad-1.pdf",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
