@@ -4,19 +4,22 @@
   "team_intro": "<p>[One line introducing the team.]</p>",
   "members": [
     {
-      "bio": "<p>[Bio, 3–5 sentences: year and major/concentration, minors, campus involvement, internships or jobs, honors]</p>"
+      "name": "Katie Brewer",
+      "bio": "<p>[Bio, 3–5 sentences: year and major/concentration, minors, campus involvement, internships or jobs, honors]</p><p>[Name] is a [grade] at <em>James Madison University</em>. She is pursuing a degree in Media Arts and Design with a concentration in Creative Advertising [and a minor in ...]. She is an active member of [JMU affiliated Clubs]. [Hobbies]. [Awards].</p>"
     },
     {
       "name": "Ryan Johnson",
       "photo": "/uploads/team/ryanheadshot.png",
-      "bio": "<p>Ryan Johnson is a Junior at James Madison University, studying Media Arts and Design with a concentration in Creative Advertising. Ryan is an active member of CHAARG, Women in Sports and Recreation, and Madison Motorsports. Outside of academics, Ryan is a photographer, works at a daycare, and serves as a Media and Logistics Intern at Essential Church in Virginia Beach, Virginia. Ryan has also earned a spot on the Dean’s List.</p>",
+      "bio": "<p>Ryan Johnson is a Junior at <em>James Madison University</em>. She is pursuing a degree in Media Arts and Design with a concentration in Creative Advertising. Ryan is an active member of CHAARG, Women in Sports and Recreation, and Madison Motorsports. Outside of academics, Ryan is a photographer, works at a daycare, and serves as a Media and Logistics Intern at Essential Church in Virginia Beach, Virginia. Ryan has also earned a spot on the Dean’s List.</p>",
       "linkedin": "https://www.linkedin.com/in/ryan-johnson-7860862b7/"
     },
     {
-      "bio": "<p>[Bio]</p>"
+      "name": "Shinjini Sarkar",
+      "bio": "<p>[Bio, 3–5 sentences: year and major/concentration, minors, campus involvement, internships or jobs, honors]</p><p>[Name] is a [grade] at <em>James Madison University</em>. She is pursuing a degree in Media Arts and Design with a concentration in Creative Advertising [and a minor in ...]. She is an active member of [JMU affiliated Clubs]. [Hobbies]. [Awards].</p>"
     },
     {
-      "bio": "<p>[Bio]</p>"
+      "name": "Hannah Snyder",
+      "bio": "<p>Hannah is a Junior at <em>James Madison University</em>. She is pursuing a degree in Media Arts and Design with a concentration in Creative Advertising and a minor in Theatre. She has previously worked internships at the <em>BFM Group Inc</em> and as a Production Assistant for <em>Cowboy</em>. She is an active member of <em>Gamma Phi Beta's</em> Eta Nu chapter and the <em>Madison University Student Grotto</em>. She spends most of her free time painting and doing arts and crafts.</p>"
     }
   ],
   "theme_intro": "<p>The KRSH Studio portfolio aims for a calm, editorial look, closer to a magazine than a template, so the ads stay the focus.</p>",
