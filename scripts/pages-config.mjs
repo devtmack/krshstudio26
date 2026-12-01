@@ -80,7 +80,7 @@ for (const p of projects) {
 `;
   y += rich("assignment", p.intro_heading || "About this project", "Replace the [bracketed text] with your own words.", n);
   if (p.objective !== undefined) y += rich("objective", "Objective (SMART)", "Specific, measurable, achievable, relevant, time-bound.", n);
-  if (p.slug !== "consumer-profiles") y += rich("audience", "Target audience", "Demographics, geographic, psychographic (VALS 2), behavioristic, media & technology use.", n);
+  if (!["consumer-profiles", "creative-brief"].includes(p.slug)) y += rich("audience", "Target audience", "Demographics, geographic, psychographic (VALS 2), behavioristic, media & technology use.", n);
   y += `          - name: work
             label: The work
             type: object
