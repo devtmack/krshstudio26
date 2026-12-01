@@ -22,7 +22,7 @@ content:
     type: group
     items:
       - name: consumer_profiles
-        label: "1. Consumer Profile"
+        label: "1. Consumer profile"
         type: file
         path: content/projects/consumer-profiles.json
         format: json

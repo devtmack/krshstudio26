@@ -144,7 +144,7 @@ function projectSections(p) {
   const s = [H(p.intro_heading || "The Project"), T(p.assignment)];
   if (p.objective !== undefined) s.push(H("Objective", "Small heading", false), T(p.objective));
   if (p.slug !== "consumer-profiles") s.push(H("Target Audience", "Small heading", false), T(p.audience));
-  s.push(H("The Work"));
+  s.push(H("The work"));
   // Keep four individually editable thumbnail slots together on the page.
   const work = p.work || [];
   const thumbnail = (w) => (w.label || "").match(/^(.*thumbnails.*?)\s*—\s*Photo\s+([1-4])(?:\s*\(optional\))?$/i);
@@ -178,17 +178,17 @@ const homeSections = (h, settings) =>
 // About combines the portfolio purpose, site map, team and design rationale.
 const aboutSections = (a) =>
   a.sections || [
-    H("About This Portfolio", "Page title", false),
+    H("About this portfolio", "Page title", false),
     H("Purpose", "Section heading", false), T(a.purpose),
     H("Objective", "Section heading", false), T(a.objective),
-    { ...H("The Team"), id: "team" }, T(a.team_intro, "Large intro"), { type: "team", members: a.members || [] },
-    H("Website Flow Chart"), { type: "flow_chart" },
-    { ...H("Color Scheme & Design"), id: "theme" }, T(a.theme_intro, "Large intro"),
+    { ...H("The team"), id: "team" }, T(a.team_intro, "Large intro"), { type: "team", members: a.members || [] },
+    H("Website flow chart"), { type: "flow_chart" },
+    { ...H("Color scheme & design"), id: "theme" }, T(a.theme_intro, "Large intro"),
     H("Fonts", "Small heading", false), T(a.fonts),
-    H("Final Color Scheme", "Small heading", false), { type: "color_swatches", swatches: [] },
-    H("Color Schemes Considered", "Small heading", false),
+    H("Final color scheme", "Small heading", false), { type: "color_swatches", swatches: [] },
+    H("Color schemes considered", "Small heading", false),
     ...(a.schemes || []).map((c, i) => ({ type: "image", title: c.name || `Color scheme option ${i + 1}`, image: c.image, width: "Column" })),
-    H("Rationale for the Color Scheme", "Small heading", false), T(a.color_rationale),
+    H("Rationale for the color scheme", "Small heading", false), T(a.color_rationale),
   ];
 
 const contactSections = (c) =>
