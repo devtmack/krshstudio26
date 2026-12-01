@@ -58,6 +58,7 @@
     <div class="wrap">
       <span>&copy; {{ "" | year }} {{ s.studio_name | e }}</span>
       <span>{{ s.footer_note | e }}</span>
+      {% if photo == t.header_photo %}<span><a href="https://commons.wikimedia.org/wiki/File:Hazy_Sunrise_Panorama_(27100771706).jpg">Banner photo: NPS / N. Lewis</a></span>{% endif %}
     </div>
   </footer>
 </body>
