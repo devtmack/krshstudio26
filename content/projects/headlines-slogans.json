@@ -10,13 +10,13 @@
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
-      "label": "10 headlines (revised; top 3 marked)",
+      "label": "10 headlines (top 3 marked)",
       "type": "Text",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "10 slogans (revised; top 3 marked)",
+      "label": "10 slogans (top 3 marked)",
       "type": "Text",
       "optional": false,
       "text": "<p></p>"

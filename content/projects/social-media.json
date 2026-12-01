@@ -9,25 +9,25 @@
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
-      "label": "Instagram ad 1 (revised)",
+      "label": "Instagram ad 1",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Instagram ad 2 (revised)",
+      "label": "Instagram ad 2",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Facebook ad 1 (revised)",
+      "label": "Facebook ad 1",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Facebook ad 2 (revised)",
+      "label": "Facebook ad 2",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"

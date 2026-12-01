@@ -9,13 +9,13 @@
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
-      "label": "Radio script (revised)",
+      "label": "Radio script",
       "type": "PDF",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Jingle script / lyrics (revised)",
+      "label": "Jingle script / lyrics",
       "type": "PDF",
       "optional": false,
       "text": "<p></p>"
