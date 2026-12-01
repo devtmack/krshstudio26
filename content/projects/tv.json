@@ -5,7 +5,7 @@
   "client": "Dave's Killer Bread",
   "tile_image": "/uploads/tv/dkblogocolorweb.webp",
   "assignment": "<p>[What this project is: a 30-second TV commercial script and storyboard.]</p>",
-  "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
+  "objective": "<p>To increase the number of repeat and lifelong buyers of Dave’s Killer Bread English Muffins among new parents who have younger children by 7% from January 1st, 2027 to December 1st, 2027 using this vignette style TV advertisement that leverages nostalgia and family bonding.&nbsp;&nbsp;</p>",
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
@@ -16,24 +16,28 @@
     },
     {
       "label": "Thumbnails — Photo 1",
+      "file": "/uploads/tv/1.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
       "label": "Thumbnails — Photo 2",
+      "file": "/uploads/tv/2.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
       "label": "Thumbnails — Photo 3",
+      "file": "/uploads/tv/3.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
       "label": "Thumbnails — Photo 4",
+      "file": "/uploads/tv/4.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
@@ -48,8 +52,8 @@
   "rationale": [
     {
       "heading": "Format and approach",
-      "body": "<p>[Format and approach, e.g. testimonial or slice of life, and why]</p>"
+      "body": "<p></p>"
     }
   ],
-  "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
+  "references": "<p>Bialik, K., &amp; Fry, R. (2019, February 14). Millennial life: How young adulthood today compares with prior generations. Pew Research Center. <a href=\"https://www.pewresearch.org/social-trends/2019/02/14/millennial-life-how-young-adulthood-today-compares-with-prior-generations-2/\">https://www.pewresearch.org/social-trends/2019/02/14/millennial-life-how-young-adulthood-today-compares-with-prior-generations-2/</a></p><p>Content Science. (2025, April 28). Millennial content consumption fact sheet. Content Science Review. <a href=\"https://review.content-science.com/millennial-content-consumption-fact-sheet/\">https://review.content-science.com/millennial-content-consumption-fact-sheet/</a></p><p>Frost, R., &amp; Airgood-Obrycki, W. (2024, March 14). After leading a back to the city movement, many Millennials moved to the suburbs. Harvard University: Joint Center for Housing. Studies.<a href=\"https://www.jchs.harvard.edu/blog/after-leading-back-city-movement-many-millennials-moved-suburbs\">https://www.jchs.harvard.edu/blog/after-leading-back-city-movement-many-millennials-moved-suburbs</a></p><p>Leu, P. (2024, August 7). Monthly podcast listening U.S. by age 2020. Statista. <a href=\"https://www.statista.com/statistics/912381/united-states-monthly-podcast-listening-age/\">https://www.statista.com/statistics/912381/united-states-monthly-podcast-listening-age/</a></p><p>Marketing Charts. (2020). US population distribution, by generation and race/ethnicity, in 2020. <a href=\"https://www.marketingcharts.com/charts/us-population-distribution-by-generation-and-race-ethnicity\">https://www.marketingcharts.com/charts/us-population-distribution-by-generation-and-race-ethnicity</a></p><p>Marketing Charts. (2026, June 17). So how many Millennials are there in the US, anyway? <a href=\"https://www.marketingcharts.com/featured-30401\">https://www.marketingcharts.com/featured-30401</a></p><p>Martinez, G., &amp; Passel, J. S. (2025, January 23). Facts about the U.S. Black population. Pew Research Center. <a href=\"https://www.pewresearch.org/race-and-ethnicity/fact-sheet/facts-about-the-us-black-population/\">https://www.pewresearch.org/race-and-ethnicity/fact-sheet/facts-about-the-us-black-population/</a></p><p>Redman, R. (2026, September 9). Bread consumption shifts amid generational change. Worldgrain. <a href=\"https://www.world-grain.com/articles/23191-bread-consumption-shifts-amid-generational-change\">https://www.world-grain.com/articles/23191-bread-consumption-shifts-amid-generational-change</a></p><p>Sharma, S., Sheehy, T., &amp; Kolonel, L. N. (2013). Ethnic differences in grains consumption and their contribution to intake of B-vitamins: Results of the multiethnic cohort study. Nutrition Journal, 12(1). <a href=\"https://doi.org/10.1186/1475-2891-12-65\">https://doi.org/10.1186/1475-2891-12-65</a></p><p>Vogels, E. (2019). Millennials stand out for their technology use, but older generations also embrace Digital Life. Pew Research Center. <a href=\"https://www.pewresearch.org/short-reads/2019/09/09/us-generations-technology-use/\">https://www.pewresearch.org/short-reads/2019/09/09/us-generations-technology-use/</a></p>"
 }
