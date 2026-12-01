@@ -1,4 +1,4 @@
-# How to add your part to the KRSH Studio website
+# How to add your part to the KRSHSTUDIO26 website
 
 No web design needed. You fill in boxes, upload your files, and press **Save**.
 About a minute later it's on the live site: https://krshstudio26.mackdesk.com

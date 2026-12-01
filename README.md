@@ -1,4 +1,4 @@
-# KRSH Studio: SMAD 252 Portfolio
+# KRSHSTUDIO26: SMAD 252 Portfolio
 
 Live site: https://krshstudio26.mackdesk.com
 

@@ -1,4 +1,4 @@
-# KRSH Studio: SMAD 252 Portfolio Site
+# KRSHSTUDIO26: SMAD 252 Portfolio Site
 
 Final-project portfolio website for JMU **SMAD 252: Copywriting in Advertising**.
 Built to the student's own design. The reference example is used for structure only.
@@ -133,7 +133,7 @@ All text and work on the site must be theirs. Never copy wording from the exampl
 - [ ] Ryan's header photo, logo, bios/headshots, and the real work for each project
 - [x] Pages CMS editing for Ryan and teammates, simplified to per-project upload forms (2026-11-25)
 - [ ] Tyler invites teammates in Pages CMS > Collaborators
-- [ ] Studio name confirmed ("KRSH Studio" is a guess from the subdomain)
+- [x] Studio name confirmed: KRSHSTUDIO26
 - [ ] Her design direction (colors, fonts, header photo, mockups)
 - [x] SMAD 252 rubric (Assignment #9) applied to pages and project slots (2026-11-25)
 - [ ] Her work files and client names for each assignment
