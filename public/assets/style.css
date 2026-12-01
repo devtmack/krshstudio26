@@ -311,7 +311,7 @@ section + section { border-top: 2px solid var(--line); }
   font-size: 14px;
   text-align: center;
 }
-.flow > .node { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
+.flow > .node { background: var(--accent); border-color: var(--accent); color: var(--on-brand); }
 .flow .vline { width: 2px; height: 22px; background: var(--line-strong); }
 .flow .row { display: flex; justify-content: center; gap: 12px; position: relative; width: 100%; }
 .flow .row::before { content: ""; position: absolute; top: 0; left: 16%; right: 16%; height: 2px; background: var(--line-strong); }
