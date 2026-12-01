@@ -141,9 +141,9 @@ function workItem(w) {
 
 function projectSections(p) {
   if (p.sections) return p.sections;
-  const s = [H(p.intro_heading || "The project"), T(p.assignment)];
-  if (p.objective !== undefined) s.push(H("Objective", "Small heading", false), T(p.objective));
-  if (!["consumer-profiles", "creative-brief"].includes(p.slug)) s.push(H("Target Audience", "Small heading", false), T(p.audience));
+  const s = [H("The project"), T(p.assignment)];
+  s.push(H("Objective", "Small heading", false), T(p.objective));
+  s.push(H("Target Audience", "Small heading", false), T(p.audience));
   s.push(H("The work"));
   // Keep four individually editable thumbnail slots together on the page.
   const work = p.work || [];

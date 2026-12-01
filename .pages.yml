@@ -54,9 +54,19 @@ content:
             description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/consumer-profiles }
           - name: assignment
-            label: "About this project"
+            label: "The project"
             type: rich-text
             description: "Replace the [bracketed text] with your own words."
+            options: { format: html, switcher: false }
+          - name: objective
+            label: "Objective (SMART)"
+            type: rich-text
+            description: "Specific, measurable, achievable, relevant, time-bound."
+            options: { format: html, switcher: false }
+          - name: audience
+            label: "Target audience"
+            type: rich-text
+            description: "Demographics, geographic, psychographic (VALS 2), behavioristic, media & technology use."
             options: { format: html, switcher: false }
           - name: work
             label: The work
@@ -129,9 +139,19 @@ content:
             description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/creative-brief }
           - name: assignment
-            label: "About this project"
+            label: "The project"
             type: rich-text
             description: "Replace the [bracketed text] with your own words."
+            options: { format: html, switcher: false }
+          - name: objective
+            label: "Objective (SMART)"
+            type: rich-text
+            description: "Specific, measurable, achievable, relevant, time-bound."
+            options: { format: html, switcher: false }
+          - name: audience
+            label: "Target audience"
+            type: rich-text
+            description: "Demographics, geographic, psychographic (VALS 2), behavioristic, media & technology use."
             options: { format: html, switcher: false }
           - name: work
             label: The work
@@ -204,7 +224,7 @@ content:
             description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/headlines-slogans }
           - name: assignment
-            label: "Background"
+            label: "The project"
             type: rich-text
             description: "Replace the [bracketed text] with your own words."
             options: { format: html, switcher: false }
@@ -305,7 +325,7 @@ content:
             description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/print-ad }
           - name: assignment
-            label: "About this project"
+            label: "The project"
             type: rich-text
             description: "Replace the [bracketed text] with your own words."
             options: { format: html, switcher: false }
@@ -390,7 +410,7 @@ content:
             description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/radio }
           - name: assignment
-            label: "About this project"
+            label: "The project"
             type: rich-text
             description: "Replace the [bracketed text] with your own words."
             options: { format: html, switcher: false }
@@ -491,7 +511,7 @@ content:
             description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/tv }
           - name: assignment
-            label: "About this project"
+            label: "The project"
             type: rich-text
             description: "Replace the [bracketed text] with your own words."
             options: { format: html, switcher: false }
@@ -509,8 +529,8 @@ content:
             label: The work
             type: object
             list:
-              min: 7
-              max: 7
+              min: 6
+              max: 6
               collapsible: { collapsed: false, summary: "{label}" }
             fields:
               - name: label
@@ -542,8 +562,8 @@ content:
             label: Rationale
             type: object
             list:
-              min: 2
-              max: 2
+              min: 1
+              max: 1
               collapsible: { collapsed: false, summary: "{heading}" }
             fields:
               - name: heading
@@ -592,7 +612,7 @@ content:
             description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/social-media }
           - name: assignment
-            label: "About this project"
+            label: "The project"
             type: rich-text
             description: "Replace the [bracketed text] with your own words."
             options: { format: html, switcher: false }
@@ -677,7 +697,7 @@ content:
             description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/brochure }
           - name: assignment
-            label: "About this project"
+            label: "The project"
             type: rich-text
             description: "Replace the [bracketed text] with your own words."
             options: { format: html, switcher: false }

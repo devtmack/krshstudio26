@@ -78,9 +78,9 @@ for (const p of projects) {
             description: Upload a separate logo here, or leave blank to reuse the homepage tile image.
             options: { path: public/uploads/${p.slug} }
 `;
-  y += rich("assignment", p.intro_heading || "About this project", "Replace the [bracketed text] with your own words.", n);
-  if (p.objective !== undefined) y += rich("objective", "Objective (SMART)", "Specific, measurable, achievable, relevant, time-bound.", n);
-  if (!["consumer-profiles", "creative-brief"].includes(p.slug)) y += rich("audience", "Target audience", "Demographics, geographic, psychographic (VALS 2), behavioristic, media & technology use.", n);
+  y += rich("assignment", "The project", "Replace the [bracketed text] with your own words.", n);
+  y += rich("objective", "Objective (SMART)", "Specific, measurable, achievable, relevant, time-bound.", n);
+  y += rich("audience", "Target audience", "Demographics, geographic, psychographic (VALS 2), behavioristic, media & technology use.", n);
   y += `          - name: work
             label: The work
             type: object

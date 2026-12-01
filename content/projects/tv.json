@@ -39,12 +39,6 @@
       "text": "<p></p>"
     },
     {
-      "label": "Key frame",
-      "type": "Image",
-      "optional": false,
-      "text": "<p></p>"
-    },
-    {
       "label": "Creative brief (optional)",
       "type": "PDF",
       "optional": true,
@@ -55,10 +49,6 @@
     {
       "heading": "Format and approach",
       "body": "<p>[Format and approach, e.g. testimonial or slice of life, and why]</p>"
-    },
-    {
-      "heading": "Key frame rationale",
-      "body": "<p>[Why this frame is the key frame]</p>"
     }
   ],
   "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
