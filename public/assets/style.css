@@ -312,16 +312,16 @@ section + section { border-top: 2px solid var(--line); }
   text-align: center;
 }
 .flow > .node { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
-.flow .vline { width: 2px; height: 22px; background: var(--line-strong); }
+.flow .vline { width: 2px; height: 22px; background: var(--accent); }
 .flow .row { display: flex; justify-content: center; gap: 12px; position: relative; width: 100%; }
-.flow .row::before { content: ""; position: absolute; top: 0; left: 16%; right: 16%; height: 2px; background: var(--line-strong); }
+.flow .row::before { content: ""; position: absolute; top: 0; left: 16%; right: 16%; height: 2px; background: var(--accent); }
 .flow .branch { display: flex; flex-direction: column; align-items: center; flex: 1; max-width: 220px; }
-.flow .branch::before { content: ""; width: 2px; height: 22px; background: var(--line-strong); }
+.flow .branch::before { content: ""; width: 2px; height: 22px; background: var(--accent); }
 .flow .sub { display: flex; flex-direction: column; gap: 6px; }
 .flow .sub .node { font-size: 13px; padding: 6px 10px; border-width: 1px; border-color: var(--line-strong); }
 .flow .row::before { left: 10%; right: 10%; }
 @media (max-width: 640px) {
-  .flow .row { flex-wrap: wrap; gap: 10px; padding-top: 16px; border-top: 2px solid var(--line-strong); }
+  .flow .row { flex-wrap: wrap; gap: 10px; padding-top: 16px; border-top: 2px solid var(--accent); }
   .flow .row::before, .flow .branch::before { display: none; }
   .flow .branch { flex: 1 1 28%; max-width: none; }
   .flow .branch-portfolio { order: 9; flex-basis: 100%; margin-top: 6px; }
