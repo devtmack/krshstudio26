@@ -5,7 +5,7 @@
   "client": "Way To Go",
   "tile_image": "/uploads/radio/images-1.jpeg",
   "assignment": "<p>[What this project is: a 30-second radio script and a 20–30 second jingle.]</p>",
-  "objective": "<p>[Objective in SMART format: specific, measurable, achievable, relevant, time-bound]</p>",
+  "objective": "<p><strong>To increase donations to Way to Go from Harrisonburg residents by 3% from October 31st, 2026 to December 31st, 2026 with a radio advertisement and a catchy jingle.</strong></p>",
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
@@ -22,6 +22,7 @@
     },
     {
       "label": "Produced jingle (upload the audio or paste the link)",
+      "link": "https://elevenmusic.io/tracks/aIdCYu01nd7hD1_K",
       "type": "Audio",
       "optional": false,
       "text": "<p></p>"
