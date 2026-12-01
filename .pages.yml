@@ -58,11 +58,6 @@ content:
             type: rich-text
             description: "Replace the [bracketed text] with your own words."
             options: { format: html, switcher: false }
-          - name: audience
-            label: "Target audience"
-            type: rich-text
-            description: "Demographics, geographic, psychographic (VALS 2), behavioristic, media & technology use."
-            options: { format: html, switcher: false }
           - name: work
             label: The work
             type: object
