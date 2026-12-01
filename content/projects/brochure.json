@@ -23,99 +23,27 @@
       "text": "<p></p>"
     },
     {
-      "label": "Thumbnails: team member 1 — Photo 1",
+      "label": "Roughs / thumbnails — Photo 1",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Thumbnails: team member 1 — Photo 2",
+      "label": "Roughs / thumbnails — Photo 2",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Thumbnails: team member 1 — Photo 3",
+      "label": "Roughs / thumbnails — Photo 3",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Thumbnails: team member 1 — Photo 4",
+      "label": "Roughs / thumbnails — Photo 4",
       "type": "Image",
       "optional": false,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 2 — Photo 1",
-      "type": "Image",
-      "optional": false,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 2 — Photo 2",
-      "type": "Image",
-      "optional": false,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 2 — Photo 3",
-      "type": "Image",
-      "optional": false,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 2 — Photo 4",
-      "type": "Image",
-      "optional": false,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 3 — Photo 1 (optional)",
-      "type": "Image",
-      "optional": true,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 3 — Photo 2 (optional)",
-      "type": "Image",
-      "optional": true,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 3 — Photo 3 (optional)",
-      "type": "Image",
-      "optional": true,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 3 — Photo 4 (optional)",
-      "type": "Image",
-      "optional": true,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 4 — Photo 1 (optional)",
-      "type": "Image",
-      "optional": true,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 4 — Photo 2 (optional)",
-      "type": "Image",
-      "optional": true,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 4 — Photo 3 (optional)",
-      "type": "Image",
-      "optional": true,
-      "text": "<p></p>"
-    },
-    {
-      "label": "Thumbnails: team member 4 — Photo 4 (optional)",
-      "type": "Image",
-      "optional": true,
       "text": "<p></p>"
     },
     {
