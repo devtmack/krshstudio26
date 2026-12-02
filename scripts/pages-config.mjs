@@ -155,10 +155,6 @@ y += `
         label: What this portfolio is about (purpose)
         type: rich-text
         options: { format: html, switcher: false }
-      - name: objective
-        label: The portfolio's objective
-        type: rich-text
-        options: { format: html, switcher: false }
 
       - name: team_intro
         label: Line introducing the team
