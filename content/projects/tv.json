@@ -15,28 +15,28 @@
       "text": "<p></p>"
     },
     {
-      "label": "Roughs / thumbnails — Photo one",
+      "label": "Thumbnails — Photo one",
       "file": "/uploads/tv/1.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Roughs / thumbnails — Photo two",
+      "label": "Thumbnails — Photo two",
       "file": "/uploads/tv/2.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Roughs / thumbnails — Photo three",
+      "label": "Thumbnails — Photo three",
       "file": "/uploads/tv/3.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Roughs / thumbnails — Photo four",
+      "label": "Thumbnails — Photo four",
       "file": "/uploads/tv/4.jpg",
       "type": "Image",
       "optional": false,

@@ -3,33 +3,33 @@
   "order": 4,
   "client": "Health-Ade Kombucha",
   "tile_image": "/uploads/print-ad/image2.png",
-  "assignment": "<p>[What this project is: a print ad for the client, from roughs to the final ad.]</p>",
+  "assignment": "<p>[What this project is: a print ad for the client, from thumbnails to the final ad.]</p>",
   "objective": "<p>Objective: To increase <em>Health Ade</em> kombucha sales by 7.5% from October 15th, 2026 to January 1st, 2027.</p>",
   "audience": "<p>The cohort of our target audience is White Millennials as 34% of health conscious consumers in the United States are Millennials, making it a prime target for a healthy drink (Bashir &amp; Varghese, 2026).&nbsp;</p>",
   "work": [
     {
-      "label": "Roughs / thumbnails — Photo one",
+      "label": "Thumbnails — Photo one",
       "file": "/uploads/print-ad/image10.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Roughs / thumbnails — Photo two",
+      "label": "Thumbnails — Photo two",
       "file": "/uploads/print-ad/image9-1.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Roughs / thumbnails — Photo three",
+      "label": "Thumbnails — Photo three",
       "file": "/uploads/print-ad/image7-1.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Roughs / thumbnails — Photo four",
+      "label": "Thumbnails — Photo four",
       "file": "/uploads/print-ad/image4-2.jpg",
       "type": "Image",
       "optional": false,
