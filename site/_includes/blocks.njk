@@ -167,8 +167,8 @@
         {%- if p.tile_image %}<img class="tile-img" src="{{ p.tile_image | e }}" alt="" loading="lazy">
         {%- else %}<div class="ph ph-img">[Client logo or ad]</div>{% endif %}
         <div class="tile-body">
-          <strong>{{ p.title | e }}</strong>
-          <span>{{ (p.project_type or p.client or "[Client name]") | e }}</span>
+          <strong>{{ (p.client if p.slug == "consumer-profiles" else p.title) | e }}</strong>
+          <span>{{ (p.title if p.slug == "consumer-profiles" else (p.project_type or p.client or "[Client name]")) | e }}</span>
         </div>
       </a>
       {%- endfor %}

@@ -9,6 +9,26 @@
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
+      "label": "Thumbnails — Photo one",
+      "type": "Image",
+      "optional": false
+    },
+    {
+      "label": "Thumbnails — Photo two",
+      "type": "Image",
+      "optional": false
+    },
+    {
+      "label": "Thumbnails — Photo three",
+      "type": "Image",
+      "optional": false
+    },
+    {
+      "label": "Thumbnails — Photo four",
+      "type": "Image",
+      "optional": false
+    },
+    {
       "label": "Instagram advertisement one",
       "type": "Image",
       "optional": false,

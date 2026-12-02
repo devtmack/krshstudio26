@@ -125,7 +125,7 @@ function workItem(w) {
   const out = [];
   if (w.file) {
     const type = kindOf(w.file);
-    const fit_page = type === "pdf" && (w.type === "Image" || /^(Photo|Final print advertisement|Depend advertisement analysis)$/i.test(w.label));
+    const fit_page = type === "pdf" && (w.type === "Image" || /^(Photo|Final print advertisement|Depend advertisement analyzed)$/i.test(w.label));
     out.push({ type, title: w.label, file: w.file, image: w.file, caption: w.text, width: "Column", fit_page });
   } else if (w.link && isVideoLink(w.link)) {
     out.push({ type: "video", title: w.label, link: w.link, caption: w.text });
