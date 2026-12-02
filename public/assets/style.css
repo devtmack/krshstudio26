@@ -504,3 +504,6 @@ figure.blk { margin-top: 22px; }
 .project-client-logo { width: 100%; max-width: 280px; height: 150px; margin: 20px 0 8px; }
 .blk .project-client-logo img { width: 100%; height: 100%; object-fit: contain; object-position: left center; border: 0; border-radius: 0; }
 .project-client-logo .ph { height: 100%; }
+
+/* Social media posts stay square in their two-column grid, without cropping. */
+.social-post-grid .blk-image img, .social-post-grid .ph-wide { aspect-ratio: 1 / 1; }

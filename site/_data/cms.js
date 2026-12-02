@@ -149,6 +149,20 @@ function projectSections(p) {
   const work = p.work || [];
   const thumbnail = (w) => (w.label || "").match(/^(.*thumbnails.*?)\s*—\s*Photo\s+(one|two|three|four|[1-4])(?:\s*\(optional\))?$/i);
   for (let i = 0; i < work.length;) {
+    // Display the two Instagram and two Facebook posts together.
+    const socialPost = (w) => /^(Instagram|Facebook) advertisement (one|two)$/i.test(w?.label || "");
+    if (p.slug === "social-media" && socialPost(work[i])) {
+      const items = [];
+      while (i < work.length && socialPost(work[i])) {
+        const blocks = workItem(work[i++]);
+        for (const b of blocks) {
+          if (b.type === "image" && b.image && !b.link) b.link = b.image;
+        }
+        if (blocks.length) items.push({ blocks });
+      }
+      if (items.length) s.push({ type: "thumbnail_grid", variant: "social", items });
+      continue;
+    }
     const match = thumbnail(work[i]);
     if (!match) { s.push(...workItem(work[i++])); continue; }
     const title = match[1].trim();
