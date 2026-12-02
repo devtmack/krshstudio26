@@ -145,6 +145,7 @@ function workItem(w) {
 function projectSections(p) {
   if (p.sections) return p.sections;
   const s = [H("The project"), T(p.assignment)];
+  if (p.slug === "headlines-slogans") s.push(H("About the company", "Small heading", false), T(p.company_about));
   s.push(H("Objective", "Small heading", false), T(p.objective));
   s.push(H("Target audience", "Small heading", false), T(p.audience));
   s.push(H("The work"));

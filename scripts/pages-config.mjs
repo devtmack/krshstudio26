@@ -80,6 +80,7 @@ for (const p of projects) {
             options: { path: public/uploads/${p.slug} }
 `;
   y += rich("assignment", "The project", "Replace the [bracketed text] with your own words.", n);
+  if (p.slug === "headlines-slogans") y += rich("company_about", "About the company", "Add a brief description of the company here.", n);
   y += rich("objective", "Objective (SMART)", "Specific, measurable, achievable, relevant, time-bound.", n);
   y += rich("audience", "Target audience", "Demographics, geographic, psychographic (VALS 2), behavioristic, media & technology use.", n);
   y += `          - name: work

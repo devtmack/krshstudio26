@@ -228,6 +228,11 @@ content:
             type: rich-text
             description: "Replace the [bracketed text] with your own words."
             options: { format: html, switcher: false }
+          - name: company_about
+            label: "About the company"
+            type: rich-text
+            description: "Add a brief description of the company here."
+            options: { format: html, switcher: false }
           - name: objective
             label: "Objective (SMART)"
             type: rich-text
