@@ -124,7 +124,9 @@ function workItem(w) {
   w = { ...w, label: (w.label || "").replace(/\s*\((optional|upload[^)]*)\)/gi, "").trim() };
   const out = [];
   if (w.file) {
-    out.push({ type: kindOf(w.file), title: w.label, file: w.file, image: w.file, caption: w.text, width: "Column" });
+    const type = kindOf(w.file);
+    const fit_page = type === "pdf" && (w.type === "Image" || /^(Photo|Final print advertisement|Depend advertisement analysis)$/i.test(w.label));
+    out.push({ type, title: w.label, file: w.file, image: w.file, caption: w.text, width: "Column", fit_page });
   } else if (w.link && isVideoLink(w.link)) {
     out.push({ type: "video", title: w.label, link: w.link, caption: w.text });
   } else if (!isTodoText(w.text)) {

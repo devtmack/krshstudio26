@@ -411,7 +411,7 @@ main > .blocks:first-child > .blk:first-child:not(.blk-heading) { margin-top: 48
 
 .blk-image, .blk-gallery, .blk-video, .blk-pdf, .blk-embed, .blk-audio { margin-top: 22px; margin-bottom: 32px; }
 figure.blk { margin-top: 22px; }
-.blk img, .blk video { width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+.blk img, .blk video { width: 100%; height: auto; object-fit: contain; border-radius: var(--radius); border: 1px solid var(--line); }
 .blk iframe.pdf { width: 100%; height: 680px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-raised); }
 .blk iframe.pdf.short { height: 420px; }
 .blk audio { width: 100%; }
@@ -463,7 +463,11 @@ figure.blk { margin-top: 22px; }
 .pager { padding-top: 40px; margin-top: 24px; }
 
 /* Real media in tiles and bios */
-.tile-img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; object-position: center; background: var(--surface-raised); border: 0; border-radius: 0; }
+.blk .tile-img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; object-position: center; background: var(--surface-raised); border: 0; border-radius: 0; padding: 12px; }
+/* Wide edge-to-edge logos and taller artwork need extra clear space. */
+.blk .tile[href="/portfolio/print-ad"] .tile-img,
+.blk .tile[href="/portfolio/consumer-profiles"] .tile-img,
+.blk .tile[href="/portfolio/tv"] .tile-img { padding: 18px; }
 .blk img.headshot { width: 170px; max-width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; object-position: center; }
 @media (max-width: 560px) { .blk img.headshot { width: 150px; } }
 .logo img { max-height: 56px; width: auto; }
@@ -496,7 +500,7 @@ figure.blk { margin-top: 22px; }
 
 /* Full client logo on each project page. */
 .project-client-logo { width: 100%; max-width: 280px; height: 150px; margin: 20px 0 8px; }
-.blk .project-client-logo img { width: 100%; height: 100%; object-fit: contain; object-position: left center; border: 0; border-radius: 0; }
+.blk .project-client-logo img { width: 100%; height: 100%; object-fit: contain; object-position: left center; border: 0; border-radius: 0; padding: 6px 8px 6px 0; }
 .project-client-logo .ph { height: 100%; }
 
 /* Social media posts stay square in their two-column grid, without cropping. */
