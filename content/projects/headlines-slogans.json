@@ -12,13 +12,13 @@
       "label": "Ten headlines",
       "type": "Text",
       "optional": false,
-      "text": "<ol><li><p>Reverse headline</p></li></ol><ul><li><p>Do not get a delicious sweet treat</p></li></ul><ol start=\"2\"><li><p>Turn of phrase</p></li></ol><ul><li><p>Cake Cup</p></li></ul><ol start=\"3\"><li><p>Parallelism</p></li></ol><ul><li><p>Forget a bundt cake, have a cupcake</p></li></ul><ol start=\"4\"><li><p>Personification</p></li></ol><ul><li><p>Your mouth’s favorite treat</p></li></ul><ol start=\"5\"><li><p>Simile</p></li></ol><ul><li><p>Like a cake, but smaller and 100 times better</p></li></ul><ol start=\"6\"><li><p>&nbsp;Selling the outcome</p></li></ol><ul><li><p>Look how happy she is with her cupcakes&nbsp;</p></li></ul><ol start=\"7\"><li><p>Hyperbole</p></li></ol><ul><li><p>Whatever you do, do not eat the paper</p></li></ul><ol start=\"8\"><li><p>Command</p></li></ol><ul><li><p>Drive to cupcake company NOW</p></li></ul><ol start=\"9\"><li><p>Metaphor</p></li></ol><ul><li><p>This Cup cake is euphoric&nbsp;</p></li></ul><ol start=\"10\"><li><p>Horn Blowing</p></li></ol><ul><li><p>DELICIOUS FRESHLY MADE CUP CAKES</p></li></ul><p></p>"
+      "text": "<ol><li>Reverse headline : Do not get a delicious sweet treat</li><li>Turn of phrase : Cake Cup</li><li>Parallelism : Forget a bundt cake, have a cupcake</li><li>Personification : Your mouth’s favorite treat</li><li>Simile : Like a cake, but smaller and 100 times better</li><li>Selling the outcome : Look how happy she is with her cupcakes</li><li>Hyperbole : Whatever you do, do not eat the paper</li><li>Command : Drive to cupcake company NOW</li><li>Metaphor : This Cup cake is euphoric</li><li>Horn Blowing : DELICIOUS FRESHLY MADE CUP CAKES</li></ol>"
     },
     {
       "label": "Ten slogans",
       "type": "Text",
       "optional": false,
-      "text": "<ol><li><p>Sweeten the “Burg</p></li><li><p>Your local sugar rush</p></li><li><p>Your day needs frosting</p></li><li><p>Give in to your craving</p></li><li><p>Cupcakes fix everything</p></li><li><p>End your day the sweet way</p></li><li><p>Celebrate with sweets</p></li><li><p>Happiness has sprinkles</p></li><li><p>Sprinkled with joy</p></li><li><p>Like a cherry on top</p></li></ol><p></p>"
+      "text": "<ol><li>Sweeten the “Burg</li><li>Your local sugar rush</li><li>Your day needs frosting</li><li>Give in to your craving</li><li>Cupcakes fix everything</li><li>End your day the sweet way</li><li>Celebrate with sweets</li><li>Happiness has sprinkles</li><li>Sprinkled with joy</li><li>Like a cherry on top</li></ol>"
     }
   ],
   "rationale": [
