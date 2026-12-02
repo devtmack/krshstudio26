@@ -197,7 +197,7 @@ const aboutSections = (a) =>
   a.sections || [
     H("About this portfolio", "Page title", false),
     H("Purpose", "Section heading", false), T(a.purpose),
-    { ...H("The team"), id: "team" }, T(a.team_intro, "Large intro"), { type: "team", members: a.members || [] },
+    { ...H("The team"), id: "team" }, { type: "team", members: a.members || [] },
     H("Website flow chart"), { type: "flow_chart" },
     { ...H("Color scheme & design"), id: "theme" }, T(a.theme_intro, "Large intro"),
     H("Fonts", "Small heading", false), T(a.fonts),

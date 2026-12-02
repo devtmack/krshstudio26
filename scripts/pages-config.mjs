@@ -156,10 +156,6 @@ y += `
         type: rich-text
         options: { format: html, switcher: false }
 
-      - name: team_intro
-        label: Line introducing the team
-        type: rich-text
-        options: { format: html, switcher: false }
       - name: members
         label: Team members
         type: object
