@@ -143,11 +143,11 @@ function projectSections(p) {
   if (p.sections) return p.sections;
   const s = [H("The project"), T(p.assignment)];
   s.push(H("Objective", "Small heading", false), T(p.objective));
-  s.push(H("Target Audience", "Small heading", false), T(p.audience));
+  s.push(H("Target audience", "Small heading", false), T(p.audience));
   s.push(H("The work"));
   // Keep four individually editable thumbnail slots together on the page.
   const work = p.work || [];
-  const thumbnail = (w) => (w.label || "").match(/^(.*thumbnails.*?)\s*—\s*Photo\s+([1-4])(?:\s*\(optional\))?$/i);
+  const thumbnail = (w) => (w.label || "").match(/^(.*thumbnails.*?)\s*—\s*Photo\s+(one|two|three|four|[1-4])(?:\s*\(optional\))?$/i);
   for (let i = 0; i < work.length;) {
     const match = thumbnail(work[i]);
     if (!match) { s.push(...workItem(work[i++])); continue; }
@@ -156,7 +156,7 @@ function projectSections(p) {
     while (i < work.length) {
       const m = thumbnail(work[i]);
       if (!m || m[1].trim() !== title) break;
-      const blocks = workItem({ ...work[i++], label: "Photo " + m[2] });
+      const blocks = workItem({ ...work[i++], label: "Photo " + ({ "1": "one", "2": "two", "3": "three", "4": "four" }[m[2]] || m[2].toLowerCase()) });
       for (const b of blocks) {
         if (b.type === "image" && b.image && !b.link) b.link = b.image;
       }

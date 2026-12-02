@@ -9,13 +9,13 @@
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
-      "label": "10 headlines (top 3 marked)",
+      "label": "10 headlines",
       "type": "Text",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "10 slogans (top 3 marked)",
+      "label": "10 slogans",
       "type": "Text",
       "optional": false,
       "text": "<p></p>"
@@ -23,12 +23,12 @@
   ],
   "rationale": [
     {
-      "heading": "Why the 3 best headlines work",
-      "body": "<p>[Rationale for the 3 best headlines]</p>"
+      "heading": "Why the three best headlines work",
+      "body": "<p>[Rationale for the three best headlines]</p>"
     },
     {
-      "heading": "Why the 3 best slogans work",
-      "body": "<p>[Rationale for the 3 best slogans]</p>"
+      "heading": "Why the three best slogans work",
+      "body": "<p>[Rationale for the three best slogans]</p>"
     }
   ],
   "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"

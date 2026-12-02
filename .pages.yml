@@ -343,8 +343,8 @@ content:
             label: The work
             type: object
             list:
-              min: 6
-              max: 6
+              min: 7
+              max: 7
               collapsible: { collapsed: false, summary: "{label}" }
             fields:
               - name: label

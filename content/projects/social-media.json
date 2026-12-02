@@ -1,6 +1,6 @@
 {
   "title": "Alani Nu",
-  "project_type": "Social media ads",
+  "project_type": "Social media advertisements",
   "order": 7,
   "client": "Alani Nu",
   "tile_image": "/uploads/social-media/alani-nu.jpg",
@@ -9,25 +9,25 @@
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
-      "label": "Instagram ad 1",
+      "label": "Instagram advertisement one",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Instagram ad 2",
+      "label": "Instagram advertisement two",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Facebook ad 1",
+      "label": "Facebook advertisement one",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Facebook ad 2",
+      "label": "Facebook advertisement two",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"

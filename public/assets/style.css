@@ -332,7 +332,8 @@ section + section { border-top: 2px solid var(--line); }
 .deliverable { margin: 22px 0 32px; }
 .deliverable .label, .blk .label { font-family: var(--font-head); font-weight: 400; font-size: 1.2rem; color: var(--subheading); margin-bottom: 10px; }
 .download { margin-top: 12px; }
-.refs p { padding-left: 2em; text-indent: -2em; margin: 0 0 10px; font-size: 16px; }
+.refs p { padding-left: 2em; text-indent: -2em; margin: 0 0 10px; font-size: 16px; text-align: left; overflow-wrap: anywhere; }
+.refs a { overflow-wrap: anywhere; }
 .pager { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 40px; margin-top: 24px; border-top: 2px solid var(--line); }
 
 /* ---------- Contact form ---------- */

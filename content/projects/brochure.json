@@ -9,42 +9,42 @@
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
-      "label": "Brochure: outside",
+      "label": "Outside of brochure",
       "file": "/uploads/brochure/outside.png",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Brochure: inside",
+      "label": "Inside of brochure",
       "file": "/uploads/brochure/inside.png",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Roughs / thumbnails — Photo 1",
+      "label": "Roughs / thumbnails — Photo one",
       "file": "/uploads/brochure/screenshot-2026-12-01-at-1-54-37-pm.png",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Roughs / thumbnails — Photo 2",
+      "label": "Roughs / thumbnails — Photo two",
       "file": "/uploads/brochure/screenshot-2026-12-01-at-1-54-49-pm.png",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Roughs / thumbnails — Photo 3",
+      "label": "Roughs / thumbnails — Photo three",
       "file": "/uploads/brochure/screenshot-2026-12-01-at-1-55-00-pm.png",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Roughs / thumbnails — Photo 4",
+      "label": "Roughs / thumbnails — Photo four",
       "file": "/uploads/brochure/screenshot-2026-12-01-at-1-55-10-pm.png",
       "type": "Image",
       "optional": false,

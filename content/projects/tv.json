@@ -9,34 +9,34 @@
   "audience": "<p>[Target audience: demographics, geographic, psychographic (VALS 2 category), behavioristic, and media &amp; technology use]</p>",
   "work": [
     {
-      "label": "Script + storyboard",
+      "label": "Script & storyboard",
       "type": "PDF",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Thumbnails — Photo 1",
+      "label": "Roughs / thumbnails — Photo one",
       "file": "/uploads/tv/1.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Thumbnails — Photo 2",
+      "label": "Roughs / thumbnails — Photo two",
       "file": "/uploads/tv/2.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Thumbnails — Photo 3",
+      "label": "Roughs / thumbnails — Photo three",
       "file": "/uploads/tv/3.jpg",
       "type": "Image",
       "optional": false,
       "text": "<p></p>"
     },
     {
-      "label": "Thumbnails — Photo 4",
+      "label": "Roughs / thumbnails — Photo four",
       "file": "/uploads/tv/4.jpg",
       "type": "Image",
       "optional": false,
@@ -51,7 +51,7 @@
   ],
   "rationale": [
     {
-      "heading": "Format and approach",
+      "heading": "Format & approach",
       "body": "<p></p>"
     }
   ],
