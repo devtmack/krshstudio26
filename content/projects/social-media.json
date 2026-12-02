@@ -37,6 +37,11 @@
       "type": "PDF",
       "optional": true,
       "text": "<p></p>"
+    },
+    {
+      "label": "Assignment PDF",
+      "type": "PDF",
+      "optional": false
     }
   ],
   "references": "<p>[APA references for every source cited on this page, one per paragraph. Use in-text citations above too.]</p>"
