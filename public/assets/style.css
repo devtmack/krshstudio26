@@ -422,7 +422,7 @@ figure.blk { margin-top: 22px; }
 .embed iframe { max-width: 100%; border: 0; border-radius: var(--radius); }
 
 .gallery { display: grid; grid-template-columns: repeat(var(--gcols, 3), minmax(0, 1fr)); gap: 12px; }
-.gallery img { aspect-ratio: 1 / 1; object-fit: cover; transition: transform .2s ease; }
+.gallery img { aspect-ratio: 1 / 1; object-fit: contain; background: var(--surface-raised); transition: transform .2s ease; }
 .gallery a:hover img { transform: scale(1.02); }
 @media (max-width: 560px) { .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
@@ -463,12 +463,9 @@ figure.blk { margin-top: 22px; }
 .pager { padding-top: 40px; margin-top: 24px; }
 
 /* Real media in tiles and bios */
-.tile-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border: 0; border-radius: 0; }
-/* Keep the complete Health-Ade and RMH Wellness logos visible inside its home-page tile. */
-.tile[href="/portfolio/print-ad"] .tile-img,
-.tile[href="/portfolio/consumer-profiles"] .tile-img { object-fit: contain; background: var(--surface-raised); }
-.headshot { width: 170px; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 50%; }
-@media (max-width: 560px) { .headshot { width: 150px; } }
+.tile-img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; object-position: center; background: var(--surface-raised); border: 0; border-radius: 0; }
+.blk img.headshot { width: 170px; max-width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; object-position: center; }
+@media (max-width: 560px) { .blk img.headshot { width: 150px; } }
 .logo img { max-height: 56px; width: auto; }
 
 /* ---------- Theme options (Design & theme in Pages CMS) ---------- */
@@ -496,9 +493,6 @@ figure.blk { margin-top: 22px; }
 .thumbnail-cell .blk-image a { display: block; }
 .thumbnail-cell .blk-image a:hover img { border-color: var(--accent); }
 
-/* Fill Ryan's team photo frame without stretching the portrait. */
-.blk img.headshot[src="/uploads/team/ryanheadshot.png"] { width: 170px; max-width: 100%; height: 170px; object-fit: cover; object-position: center 35%; background: var(--surface-raised); }
-@media (max-width: 560px) { .blk img.headshot[src="/uploads/team/ryanheadshot.png"] { width: 150px; height: 150px; } }
 
 /* Full client logo on each project page. */
 .project-client-logo { width: 100%; max-width: 280px; height: 150px; margin: 20px 0 8px; }
