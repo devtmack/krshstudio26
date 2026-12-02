@@ -99,6 +99,7 @@ function resolveTheme(t = {}) {
 // into the page "sections" that site/_includes/blocks.njk knows how to draw.
 // A page can still have a hand-built `sections` list instead (Tyler/Claude only).
 // ---------------------------------------------------------------------------
+const numberWord = (n) => ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"][n] || String(n);
 const H = (text, size = "Section heading", new_section = true) => ({ type: "heading", text, size, new_section });
 const T = (body, style = "Normal") => ({ type: "text", body, style });
 
@@ -201,7 +202,7 @@ const aboutSections = (a) =>
     H("Fonts", "Small heading", false), T(a.fonts),
     H("Final color scheme", "Small heading", false), { type: "color_swatches", swatches: [] },
     H("Color schemes considered", "Small heading", false),
-    ...(a.schemes || []).map((c, i) => ({ type: "image", title: c.name || `Color scheme option ${i + 1}`, image: c.image, width: "Column" })),
+    ...(a.schemes || []).map((c, i) => ({ type: "image", title: c.name || `Color scheme option ${numberWord(i + 1)}`, image: c.image, width: "Column" })),
     H("Rationale for the color scheme", "Small heading", false), T(a.color_rationale),
   ];
 
@@ -218,12 +219,12 @@ export default async function () {
   const [settings, theme, home, about, contact] = await Promise.all(
     ["settings.json", "theme.json", "home.json", "about.json", "contact.json"].map(read)
   );
-  const projects = (await readAll("projects")).sort(byOrder).map((p) => ({ ...p, sections: projectSections(p) }));
+  const projects = (await readAll("projects")).sort(byOrder).map((p, i) => ({ ...p, number_label: numberWord(i + 1), sections: projectSections(p) }));
   const pages = (await readAll("pages"))
     .map((p) => ({ ...p, slug: RESERVED.has(p.slug) ? "page-" + p.slug : p.slug }))
     .sort(byOrder);
   return {
-    settings, theme: resolveTheme(theme), projects, pages,
+    settings, theme: resolveTheme(theme), projects, pages, projectCountLabel: numberWord(projects.length),
     home: { ...home, sections: homeSections(home, settings) },
     about: { ...about, sections: aboutSections(about) },
     contact: { ...contact, sections: contactSections(contact) },

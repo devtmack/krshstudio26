@@ -178,7 +178,7 @@
 {%- elif b.type == "flow_chart" -%}
   {%- set menuPages = cms.pages | selectattr("show_in_menu") -%}
   <div class="blk blk-flow">
-    <div class="flow" role="img" aria-label="Site map: Home links to About (including Team and Theme), Portfolio{% for x in menuPages %}, {{ x.menu_label or x.title }}{% endfor %} and Contact. Portfolio contains {{ cms.projects.length }} project pages.">
+    <div class="flow" role="img" aria-label="Site map: Home links to About (including Team and Theme), Portfolio{% for x in menuPages %}, {{ x.menu_label or x.title }}{% endfor %} and Contact. Portfolio contains {{ cms.projectCountLabel }} project pages.">
       <div class="node"><b>Home</b></div>
       <div class="vline"></div>
       <div class="row">

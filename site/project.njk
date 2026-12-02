@@ -16,7 +16,7 @@ eleventyComputed:
 {%- set next = all[i + 1] if i + 1 < all.length else null -%}
 <div class="blocks">
   <div class="blk blk-heading">
-    {%- if cms.theme.project_numbers != false %}<p class="eyebrow">Project {{ i + 1 }} of {{ all.length }}</p>{% endif %}
+    {%- if cms.theme.project_numbers != false %}<p class="eyebrow">Project {{ p.number_label }} of {{ cms.projectCountLabel }}</p>{% endif %}
     <h1>{{ p.title | e }}</h1>
     <p class="client">{{ (p.project_type or p.client or "[Client name]") | e }}</p>
     {%- set clientLogo = p.client_logo or p.tile_image %}

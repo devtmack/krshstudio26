@@ -22,7 +22,7 @@ content:
     type: group
     items:
       - name: consumer_profiles
-        label: "1. Consumer profile"
+        label: "One. Consumer profile"
         type: file
         path: content/projects/consumer-profiles.json
         format: json
@@ -107,7 +107,7 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: creative_brief
-        label: "2. Depend"
+        label: "Two. Depend"
         type: file
         path: content/projects/creative-brief.json
         format: json
@@ -192,7 +192,7 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: headlines_slogans
-        label: "3. Cupcake Company"
+        label: "Three. Cupcake Company"
         type: file
         path: content/projects/headlines-slogans.json
         format: json
@@ -293,7 +293,7 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: print_ad
-        label: "4. Health-Ade Kombucha"
+        label: "Four. Health-Ade Kombucha"
         type: file
         path: content/projects/print-ad.json
         format: json
@@ -378,7 +378,7 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: radio
-        label: "5. Way To Go"
+        label: "Five. Way To Go"
         type: file
         path: content/projects/radio.json
         format: json
@@ -479,7 +479,7 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: tv
-        label: "6. Dave's Killer Bread"
+        label: "Six. Dave's Killer Bread"
         type: file
         path: content/projects/tv.json
         format: json
@@ -580,7 +580,7 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: social_media
-        label: "7. Alani Nu"
+        label: "Seven. Alani Nu"
         type: file
         path: content/projects/social-media.json
         format: json
@@ -665,7 +665,7 @@ content:
             description: "One reference per paragraph (press Enter between them)."
             options: { format: html, switcher: false }
       - name: brochure
-        label: "8. Ikigai Cases"
+        label: "Eight. Ikigai Cases"
         type: file
         path: content/projects/brochure.json
         format: json

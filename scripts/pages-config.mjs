@@ -11,6 +11,7 @@ const projects = readdirSync(dir)
   .map((f) => ({ slug: f.replace(/\.json$/, ""), ...JSON.parse(readFileSync(new URL(f, dir), "utf8")) }))
   .sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
 
+const numberWord = (n) => ["Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"][n] || String(n);
 const q = (s) => JSON.stringify(s);
 const pad = (n) => " ".repeat(n);
 const rich = (name, label, desc, n) =>
@@ -46,7 +47,7 @@ content:
 for (const p of projects) {
   const n = 10;
   y += `      - name: ${p.slug.replace(/-/g, "_")}
-        label: ${q(`${p.order}. ${p.title}`)}
+        label: ${q(`${numberWord(p.order)}. ${p.title}`)}
         type: file
         path: content/projects/${p.slug}.json
         format: json
