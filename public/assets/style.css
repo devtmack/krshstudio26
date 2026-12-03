@@ -506,3 +506,13 @@ figure.blk { margin-top: 22px; }
 /* Social media posts stay square in their two-column grid, without cropping. */
 .social-post-grid .ph-wide { aspect-ratio: 1 / 1; }
 .social-post-grid .thumbnail-cell .blk-image img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; object-position: center; }
+
+/* Health-Ade photo three: trim the surrounding desk while preserving the worksheet. */
+.thumbnail-cell .blk-image a[href="/uploads/print-ad/image7-1.jpg"] {
+  position: relative; overflow: hidden; aspect-ratio: 1675 / 1300;
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.thumbnail-cell .blk-image a[href="/uploads/print-ad/image7-1.jpg"] img {
+  position: absolute; width: 119.403%; max-width: none; height: auto;
+  left: -11.94%; top: -7.692%; border: 0; border-radius: 0;
+}
