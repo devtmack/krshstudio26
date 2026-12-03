@@ -515,9 +515,25 @@ figure.blk { margin-top: 22px; }
   object-position: center;
 }
 
-/* Facebook advertisement two fills the matching portrait frame. */
+/* Trim the white canvas around Facebook advertisement two, preserving the complete post. */
+.social-post-grid .thumbnail-cell .blk-image a[href="/uploads/social-media/image29-1.png"] {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 4 / 5;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
 .social-post-grid .thumbnail-cell .blk-image img[src="/uploads/social-media/image29-1.png"] {
-  object-fit: cover;
+  position: absolute;
+  width: 150%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: auto;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: 0;
+  border-radius: 0;
 }
 
 /* Health-Ade photo three: trim the surrounding desk while preserving the worksheet. */
