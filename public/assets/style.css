@@ -503,9 +503,10 @@ figure.blk { margin-top: 22px; }
 .blk .project-client-logo img { width: auto; max-width: 100%; height: auto; max-height: 220px; object-fit: contain; object-position: left center; border: 0; border-radius: 0; }
 .project-client-logo .ph { height: 150px; }
 
-/* Social media posts use portrait frames in their two-column grid, without cropping. */
+/* Social media posts use their natural proportions in a compact two-column grid. */
+.social-post-grid { max-width: var(--read); margin-inline: auto; align-items: start; }
 .social-post-grid .ph-wide { aspect-ratio: 4 / 5; }
-.social-post-grid .thumbnail-cell .blk-image img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: contain; object-position: center; }
+.social-post-grid .thumbnail-cell .blk-image img { display: block; width: 100%; height: auto; aspect-ratio: auto; object-fit: contain; object-position: center; }
 
 /* Health-Ade photo three: trim the surrounding desk while preserving the worksheet. */
 .thumbnail-cell .blk-image a[href="/uploads/print-ad/image7-1.jpg"] {
