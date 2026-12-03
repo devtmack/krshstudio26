@@ -38,7 +38,7 @@
   </figure>
 
 {%- elif b.type == "thumbnail_grid" -%}
-  <div class="blk blk-thumbnails">
+  <div class="blk blk-thumbnails{% if b.variant == 'social' %} w-wide{% endif %}">
     {{ media_title(b) }}
     <div class="thumbnail-grid{% if b.variant == 'social' %} social-post-grid{% endif %}">
       {%- for item in b.items %}
