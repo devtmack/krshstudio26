@@ -505,3 +505,4 @@ figure.blk { margin-top: 22px; }
 
 /* Social media posts stay square in their two-column grid, without cropping. */
 .social-post-grid .ph-wide { aspect-ratio: 1 / 1; }
+.social-post-grid .thumbnail-cell .blk-image img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; object-position: center; }
