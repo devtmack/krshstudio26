@@ -516,3 +516,13 @@ figure.blk { margin-top: 22px; }
   position: absolute; width: 119.403%; max-width: none; height: auto;
   left: -11.94%; top: -7.692%; border: 0; border-radius: 0;
 }
+
+/* Ikigai photo one: crop the desk and excess worksheet margins. */
+.thumbnail-cell .blk-image a[href="/uploads/brochure/screenshot-2026-12-01-at-1-54-37-pm.png"] {
+  position: relative; overflow: hidden; aspect-ratio: 1250 / 890;
+  border: 1px solid var(--line); border-radius: var(--radius);
+}
+.thumbnail-cell .blk-image a[href="/uploads/brochure/screenshot-2026-12-01-at-1-54-37-pm.png"] img {
+  position: absolute; width: 116.64%; max-width: none; height: auto;
+  left: -8%; top: -11.236%; border: 0; border-radius: 0;
+}
